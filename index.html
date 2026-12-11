@@ -1,0 +1,845 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Minneapolis Money Ledger</title>
+<meta name="description" content="A nonpartisan guide to the City of Minneapolis budget: where the money comes from, where it goes, property taxes, and the 2027 budget proposals. Status as of December 10, 2026.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter+Tight:wght@500;600;700&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+
+
+:root{color-scheme:light dark;--bg:light-dark(#ffffff,#09090b);--ink:light-dark(#0b0b0f,#f4f4f5);--mute:light-dark(#62626d,#a1a1aa);--faint:light-dark(#9a9aa6,#71717a);--line:light-dark(#ebebef,#222228);--card:light-dark(#fbfbfc,#111114);--chip:light-dark(#f3f3f5,#18181c);--track:light-dark(#ececf0,#202026);--acc:light-dark(#0c8a54,#34d399);--acc2:light-dark(#c9cbd3,#3f3f46)}
+:root[data-theme=light]{color-scheme:light}
+:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html{scroll-padding-top:80px;-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 Inter,system-ui,-apple-system,"Segoe UI",sans-serif;overflow-x:clip;-webkit-font-smoothing:antialiased;transition:background .3s,color .3s}
+a{color:inherit;text-decoration-color:var(--faint);text-underline-offset:3px}
+a:hover{text-decoration-color:var(--ink)}
+button,input,select{font:inherit;color:inherit}
+button:focus-visible,a:focus-visible,input:focus-visible,select:focus-visible{outline:2px solid var(--acc);outline-offset:2px}
+.wrap{max-width:1240px;margin:0 auto;padding-left:max(4vw,16px);padding-right:max(4vw,16px)}
+header.top{position:sticky;top:0;z-index:30;background:color-mix(in oklab,var(--bg) 86%,transparent);backdrop-filter:saturate(1.4) blur(12px);-webkit-backdrop-filter:saturate(1.4) blur(12px);border-bottom:1px solid var(--line)}
+.bar.wrap{max-width:1320px;padding-left:max(2vw,16px);padding-right:max(2vw,16px)}
+.bar{display:flex;align-items:center;gap:14px;min-height:64px;flex-wrap:wrap;padding-block:8px}
+.brand{font:600 17px/1 "Inter Tight",sans-serif;letter-spacing:-.01em;text-decoration:none;white-space:nowrap;display:flex;align-items:center;gap:10px}
+.brand i{width:22px;height:22px;border-radius:7px;background:var(--acc);position:relative}
+.brand i::after{content:"";position:absolute;left:5px;right:5px;bottom:5px;height:7px;border-radius:2px;background:var(--bg);opacity:.9;clip-path:polygon(0 100%,0 60%,33% 60%,33% 30%,66% 30%,66% 0,100% 0,100% 100%)}
+nav.main{display:flex;gap:2px}
+nav.main a{flex:none;text-decoration:none;font-weight:500;font-size:14.5px;padding:8px 9px;border-radius:999px;color:var(--mute);transition:color .2s,background .2s}
+nav.main a:hover{color:var(--ink);background:var(--chip)}
+nav.main a[aria-current=page]{color:var(--ink);background:var(--chip)}
+.tools-r{display:flex;align-items:center;gap:10px;margin-left:auto;flex:0 0 auto;width:max-content}
+.search{position:relative;width:200px;flex:none}
+.search input{width:100%;height:40px;border:1px solid var(--line);border-radius:999px;padding:0 14px 0 38px;background:var(--chip);font-size:16px;outline:none;transition:border-color .2s}
+.search input:focus{border-color:var(--acc)}
+.search svg{position:absolute;left:14px;top:12px;width:16px;height:16px;color:var(--faint)}
+.results{position:absolute;right:0;top:48px;width:min(460px,92vw);background:var(--bg);border:1px solid var(--line);border-radius:18px;box-shadow:0 18px 40px rgba(0,0,0,.14);max-height:70vh;overflow:auto;display:none;padding:6px}
+.results.on{display:block}
+.results a{display:grid;grid-template-columns:1fr auto;gap:2px 12px;padding:10px 12px;text-decoration:none;border-radius:12px}
+.results a:hover,.results a.sel{background:var(--chip)}
+.results small{color:var(--mute);grid-column:1}
+.results b{font-weight:600;white-space:nowrap;grid-row:1/3;grid-column:2;align-self:center;font-variant-numeric:tabular-nums}
+.sharebtn{width:40px;height:40px;padding:0;flex:none}
+.toast{position:fixed;left:50%;bottom:80px;transform:translateX(-50%);background:var(--ink);color:var(--bg);padding:9px 16px;border-radius:999px;font-size:14px;z-index:80;opacity:0;transition:opacity .2s;pointer-events:none}
+.toast.on{opacity:1}
+.jump{display:flex;gap:8px;flex-wrap:wrap;margin-top:16px}
+.jump button{height:36px;padding:0 14px;border-radius:999px;border:1px solid var(--line);background:var(--bg);font-size:14px;color:var(--mute);cursor:pointer}
+.jump button:hover{color:var(--ink);border-color:var(--faint)}
+.theme{display:flex;gap:2px;padding:3px;border-radius:999px;background:var(--chip);border:1px solid var(--line);flex:none}
+.theme button{width:34px;height:32px;border:0;border-radius:999px;background:none;color:var(--mute);cursor:pointer;display:grid;place-items:center;transition:background .2s,color .2s}
+.theme button[aria-pressed=true]{background:var(--bg);color:var(--ink);box-shadow:0 1px 2px rgba(0,0,0,.08),0 0 0 1px var(--line)}
+.theme svg{width:16px;height:16px;fill:none;stroke:currentColor;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round}
+main{padding-bottom:48px;min-height:60vh}
+h1{font:600 clamp(32px,4.6vw,54px)/1.04 "Inter Tight",sans-serif;letter-spacing:-.035em;margin:0;text-wrap:balance}
+h2{font:600 clamp(21px,2.2vw,26px)/1.15 "Inter Tight",sans-serif;letter-spacing:-.02em;margin:0 0 4px;text-wrap:balance}
+h3{font:600 17px/1.3 "Inter Tight",sans-serif;letter-spacing:-.01em;margin:0 0 4px}
+.sub{color:var(--mute);font-size:17px;max-width:64ch;margin:12px 0 0}
+.cap{color:var(--mute);font-size:14px;margin:0 0 12px;max-width:72ch}
+.page-head{padding:clamp(22px,4vw,44px) 0 22px}
+.crumbs{font-size:14px;color:var(--mute);margin-bottom:10px}
+.card{position:relative;border:1px solid var(--line);background:var(--card);border-radius:24px;padding:clamp(18px,2.6vw,30px);overflow:hidden}
+.stack{display:grid;gap:18px}
+.g2{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:18px}
+.g3{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:18px}
+.feat{display:grid;grid-template-columns:minmax(0,.9fr) minmax(0,1.25fr);gap:22px 36px;padding:clamp(22px,3.4vw,40px)}
+.glow{position:absolute;inset:0;pointer-events:none;background:radial-gradient(55% 80% at 88% 8%,color-mix(in oklab,var(--acc) 16%,transparent),transparent 70%),radial-gradient(45% 60% at 6% 108%,color-mix(in oklab,var(--acc) 10%,transparent),transparent 70%)}
+.fbody{position:relative;display:flex;flex-direction:column;gap:14px;justify-content:space-between}
+.eyebrow{display:inline-flex;align-items:center;gap:8px;font-size:14px;color:var(--mute)}
+.eyebrow i{width:7px;height:7px;border-radius:50%;background:var(--acc)}
+.fnum{font:600 clamp(58px,8vw,112px)/.92 "Inter Tight",sans-serif;letter-spacing:-.05em;color:var(--acc);margin:4px 0 0;white-space:nowrap;font-variant-numeric:tabular-nums}
+.fnum small{font-size:.26em;letter-spacing:-.01em;color:var(--mute);font-weight:500;margin-left:.3em}
+.ftitle{font:600 clamp(22px,2.4vw,30px)/1.15 "Inter Tight",sans-serif;letter-spacing:-.02em;margin:0;text-wrap:balance}
+.fdet{color:var(--mute);margin:8px 0 0;max-width:52ch}
+.kpis{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(9.6em,100%),1fr));gap:12px}
+.kpi{border:1px solid var(--line);background:var(--card);border-radius:20px;padding:16px 18px;display:flex;flex-direction:column;justify-content:center;gap:4px}
+.kpi .v{font:600 clamp(26px,2.6vw,34px)/1.05 "Inter Tight",sans-serif;letter-spacing:-.035em;white-space:nowrap;font-variant-numeric:tabular-nums}
+.kpi .l{font-size:14px;color:var(--mute);line-height:1.4}
+.kpi.acc .v{color:var(--acc)}
+.chg{display:inline-block;font-size:12.5px;font-weight:600;color:var(--mute);background:var(--chip);border-radius:999px;padding:1px 8px;white-space:nowrap;font-variant-numeric:tabular-nums}
+.phead{display:flex;flex-wrap:wrap;align-items:flex-start;justify-content:space-between;gap:12px 20px;margin-bottom:10px}
+.seg{position:relative;display:inline-grid;align-self:flex-start;grid-auto-flow:column;grid-auto-columns:1fr;background:var(--chip);border:1px solid var(--line);border-radius:999px;padding:4px;flex:none}
+.seg button{position:relative;z-index:1;border:0;background:none;padding:0 16px;height:38px;border-radius:999px;cursor:pointer;font-weight:500;font-size:14px;color:var(--mute);transition:color .25s;white-space:nowrap}
+.seg button[aria-pressed=true]{color:var(--ink)}
+.seg .th{position:absolute;top:4px;bottom:4px;left:4px;width:calc((100% - 8px)/var(--n));border-radius:999px;background:var(--bg);box-shadow:0 1px 2px rgba(0,0,0,.08),0 0 0 1px var(--line);transform:translateX(calc(100% * var(--x)));transition:transform .45s cubic-bezier(.3,.8,.2,1)}
+.fig{position:relative;min-height:320px}
+.fig>svg{position:absolute;inset:0;width:100%;height:100%;overflow:visible}
+.fig.sm{min-height:210px}
+.fig.panel{border-radius:18px;background:color-mix(in oklab,var(--bg) 70%,transparent);border:1px solid var(--line)}
+svg text{font:500 12.5px Inter,sans-serif;fill:var(--mute);paint-order:stroke;stroke:var(--card);stroke-width:4px}
+svg text.v{font:600 15px "Inter Tight",sans-serif;fill:var(--ink)}
+svg text.ve{fill:var(--acc);font-size:17px}
+.draw{stroke-dasharray:var(--len);stroke-dashoffset:var(--len);animation:draw 1.1s cubic-bezier(.4,.1,.2,1) .05s forwards}
+@keyframes draw{to{stroke-dashoffset:0}}
+.fade{opacity:0;animation:fadein .7s ease .45s forwards}
+@keyframes fadein{to{opacity:1}}
+.tip{position:absolute;pointer-events:none;background:var(--ink);color:var(--bg);font-size:13px;font-weight:600;padding:5px 9px;border-radius:9px;white-space:nowrap;transform:translate(-50%,-130%);opacity:0;transition:opacity .15s;z-index:2;font-variant-numeric:tabular-nums}
+.tip small{display:block;font-weight:500;opacity:.7;font-size:11.5px}
+.src{font-size:13px;color:var(--mute);margin:12px 0 0}
+.src a{color:var(--mute)}
+.rows{display:grid}
+.row{display:grid;grid-template-columns:minmax(0,1.25fr) minmax(0,1fr) auto;gap:14px;align-items:center;padding:9px 0;border-bottom:1px solid var(--line);text-decoration:none}
+.row:last-child{border-bottom:0}
+a.row:hover .nm{color:var(--acc)}
+.row .nm{font-size:15px;font-weight:500;line-height:1.3;transition:color .2s}
+.row .nm small{display:block;font-weight:400;color:var(--mute);font-size:13px}
+.track{height:8px;background:var(--track);border-radius:999px;overflow:hidden;position:relative}
+.track i{display:block;height:100%;background:var(--acc);border-radius:999px}
+.track i.q{background:var(--acc2)}
+.track b{position:absolute;top:0;bottom:0;width:2px;background:var(--ink);opacity:.7}
+@keyframes grow{from{transform:scaleX(0)}}
+.more3{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:18px}.lk{display:flex;flex-direction:column;gap:6px;text-decoration:none;color:inherit;transition:transform .2s,border-color .2s}.lk:hover{transform:translateY(-2px);border-color:var(--acc2)}.lk b{font:600 clamp(28px,3vw,36px)/1.05 "Inter Tight",sans-serif;letter-spacing:-.02em}.lk>span:last-child{color:var(--mute);font-size:14.5px}@media(max-width:900px){.more3{grid-template-columns:minmax(0,1fr)}}.row.r2{grid-template-columns:minmax(0,1fr) auto}.row .val{font:600 15px "Inter Tight",sans-serif;font-variant-numeric:tabular-nums;white-space:nowrap;text-align:right;min-width:4.8em}
+.note{border:1px dashed var(--line);border-radius:20px;padding:18px 20px;font-size:15px}
+.note ul{margin:8px 0 0;padding-left:18px}
+.note li{margin:5px 0}
+.calc{display:flex;flex-wrap:wrap;align-items:center;gap:10px;margin:4px 0 12px;font-size:15px;color:var(--mute)}
+.calc input{width:5em;height:40px;border:1px solid var(--line);border-radius:12px;padding:0 10px;font-size:16px;background:var(--bg);font-weight:600;color:var(--ink)}
+.calc .hhres{display:inline-flex;align-items:baseline;gap:8px;white-space:nowrap;margin-left:auto}
+@media(max-width:600px){.calc .hhres{margin-left:0;width:100%}}
+.calc .tot{font:600 24px "Inter Tight",sans-serif;letter-spacing:-.02em;color:var(--acc)}
+.scroll{overflow-x:auto;-webkit-overflow-scrolling:touch}
+table{border-collapse:collapse;width:100%;font-size:14.5px}
+th{font-size:13px;color:var(--mute);font-weight:500;text-align:left;padding:10px 8px;border-bottom:1px solid var(--line);white-space:nowrap;cursor:pointer;user-select:none}
+th.n,td.n{text-align:right}
+th[aria-sort]{color:var(--ink)}
+th[aria-sort]::after{content:" ↓"}
+th[aria-sort=ascending]::after{content:" ↑"}
+td{padding:11px 8px;border-bottom:1px solid var(--line);vertical-align:middle}
+td.n{font-variant-numeric:tabular-nums;white-space:nowrap}
+td .nm{font-weight:500}
+td .sub2{display:block;color:var(--mute);font-size:13px}
+tr.click{cursor:pointer}
+tr.click:hover td{background:var(--chip)}
+tr.open td{background:var(--chip)}
+tr.det td{background:var(--chip);padding:6px 14px 18px}
+.tbar{display:flex;flex-wrap:wrap;gap:10px;align-items:center;margin:4px 0 8px}
+.tbar input[type=search]{height:40px;border:1px solid var(--line);border-radius:999px;padding:0 16px;font-size:16px;width:min(300px,100%);background:var(--chip);outline:none}
+.tbar input[type=search]:focus{border-color:var(--acc)}
+.tbar select{height:40px;border:1px solid var(--line);border-radius:999px;padding:0 12px;background:var(--chip);font-size:14.5px}
+.count{font-size:13px;color:var(--mute);font-variant-numeric:tabular-nums}
+.more{margin-top:14px;border:1px solid var(--line);background:var(--bg);border-radius:999px;padding:0 18px;height:42px;font-weight:500;cursor:pointer}
+.more:hover{background:var(--chip)}
+.spark{display:block;width:96px;height:26px;color:var(--acc)}
+.org{display:grid;grid-template-columns:minmax(0,.8fr) minmax(0,1fr) minmax(0,1fr);gap:18px 30px;align-items:start}
+.org .big{font:600 clamp(34px,3.6vw,46px)/1 "Inter Tight",sans-serif;letter-spacing:-.04em;font-variant-numeric:tabular-nums}
+.org .lbl{font-size:13.5px;color:var(--mute);margin:3px 0 14px}
+.hist h4{font:500 13.5px Inter,sans-serif;color:var(--mute);margin:0 0 8px}
+.hcols{display:flex;align-items:flex-end;gap:3px;height:96px;border-bottom:1px solid var(--line);padding-bottom:1px}
+.hcols i{flex:1;background:var(--acc);border-radius:4px 4px 1px 1px;min-height:2px;opacity:.9;transform-origin:bottom;animation:rise .7s cubic-bezier(.2,.7,.2,1) both}
+@keyframes rise{from{transform:scaleY(0)}}
+.hx{display:flex;justify-content:space-between;font-size:13px;color:var(--mute);margin-top:5px;font-variant-numeric:tabular-nums}
+.hist p{font-size:14px;margin:10px 0 0}
+.agrid{display:grid;grid-template-columns:repeat(auto-fill,minmax(250px,1fr));gap:12px}
+.acard{border:1px solid var(--line);background:var(--card);border-radius:20px;padding:16px 18px;text-decoration:none;display:flex;flex-direction:column;gap:8px;transition:border-color .2s,transform .2s}
+.acard:hover{border-color:var(--acc);transform:translateY(-2px)}
+.acard .t{font:600 16px/1.25 "Inter Tight",sans-serif}
+.acard .n{font:600 28px/1 "Inter Tight",sans-serif;letter-spacing:-.03em;font-variant-numeric:tabular-nums}
+.acard .s{font-size:13px;color:var(--mute)}
+.acard .hcols{height:44px}
+.prog{display:grid;gap:4px;margin:4px 0}
+.prog .top{display:flex;flex-wrap:wrap;justify-content:space-between;gap:2px 10px;font-size:14px}
+.prog .top b{font-weight:600;font-variant-numeric:tabular-nums;white-space:nowrap}
+.prog .track{height:12px}
+.btn{height:50px;border:0;border-radius:999px;padding:0 22px;background:var(--ink);color:var(--bg);font-weight:600;cursor:pointer}
+.btn.sm{height:42px}
+.chips{display:flex;flex-wrap:wrap;gap:8px;margin-top:12px}
+.chips button,.chip{height:36px;padding:0 14px;border-radius:999px;border:1px solid var(--line);background:var(--bg);cursor:pointer;font-size:14px;color:var(--mute);transition:all .2s}
+.chips button:hover{color:var(--ink);border-color:var(--faint)}
+.tag{display:inline-block;font-size:12.5px;font-weight:500;color:var(--mute);background:var(--chip);border-radius:999px;padding:2px 9px;white-space:nowrap}
+.log{border-left:3px solid var(--acc);padding-left:14px;margin:10px 0}
+.gap{display:grid;grid-template-columns:auto minmax(0,1fr);gap:4px 14px;padding:14px 0;border-bottom:1px solid var(--line)}
+.gap:last-child{border-bottom:0}
+.gap .badge{font-size:12.5px;font-weight:600;border-radius:999px;padding:3px 10px;white-space:nowrap;align-self:start;margin-top:2px;background:var(--chip);color:var(--mute)}
+.gap .badge.have{background:color-mix(in oklab,var(--acc) 16%,transparent);color:var(--acc)}
+.gap p{margin:2px 0 0;color:var(--mute);font-size:14.5px}
+.rise{animation:fin .5s cubic-bezier(.2,.7,.2,1) both}
+@keyframes fin{from{opacity:0;transform:translateY(10px)}to{opacity:1;transform:none}}
+footer{border-top:1px solid var(--line);padding-block:28px 90px;color:var(--mute);font-size:14px}
+.sr{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0)}
+.hcols i.on{background:var(--ink)}
+.htip{position:fixed;z-index:60;pointer-events:none;background:var(--ink);color:var(--bg);font-size:13px;padding:6px 10px;border-radius:9px;max-width:260px;opacity:0;transition:opacity .12s;transform:translate(-50%,calc(-100% - 10px))}
+.htip b{font-weight:600}
+.mix{display:flex;height:14px;border-radius:999px;overflow:hidden;background:var(--track);margin:10px 0 8px}
+.mix i{display:block;height:100%}
+.leg{display:flex;flex-wrap:wrap;gap:6px 14px;font-size:13px;color:var(--mute)}
+.leg span{display:inline-flex;align-items:center;gap:6px}
+.leg i{width:9px;height:9px;border-radius:3px;display:inline-block}
+.trail{display:flex;flex-direction:column;align-items:center;gap:0;margin:0 auto 0}
+.trail a,.trail span{font:500 17px/1.2 "Inter Tight",sans-serif;text-decoration:none;color:var(--mute);padding:4px 10px;border-radius:999px;text-align:center}
+.trail a:hover{color:var(--ink);background:var(--chip)}
+.trail .ln{width:1px;height:14px;background:var(--line);padding:0}
+.node{border:1px solid var(--line);background:var(--card);border-radius:24px;padding:clamp(18px,2.6vw,30px)}
+.node h2{font-size:clamp(24px,2.8vw,32px)}
+.nstats{display:flex;flex-wrap:wrap;gap:14px 40px;margin:14px 0 22px}
+.nstats div{min-width:0}
+.nstats b{display:block;font:600 clamp(28px,3vw,38px)/1 "Inter Tight",sans-serif;letter-spacing:-.035em;font-variant-numeric:tabular-nums}
+.nstats span{font-size:13.5px;color:var(--mute)}
+.ncharts{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:22px 30px}
+.kids{display:grid;grid-template-columns:repeat(auto-fill,minmax(230px,1fr));gap:12px;margin-top:18px}
+.kid[hidden]{display:none}
+.kid{position:relative;border:1px solid var(--line);border-radius:18px;padding:14px 16px 40px;text-decoration:none;background:var(--bg);transition:background .2s,color .2s,border-color .2s,transform .2s;min-height:104px}
+.kid:hover,.kid:focus-visible{background:var(--ink);color:var(--bg);border-color:var(--ink);transform:translateY(-2px)}
+.kid .t{font:600 15.5px/1.3 "Inter Tight",sans-serif;display:block}
+.kid .s{font-size:13px;opacity:.7;display:block;margin-top:4px;font-variant-numeric:tabular-nums}
+.kid .c{position:absolute;right:12px;bottom:12px;min-width:26px;height:26px;border-radius:999px;background:var(--ink);color:var(--bg);font-size:12px;font-weight:600;display:grid;place-items:center;padding:0 7px}
+.kid:hover .c{background:var(--bg);color:var(--ink)}
+.kid .bar1{position:absolute;left:16px;right:52px;bottom:18px;height:4px;border-radius:999px;background:var(--track);overflow:hidden}
+.kid .bar1 i{display:block;height:100%;background:var(--acc)}
+@keyframes pulse{50%{opacity:.25}}
+@media(max-width:900px){.ncharts{grid-template-columns:minmax(0,1fr) minmax(0,1fr)}}
+@media(max-width:600px){.kids{grid-template-columns:repeat(2,minmax(0,1fr));gap:8px}.kid{min-height:92px;padding:12px 12px 34px}.kid .t{font-size:14px}.kid .bar1{left:12px;right:46px;bottom:15px}.kid .c{right:9px;bottom:9px}.ncharts{grid-template-columns:minmax(0,1fr)}.chat{width:100vw;border-left:0}}
+@media(max-width:1060px){.org{grid-template-columns:minmax(0,1fr) minmax(0,1fr)}.org>:first-child{grid-column:1/-1}}
+@media(max-width:900px){.feat{grid-template-columns:minmax(0,1fr)}.g3{grid-template-columns:minmax(0,1fr)}}
+@media(max-width:1180px){.bar{gap:6px 10px;min-height:56px;padding-block:8px 0}nav.main{order:3;width:100%;overflow-x:auto;scrollbar-width:none;padding-bottom:6px;-webkit-mask-image:linear-gradient(90deg,#000 88%,transparent);mask-image:linear-gradient(90deg,#000 88%,transparent)}nav.main::-webkit-scrollbar{display:none}nav.main a{padding:7px 10px}}
+@media(max-width:760px){.g2{grid-template-columns:minmax(0,1fr)}.tools-r{margin-left:auto}.search{width:min(200px,46vw)}.results{position:fixed;left:12px;right:12px;top:58px;width:auto;max-height:65vh}}
+@media(max-width:600px){.seg button{font-size:13px;padding:0 9px}.kpi{padding:14px}.kpi .v{font-size:24px}table{font-size:13px}th,td{padding:8px 5px}.hide-s{display:none}.fig{min-height:260px}.row{grid-template-columns:minmax(0,1fr) auto}.row .track{grid-column:1/3;grid-row:2}.org{grid-template-columns:minmax(0,1fr)}.card{border-radius:20px}.seg button{padding:0 11px}}
+@media(max-width:420px){.brand span{display:none}.tools-r{width:auto;flex:1}.search{width:auto;flex:1}}
+@media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}.draw{stroke-dashoffset:0}.fade{opacity:1}}
+
+/* Minneapolis additions on top of the state site's styles */
+.ibtn{height:36px;min-width:36px;padding:0 10px;border-radius:999px;border:1px solid var(--line);background:var(--bg);cursor:pointer;font-size:13.5px;color:var(--mute);display:inline-grid;place-items:center}
+.ibtn:hover{color:var(--ink);background:var(--chip)}
+.asof{display:inline-flex;align-items:center;gap:8px;font-size:13px;font-weight:500;color:var(--mute);background:var(--chip);border:1px solid var(--line);border-radius:999px;padding:3px 12px;margin:0 0 12px}
+.asof i{width:7px;height:7px;border-radius:50%;background:var(--acc)}
+.status{display:grid;grid-template-columns:repeat(6,minmax(0,1fr));gap:0;margin:14px 0 6px;counter-reset:st}
+.status li{list-style:none;position:relative;padding:26px 8px 0 0;font-size:13.5px;line-height:1.35;color:var(--mute)}
+.status li::before{content:"";position:absolute;left:0;right:0;top:9px;height:3px;background:var(--track)}
+.status li::after{content:"";position:absolute;left:0;top:3px;width:15px;height:15px;border-radius:50%;background:var(--bg);border:3px solid var(--track);box-sizing:border-box}
+.status li.done::before,.status li.done::after{background:var(--acc);border-color:var(--acc)}
+.status li.now::before{background:linear-gradient(90deg,var(--acc) 0 40%,var(--track) 40%)}
+.status li.now::after{border-color:var(--acc);background:var(--bg);box-shadow:0 0 0 4px color-mix(in oklab,var(--acc) 25%,transparent)}
+.status li b{display:block;color:var(--ink);font-weight:600;font-size:14px}
+.status li.now b{color:var(--acc)}
+@media(max-width:760px){.status{grid-template-columns:minmax(0,1fr);gap:0}.status li{padding:0 0 14px 28px}.status li::before{left:6px;right:auto;top:15px;bottom:-3px;width:3px;height:auto}.status li:last-child::before{display:none}.status li.now::before{background:var(--track)}}
+.tl{list-style:none;margin:0;padding:0}
+.tl li{display:grid;grid-template-columns:130px minmax(0,1fr);gap:4px 18px;padding:12px 0;border-bottom:1px solid var(--line);position:relative}
+.tl li:last-child{border-bottom:0}
+.tl .d{font:600 15px "Inter Tight",sans-serif;font-variant-numeric:tabular-nums}
+.tl .d small{display:block;font:500 12px Inter,sans-serif;color:var(--mute);margin-top:2px}
+.tl li.done .d small{color:var(--acc)}
+.tl li.today{background:color-mix(in oklab,var(--acc) 8%,transparent);border-radius:12px;padding-inline:10px;margin-inline:-10px}
+.tl .x{font-size:15px}
+.tl .x .src{margin-top:4px}
+@media(max-width:600px){.tl li{grid-template-columns:minmax(0,1fr)}}
+.pill{display:inline-block;font-size:12.5px;font-weight:600;border-radius:999px;padding:2px 10px;white-space:nowrap;background:var(--chip);color:var(--mute)}
+.pill.pass{background:color-mix(in oklab,var(--acc) 16%,transparent);color:var(--acc)}
+.pill.fail{background:color-mix(in oklab,#dc2626 14%,transparent);color:light-dark(#b91c1c,#f87171)}
+.issue{border-top:1px solid var(--line);padding:18px 0}
+.issue:first-of-type{border-top:0;padding-top:4px}
+.issue h3{font-size:18px;margin-bottom:6px}
+.issue .p{margin:0 0 12px;max-width:80ch}
+.sides{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}
+.side{border:1px solid var(--line);border-radius:16px;padding:12px 16px;background:var(--bg)}
+.side h4{font:600 13px Inter,sans-serif;color:var(--mute);margin:0 0 6px;text-transform:uppercase;letter-spacing:.04em}
+.side ul{margin:0;padding-left:18px;font-size:14.5px}
+.side li{margin:4px 0}
+@media(max-width:760px){.sides{grid-template-columns:minmax(0,1fr)}}
+.cols{position:relative;min-height:240px}
+.cols>svg{position:absolute;inset:0;width:100%;height:100%;overflow:visible}
+.chg.up{color:light-dark(#0c6b43,#6ee7b7)}
+.chg.dn{color:light-dark(#9a3412,#fdba74)}
+.two{display:grid;grid-template-columns:minmax(0,1fr) auto auto;gap:4px 16px;align-items:center;padding:8px 0;border-bottom:1px solid var(--line);font-size:14.5px}
+.two:last-child{border-bottom:0}
+.two .val{font:600 15px "Inter Tight",sans-serif;font-variant-numeric:tabular-nums;text-align:right;white-space:nowrap}
+.two.h{font-size:12.5px;color:var(--mute);font-weight:500}
+.two.h .val{font:500 12.5px Inter,sans-serif;color:var(--mute)}
+.lede{font-size:17px;max-width:70ch;margin:0}
+.big3{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px}
+@media(max-width:900px){.big3{grid-template-columns:minmax(0,1fr)}}
+.opt{border:1px solid var(--line);border-radius:18px;padding:14px 16px;background:var(--bg);display:flex;flex-direction:column;gap:4px}
+.opt .v{font:600 30px/1 "Inter Tight",sans-serif;letter-spacing:-.03em;font-variant-numeric:tabular-nums}
+.opt .l{font-size:14px;color:var(--mute)}
+.opt.acc .v{color:var(--acc)}
+.chlist{display:grid;gap:0}
+.chlist .row{grid-template-columns:minmax(0,1fr) auto auto}
+.chlist .fte{font-size:12.5px;color:var(--mute);white-space:nowrap;font-variant-numeric:tabular-nums}
+td .pill{font-size:12px}
+.kpi .s{font-size:12.5px;color:var(--faint)}
+.note p{margin:6px 0 0}
+.mini{font-size:13px;color:var(--mute)}
+.navnote{font-size:13px;color:var(--mute);margin:6px 0 0}
+.skip{position:absolute;left:-999px;top:8px;z-index:100;background:var(--ink);color:var(--bg);padding:8px 14px;border-radius:999px}
+.skip:focus{left:12px}
+
+.show-s{display:none}
+@media(max-width:600px){.show-s{display:inline}}
+.amends{display:grid;gap:0}
+.amend{padding:14px 0;border-bottom:1px solid var(--line)}
+.amend:last-child{border-bottom:0}
+.amend .ah{display:flex;flex-wrap:wrap;gap:6px 12px;align-items:flex-start;justify-content:space-between}
+.amend h3{margin:0;font-size:16.5px}
+.amend p{margin:4px 0 0;font-size:15px;max-width:85ch}
+.amend .aa{color:var(--mute);font-size:14px}
+main:focus{outline:none}
+
+</style>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="top"><div class="wrap bar">
+<a class="brand" href="#/"><i></i><span>Minneapolis Money Ledger</span></a>
+<nav class="main" id="nav" aria-label="Main"><a href="#/">Overview</a><a href="#/proposals">2027 proposals</a><a href="#/timeline">Timeline</a><a href="#/revenue">Revenue</a><a href="#/spending">Spending</a><a href="#/departments">Departments</a><a href="#/taxes">Property taxes</a><a href="#/capital">Capital &amp; debt</a><a href="#/about">Sources</a></nav>
+<div class="tools-r">
+<div class="search"><svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><circle cx="7" cy="7" r="5"/><path d="M11 11l4 4"/></svg><label class="sr" for="q">Search departments and topics</label><input id="q" type="search" placeholder="Search" autocomplete="off"><div class="results" id="res" role="listbox"></div></div>
+<button class="ibtn sharebtn" id="share" type="button" aria-label="Share this page" title="Share this page"><svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 12v7a1 1 0 0 0 1 1h14a1 1 0 0 0 1-1v-7M16 6l-4-4-4 4M12 2v13"/></svg></button>
+<div class="theme" id="theme" role="group" aria-label="Color theme">
+<button type="button" data-t="light" aria-pressed="false" title="Light" aria-label="Light theme"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M2 12h2M20 12h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4"/></svg></button>
+<button type="button" data-t="auto" aria-pressed="true" title="Match device" aria-label="Match device theme"><svg viewBox="0 0 24 24"><rect x="3" y="4" width="18" height="12" rx="2"/><path d="M8 20h8M12 16v4"/></svg></button>
+<button type="button" data-t="dark" aria-pressed="false" title="Dark" aria-label="Dark theme"><svg viewBox="0 0 24 24"><path d="M21 12.8A9 9 0 1 1 11.2 3a7 7 0 0 0 9.8 9.8z"/></svg></button>
+</div></div>
+</div></header>
+<div class="htip" id="htip" role="status"></div>
+<div class="toast" id="toast" role="status"></div>
+<main id="main" tabindex="-1"><div class="wrap page-head"><p class="sub">Loading…</p></div></main>
+<footer><div class="wrap">An independent, nonpartisan guide built only from public records. Not affiliated with the City of Minneapolis. Every figure links to its source; methods and known gaps are on the <a href="#/about">Sources</a> page. Status as of December 10, 2026. Companion to the statewide <i>Minnesota Money Ledger</i>.</div></footer>
+<script>
+const D={"asof":"2026-12-10","asofText":"December 10, 2026","pop":{"2016":413645,"2017":422326,"2018":425403,"2019":435885,"2020":429954,"2021":435105,"2022":429292,"2023":432388,"2024":435483,"2025":432603},"cpi":{"2015":237.017,"2016":240.007,"2017":245.12,"2018":251.107,"2019":255.657,"2020":258.811,"2021":270.97,"2022":292.655,"2023":304.702,"2024":313.689,"2025":321.943},"cols":["2024 actual","2025 actual","2026 adopted","2027 proposed","2028 planned"],"revCat":{"Taxes":[526.474,552.553,617.57,673.814,719.986],"Licenses and Permits":[51.684,41.835,44.846,44.675,45.118],"Intergovernmental Revenues":[219.254,259.016,266.825,224.532,199.517],"Charges for Services and Sales":[672.59,708.101,729.413,777.147,814.375],"Fines and Forfeits":[5.975,6.552,7.894,6.105,6.751],"Bond Activity":[93.89,84.326,196.165,226.972,205.481],"Special Assessments":[39.108,37.986,39.825,52.413,43.035],"Non-Operating":[39.669,39.361,29.2,30.514,31.001],"Rents":[53.696,59.07,61.811,68.744,68.954],"Miscellaneous":[22.751,32.884,24.429,55.153,52.624],"Total Revenues":[1725.105,1821.686,2017.98,2160.068,2186.842]},"expCat":{"Salaries and Wages":[444.098,485.556,470.119,511.916,532.671],"Contractual Services":[739.456,767.799,621.064,972.964,967.755],"Operating Costs":[195.145,194.36,183.179,231.819,236.48],"Fringes":[186.518,197.302,190.177,202.549,210.944],"Capital Equipment":[219.573,253.706,575.882,227.895,205.023],"Transfers":[10.814,4.819,5.785,6.066,6.066],"Total Expenditures":[1795.604,1903.542,2046.206,2153.208,2158.938]},"gfExpCat":{"Salaries and Wages":[313.006,346.419,334.972,369.474,384.442],"Contractual Services":[84.893,91.428,97.646,98.297,104.449],"Internal Service Charges":[86.296,91.589,97.272,106.521,110.782],"Operating Costs":[18.813,19.568,16.011,15.642,15.657],"Fringes":[121.13,134.445,137.553,144.949,151.08],"Capital Equipment":[12.955,7.265,5.987,3.276,3.276],"Total Expenditures":[637.093,690.715,689.442,738.16,769.686]},"gfRev":{"Taxes":[338.298,369.794,414.875,465.112,496.584],"Licenses and Permits":[50.282,40.2,43.922,43.73,44.156],"Intergovernmental Revenues":[91.69,93.234,91.66,95.132,95.197],"Charges for Services and Sales":[57.505,64.488,62.915,64.684,67.484],"Fines and Forfeits":[5.589,6.003,5.528,5.605,5.751],"Special Assessments":[5.524,6.595,5.882,6.002,6.002],"Non-Operating":[16.644,16.647,16.922,13.465,13.732],"Rents":[1.343,1.272,1.639,1.481,1.481],"Miscellaneous":[2.043,2.434,11.175,3.846,2.146],"Transfers":[89.957,46.815,53.54,54.037,53.97],"Total Revenues":[658.875,647.483,708.057,753.094,786.503]},"allRev":{"Taxes":[526.474,552.553,617.57,673.814,719.986],"Licenses and Permits":[51.684,41.835,44.846,44.675,45.118],"Intergovernmental Revenues":[219.254,259.016,266.825,224.532,199.517],"Charges for Services and Sales":[672.59,708.101,729.413,777.147,814.375],"Fines and Forfeits":[5.975,6.552,7.894,6.105,6.751],"Bond Activity":[93.89,84.326,196.165,226.972,205.481],"Special Assessments":[39.108,37.986,39.825,52.413,43.035],"Non-Operating":[39.669,39.361,29.2,30.514,31.001],"Rents":[53.696,59.07,61.811,68.744,68.954],"Miscellaneous":[22.751,32.884,24.429,55.153,52.624],"Transfers":[264.215,280.506,132.202,138.412,150.121],"Total Revenues":[1989.321,2102.191,2150.182,2298.481,2336.963]},"deptAll":{"311 Service Center":[6.475,6.786,7.088,7.755,8.039],"911":[12.653,15.37,15.058,16.54,17.254],"Arts & Cultural Affairs":[2.298,3.662,6.443,6.01,5.909],"Assessing":[8.336,7.35,7.429,6.932,7.196],"Capital Improvements":[263.415,238.55,376.455,368.099,346.315],"City Council":[5.495,5.546,5.857,5.752,5.886],"Civil Rights":[6.965,7.779,8.134,7.587,7.955],"Communications":[2.614,2.959,4.003,3.77,3.93],"Community Planning & Economic Development":[156.415,138.854,124.756,123.336,119.835],"Convention Center/Downtown Assets":[61.878,67.603,72.22,75.214,77.612],"Debt Service":[88.028,119.004,130.599,149.932,132.467],"Emergency Management":[2.087,2.188,2.307,2.433,2.379],"Finance and Property Services":[64.964,69.394,65.114,75.785,77.638],"Fire":[89.798,99.737,95.746,110.159,114.158],"General Fund Contingency":[0.0,0.0,7.46,7.46,7.737],"General Liability Self-Insurance":[5.329,3.112,16.306,20.55,20.55],"General Revenues":[0.0,0.0,7.231,17.078,17.045],"Health":[51.217,49.331,50.516,45.381,44.745],"HUD Projects - Non-Departmental":[0.092,0.089,0.089,0.089,0.089],"Human Resources":[14.568,11.433,11.447,11.244,11.7],"Information Technology":[56.082,47.244,48.212,50.287,50.717],"Intergovernmental Relations":[1.355,1.466,1.518,1.473,1.532],"Mayor's Office":[2.87,2.59,3.288,3.359,3.484],"Neighborhood & Community Relations":[12.128,12.093,12.682,8.154,8.13],"Neighborhood Safety":[18.478,11.652,10.515,9.731,10.043],"Office of City Attorney":[22.046,23.543,22.901,24.512,25.637],"Office of City Auditor":[2.549,2.885,2.27,2.145,2.24],"Office of City Clerk":[16.595,15.002,19.946,14.808,21.669],"Office of Community Safety Administration":[2.209,3.636,2.124,2.039,2.128],"Office of Public Service Administration":[3.559,3.154,3.048,2.866,2.976],"Pensions":[24.194,24.194,24.194,24.194,24.194],"Performance Management and Innovation":[1.652,1.27,1.399,1.118,1.194],"Police":[221.935,252.938,229.262,249.565,258.752],"Public Works":[438.953,465.496,487.304,517.987,530.797],"Racial Equity, Inclusion and Belonging":[1.742,1.68,1.128,0.677,0.701],"Regulatory Services":[29.966,30.209,31.683,35.106,36.562],"Self-Insurance":[79.868,94.92,104.829,118.209,123.87],"Transfers":[248.227,273.653,124.11,132.346,143.376],"Workers' Compensation Self-Insurance":[17.24,13.341,25.647,25.872,25.872],"Total Expenditures":[2044.275,2129.715,2170.316,2285.554,2302.315]},"deptGF":{"311 Service Center":[6.469,6.782,7.088,7.755,8.039],"911":[11.617,13.803,13.955,15.438,16.152],"Arts & Cultural Affairs":[1.452,2.588,3.603,3.135,3.184],"Assessing":[8.336,7.35,7.429,6.932,7.196],"City Council":[5.495,5.546,5.857,5.752,5.886],"Civil Rights":[6.27,7.327,7.612,7.393,7.751],"Communications":[2.609,2.959,4.003,3.77,3.93],"Community Planning & Economic Development":[46.981,46.826,54.838,54.862,56.46],"Emergency Management":[1.211,1.35,1.392,1.474,1.42],"Finance and Property Services":[28.14,29.317,28.727,35.015,36.094],"Fire":[87.494,97.227,94.888,108.59,112.498],"General Fund Contingency":[0.0,0.0,7.46,7.46,7.737],"General Revenues":[0.0,0.0,7.231,17.078,17.045],"Health":[24.483,27.226,28.687,26.029,26.64],"HUD Projects - Non-Departmental":[0.003,0.0,0.0,0.0,0.0],"Human Resources":[11.305,11.431,11.075,10.857,11.302],"Information Technology":[0.632,0.0,0.0,0.0,0.0],"Intergovernmental Relations":[1.348,1.466,1.518,1.473,1.532],"Mayor's Office":[2.87,2.59,3.288,3.359,3.484],"Neighborhood & Community Relations":[8.702,9.382,8.719,8.041,8.017],"Neighborhood Safety":[15.72,8.631,9.986,9.465,9.761],"Office of City Attorney":[21.845,23.289,22.677,24.257,25.375],"Office of City Auditor":[2.549,2.885,2.27,2.145,2.24],"Office of City Clerk":[14.557,13.083,17.921,12.761,19.608],"Office of Community Safety Administration":[2.209,3.623,2.124,2.039,2.128],"Office of Public Service Administration":[3.468,3.154,3.048,2.866,2.976],"Performance Management and Innovation":[1.649,1.204,1.399,1.118,1.194],"Police":[216.431,247.891,225.566,246.785,256.07],"Public Works":[72.902,82.123,74.96,76.99,79.166],"Racial Equity, Inclusion and Belonging":[1.549,1.68,1.128,0.677,0.701],"Regulatory Services":[28.798,29.985,30.997,34.648,36.103],"Transfers":[20.592,31.339,18.611,14.93,16.813],"Total Expenditures":[657.69,722.059,708.057,753.094,786.503]},"fte":{"311 Service Center":[45.0,43.0,43.0,43.0],"911":[93.0,92.0,92.0,92.0],"Arts & Cultural Affairs":[6.0,6.0,7.0,7.0],"Assessing":[38.0,38.0,34.0,34.0],"City Council":[41.0,41.0,39.0,39.0],"Civil Rights":[47.5,48.0,45.0,45.0],"Communications":[13.0,22.0,19.0,19.0],"Community Planning & Economic Development":[243.0,238.0,231.0,231.0],"Convention Center/Downtown Assets":[163.59,163.59,163.59,163.59],"Emergency Management":[9.5,9.5,9.5,9.5],"Finance and Property Services":[290.0,293.0,294.0,294.0],"Fire":[442.0,441.0,456.0,456.0],"Health":[172.1,172.5,168.5,168.5],"Human Resources":[64.0,62.0,56.0,56.0],"Information Technology":[108.0,108.0,108.0,108.0],"Intergovernmental Relations":[6.35,6.0,5.0,5.0],"Mayor's Office":[16.0,16.0,15.0,15.0],"Neighborhood & Community Relations":[23.0,23.5,19.0,19.0],"Neighborhood Safety":[17.0,17.0,38.0,38.0],"Office of City Attorney":[115.3,111.0,109.0,109.0],"Office of City Auditor":[18.0,14.0,12.0,12.0],"Office of City Clerk":[55.0,70.0,63.0,63.0],"Office of Community Safety Administration":[13.0,8.0,7.0,7.0],"Office of Public Service Administration":[12.0,12.0,10.0,10.0],"Performance Management and Innovation":[9.0,9.0,7.0,7.0],"Police":[971.01,969.0,991.0,991.0],"Public Works":[1035.37,1058.14,1054.45,1054.45],"Racial Equity, Inclusion and Belonging":[7.0,5.0,2.0,2.0],"Regulatory Services":[198.9,195.9,186.9,186.9],"Total Authorized FTEs":[4272.62,4292.13,4284.94,4284.94]},"fteCols":["2025","2026","2027 proposed","2028 planned"],"funds":[["General Fund",[657.69,722.059,708.057,753.094,786.503]],["Special revenue funds",[395.756,354.141,308.95,307.409,306.465]],["Enterprise funds (water, sewer, trash, parking)",[369.672,392.677,503.219,557.051,547.625]],["Internal service funds",[252.213,247.611,286.1,318.317,325.823]],["Capital project funds",[241.804,286.241,249.3,232.832,228.807]],["Debt service funds",[86.369,114.102,85.777,98.457,87.601]],["Capital for independent boards",[40.327,60.365,28.913,18.394,19.49]]],"lga":{"2027":82.063588,"gf":[71.66,71.734,71.871,72.142,72.142],"2026total":81.754808},"salesTax":{"Sales And Use Taxes":[37.466,33.772,34.364,35.188,35.855],"Entertainment Taxes":[24.018,30.421,31.39,32.607,33.743],"Food Taxes":[11.382,10.273,11.076,11.517,11.919],"Liquor Taxes":[4.848,4.383,4.733,4.915,5.08],"Lodging Taxes":[9.614,8.712,9.274,9.648,9.989],"Total Revenues":[87.328,87.561,90.837,93.875,96.586]},"levyParts":[["City General Fund",361.100552,413.016683],["Park Board",94.956722,97.33064],["Bond redemption (debt)",59.24,63.088],["Permanent improvement (pay-as-you-go capital)",5.571,11.85],["Closed pension funds",11.942323,9.942],["Teachers' retirement (TRA)",1.632323,1.632323],["Municipal Building Commission",5.0,3.875],["Public Housing Authority (MPHA)",5.0,5.0],["Board of Estimate & Taxation",0.102136,0.102136]],"levyTotal":{"2026":544.545056,"2027":605.836782},"levyPlan":[[2027,605.837,11.3],[2028,644.677,6.4],[2029,667.927,3.6],[2030,695.369,4.1],[2031,721.435,3.7],[2032,757.399,5.0]],"levyACFR":{"2015":287.63,"2016":297.58,"2017":313.941,"2018":331.208,"2019":349.971,"2020":374.309,"2021":395.827,"2022":417.419,"2023":444.387,"2024":467.038,"2025":499.011},"levyPct":[[2019,5.67,"b2019"],[2020,6.95,"b2020"],[2021,5.75,"b2021"],[2022,5.45,"n2022"],[2023,6.5,"n2023"],[2024,6.2,"n2024"],[2025,6.8,"n2025"],[2026,8.0,"rec"],[2027,11.3,"rec"]],"per1000":[["Police",223],["Other public service departments",185],["Capital and debt",124],["Fire",98],["Public Works",70],["Pensions and other",55],["Mayor, Council, Attorney, Clerk, Auditor",44],["Other community safety departments",26],["Park Board",161],["Public Housing Authority",8],["Municipal Building Commission",6]],"emv":[["Residential",40606417300,41753015800],["Apartment",13357083100,13660808200],["Commercial",8306412900,7627525600],["Industrial",2374527800,1957063200],["Farm and other",26439900,18812800]],"emvTotal":[64670881000,65017225600],"cip":{"years":[2027,2028,2029,2030,2031,2032],"dept":[["Public Works",[313.552,303.59,260.121,221.195375,248.506625,226.349338]],["Property Services",[25.8035,12.4355,11.725,12.5,2.0,0]],["Park Board",[16.319,16.865,17.432,18.022,18.636,18.636]],["Municipal Building Commission",[2.075,2.625,3.75,0.575,0,0]],["Arts & Cultural Affairs",[1.725,1.575,1.125,1.153125,1.187719,1.22335]]],"total":[359.4745,337.0905,294.153,253.4455,270.330344,246.208688],"src2027":[["Borrowing repaid by property taxes",114.972],["Utility revenue bonds",111.25],["Federal grants",41.105],["State road aid (MSA)",16.6],["Special assessments",15.706],["Water, sewer, stormwater and parking revenue",31.007],["Other services provided",8.1],["General Fund cash",8.198],["County grants",7.5915],["Other",4.945]],"streetAvg":73.6,"tip2027":11.85,"tip6":43.4},"acfr":{"years":[2016,2017,2018,2019,2020,2021,2022,2023,2024,2025],"exp":{"Public safety":[390.1,323.5,294.8,295.2,341.7,258.2,305.8,362.0,354.8,458.2],"Public works":[106.7,58.2,96.9,154.3,209.0,139.5,122.4,142.9,164.5,168.1],"Community planning & economic development":[181.5,149.1,173.4,196.5,186.6,194.2,228.5,198.4,212.5,209.9],"General government":[128.1,102.2,103.8,31.3,25.1,85.6,117.5,139.4,166.2,144.8],"Health and welfare":[25.5,25.5,25.0,26.6,32.2,35.5,43.0,36.2,51.7,47.9],"Culture and recreation":[7.5,11.3,9.1,9.5,11.9,6.0,9.5,14.5,11.0,16.9],"Interest on debt":[13.6,15.1,18.1,19.0,20.6,17.5,19.0,19.1,18.7,21.8],"Business-type activities (utilities, parking, some CPED)":[247.5,243.1,264.2,254.9,253.2,240.1,270.9,267.8,319.9,332.6]},"total":[1100.6,927.9,985.2,987.4,1080.2,976.6,1116.6,1180.3,1299.3,1400.1],"rev":{"Property taxes (incl. fiscal disparities)":[247.7,278.1,271.2,287.0,308.1,329.0,369.8,383.1,393.8,398.6],"Local sales & entertainment taxes":[80.9,83.3,89.8,89.2,49.3,33.1,66.7,77.6,87.3,87.9],"Franchise fees on utilities":[29.5,32.1,34.8,32.4,31.2,33.6,41.1,40.5,44.3,47.1],"Local Government Aid":[68.4,68.5,69.7,69.8,71.8,68.8,68.8,65.5,75.8,80.3],"Grants (operating and capital)":[151.9,155.7,145.5,142.2,167.8,148.6,261.8,242.4,249.9,213.9],"Charges for services (incl. utility bills)":[426.7,453.6,459.0,506.8,420.5,426.7,503.9,470.7,532.9,534.4]},"gfBal":[107.5,117.1,104.2,128.0,167.7,142.8,173.7,210.4,209.2,137.5],"debt":[763.6,764.9,782.4,852.0,830.0,879.1,897.4,904.5,929.1,959.8],"debtPerCap":[1851,1849,1853,2003,1904,2045,2066,2070,2134,2219],"pension":{"gov":327.343,"bta":31.777,"primary":359.12,"withUnits":397.172},"gf2025":{"orig":687.228,"final":730.97,"over":9.016,"safetyOver":28.265}}};
+/* Hand-written content. Every figure here is copied from a source listed in SRC; the key is given next to it. */
+const SRC={
+ rec:["2027-28 Mayor's Recommended Budget (City of Minneapolis budget book, Aug. 12, 2026)","https://city-minneapolis-mn-cleardoc.cleargov.com/26434/1075728/d","2024–2025 actuals, 2026 adopted, 2027 proposed, 2028 planned, 2027–2032 plans"],
+ adopted26:["2026 Adopted Budget (City of Minneapolis, on LIMS)","https://lims.minneapolismn.gov/Download/FileV2/52795/2026%20Adopted%20Budget%20-%20reduced%20file%20size.pdf","Linked only. This site could not open LIMS files; 2026 adopted figures come from the 2027-28 budget book"],
+ budget:["City budget pages: process, planning steps, quick facts, archive","https://www.minneapolismn.gov/government/budget/","Process steps; 2024–2025 headline totals"],
+ steps:["Budget planning steps (City of Minneapolis)","https://www.minneapolismn.gov/government/budget/planning-steps/","Process"],
+ quick:["Budget quick facts (City of Minneapolis)","https://www.minneapolismn.gov/government/budget/quick-facts/","2024 and 2025 headline totals"],
+ lgaweb:["Local Government Aid page (City of Minneapolis)","https://www.minneapolismn.gov/government/budget/local-government-aid/","2026 LGA"],
+ archive:["Budget archive (City of Minneapolis)","https://www.minneapolismn.gov/government/budget/budget-archive/","Index of adopted budgets 2011–2026"],
+ acfr:["2025 Annual Comprehensive Financial Report (ACFR), City of Minneapolis","https://www.minneapolismn.gov/media/-www-content-assets/documents/2025-City-of-Minneapolis-Annual-Comprehensive-Financial-Report.pdf","2015–2025 levies, spending, revenue, fund balance, debt, pensions, population"],
+ b2019:["2019 Council Adopted Budget","https://www.minneapolismn.gov/media/-www-content-assets/documents/2019-adopted-budget.pdf","2019 total and levy change"],
+ b2020:["2020 Council Adopted Budget","https://www.minneapolismn.gov/media/-www-content-assets/documents/2020-adopted-budget_edited.pdf","2020 total and levy change"],
+ b2021:["2021 Council Adopted Budget","https://www.minneapolismn.gov/media/-www-content-assets/documents/2021-Adopted-Budget.pdf","2021 total and levy change"],
+ s2022:["Mayor Frey, 2022 Recommended Budget Address","https://www.minneapolismn.gov/government/mayor/speeches/2022-recommended-budget-address/","2022 levy (5.45%)"],
+ s2023:["Mayor Frey, 2023-24 Recommended Budget Address","https://minneapolismn.gov/government/mayor/speeches/2023-24-recommended-budget-address/","2023 levy (6.5%)"],
+ f2023:["FOX 9: Minneapolis City Council approves 2023 budget (Dec. 6, 2022)","https://www.fox9.com/news/minneapolis-city-council-approves-2023-budget","2023 adopted levy and total"],
+ m2024:["Mayor Frey weekly update: Mayor signs 2024 budget (Dec. 11, 2023)","https://content.govdelivery.com/accounts/MPLS/bulletins/37f7238","2024 levy (6.2%) and total"],
+ mpr2025:["MPR News: Council overrides Mayor's veto of 2025 budget (Dec. 12, 2024)","https://www.mprnews.org/story/2024/12/12/minneapolis-city-council-overrides-mayors-veto-of-2025-budget","2025 veto override vote"],
+ n2025:["City news: Mayor, City Council reach budget agreement (Dec. 16, 2025)","https://www.minneapolismn.gov/news/2025/december/budget/","2026 adoption vote"],
+ speech:["Mayor Frey, 2027 Recommended Budget Address (Aug. 12, 2026)","https://www.minneapolismn.gov/government/mayor/speeches/2027-recommended-budget-address/","2027 proposal"],
+ nAug12:["City news: Mayor Frey delivers 2027 budget address (Aug. 12, 2026)","https://www.minneapolismn.gov/news/2026/august/2027-budget/","2027 proposal"],
+ nAug12c:["City news: City Council takes up Mayor's 2027 Recommended Budget (Aug. 12, 2026)","https://www.minneapolismn.gov/news/2026/august/council-budget-next-steps/","Calendar; BET members"],
+ nSep14:["City news: City Council hears staff reports on budget recommendations (Sept. 14, 2026)","https://www.minneapolismn.gov/news/2026/september/2027councilbudgetpresentations/","Calendar"],
+ nSep29:["City news: 2027 budget public hearing dates (Sept. 29, 2026)","https://www.minneapolismn.gov/news/2026/september/2027budgetpublichearings/","Calendar; 7-vote rule"],
+ nOct16:["City news: Community listening sessions for 2027 budget (Oct. 16, 2026)","https://www.minneapolismn.gov/news/2026/october/2027budgetlisteningsessions/","Calendar"],
+ nNov9:["City news: City Council begins budget amendment process (Nov. 9, 2026)","https://www.minneapolismn.gov/news/2026/november/2027budgetamendmentprocessbegins/","BET maximum levy 11.87%; public input"],
+ nDec1:["City news: Council Tracking Report (Dec. 1, 2026)","https://www.minneapolismn.gov/news/2026/december/counciltrackingreport/","Remaining Council meetings"],
+ nDec8:["City news: City Council releases proposed amendments (Dec. 8, 2026)","https://www.minneapolismn.gov/news/2026/december/budget-amendments/","Amendment packet"],
+ nDec10:["City news: City Council begins markup process (Dec. 10, 2026)","https://www.minneapolismn.gov/news/2026/december/city-council-budget-markup-day1/","Dec. 10 markup results; next steps"],
+ lims:["2027 City Budget file on LIMS (amendment packets, markup summaries)","https://lims.minneapolismn.gov/file/2026-00942","Linked only; not readable by this site's tools"],
+ bc:["City Council Budget Committee","https://www.minneapolismn.gov/government/city-council/committees/budget/","Committee members"],
+ mprEx:["MPR News: Minneapolis' budget process explained (Dec. 10, 2026)","https://www.mprnews.org/story/2026/12/10/minneapolis-budget-process-explained","Veto override rule; Dec. 28 levy deadline"],
+ mprAug:["MPR News: Minneapolis mayor's budget proposal cuts staffing, raises property taxes (Aug. 12, 2026)","https://www.mprnews.org/story/2026/08/12/minneapolis-mayor-proposes-staffing-cuts-property-tax-increase","Context"],
+ minnpost:["MinnPost: With 58 amendments, Minneapolis City Council sets the stage for a budget battle (Dec. 2026)","https://www.minnpost.com/metro/2026/12/with-58-amendments-minneapolis-city-council-sets-the-stage-for-a-budget-battle/","Amendment authors and descriptions"],
+ fox9:["FOX 9: Minneapolis budget divide deepens as Frey threatens veto (Dec. 10, 2026)","https://www.fox9.com/news/minneapolis-budget-divide-deepens-frey-threatens-veto","Dec. 10 statements"],
+ cbs:["CBS Minnesota: Budget battle in Minneapolis continues (Dec. 10, 2026)","https://www.cbsnews.com/minnesota/news/minneapolis-city-council-debates-budget-amendments/","Dec. 10 statements"],
+ kstp10:["KSTP: Minneapolis City Council budget changes help taxpayers, mayor feels cuts pose big risks (Dec. 10, 2026)","https://kstp.com/kstp-news/top-news/minneapolis-city-council-budget-changes-help-taxpayers-mayor-feels-cuts-pose-big-risks/","Dec. 10 statements"],
+ kstp8:["KSTP: Minneapolis City Council's different budget ideas gain support (Dec. 2026)","https://kstp.com/kstp-news/top-news/minneapolis-city-councils-different-budget-ideas-gain-support-as-concerns-from-the-mayor-grow/","Council members' statements"],
+ kstpBet:["KSTP: Small group with big power: Minneapolis Board of Estimate & Taxation to set max property tax hike soon (2026)","https://kstp.com/kstp-news/top-news/small-group-with-big-power-minneapolis-board-of-estimate-taxation-to-set-max-property-tax-hike-soon/","Park Board levy request"],
+ ward7:["Ward 7 newsletter, Council Member Elizabeth Shaffer: Budget Issue 4 (Dec. 2, 2026)","https://content.govdelivery.com/accounts/MPLS/bulletins/434e3fc","Her stated reasons and plan"],
+ fox2026:["FOX 9: Minneapolis budget: Police double-time pay eliminated, 7.8% tax increase expected (Aug. 13, 2025)","https://www.fox9.com/news/minneapolis-budget-police-taxes-2026-proposal","2026 proposed levy (7.8%)"],
+ mpr2025a:["MPR News: Minneapolis City Council adopts 2025 budget (Dec. 11, 2024)","https://www.mprnews.org/story/2024/12/11/minneapolis-city-council-adopts-budget-2025","2025 proposed levy (8.1%)"],
+ ward8:["Ward 8 newsletter, Council Member Soren Stevenson: Budget update: Ward 8 budget amendments (Nov. 20, 2026)","https://content.govdelivery.com/accounts/MPLS/bulletins/433992c","Amendment authors and descriptions"],
+ fox9park:["FOX 9: Minneapolis Park Board warns of layoffs, rec center cuts in 2027 budget fight (Aug. 16, 2026)","https://fox9.com/news/minneapolis-park-board-warns-layoffs-rec-center-cuts-2027-budget-fight","Park Board's stated reasons"],
+ bls:["U.S. Bureau of Labor Statistics, CPI-U (all urban consumers), annual averages","https://www.bls.gov/cpi/","2016–2025"]
+};
+
+/* Department descriptions (plain-English summaries of each department page) and the budget changes the Mayor proposed.
+   Amounts are 2027, in dollars, from the department's "2027-28 budget changes" table in the budget book (SRC.rec). */
+const DEPT={
+ "Police":{g:"Community safety",d:"Answers 911 calls for police, investigates crimes and runs the police reform work required by the City's settlement with the Minnesota Department of Human Rights.",c:[["Overtime budget raised by $13.1M, to about $15.4M (the book forecasts 2026 overtime at $21.8M)",13100000,0],["Hire cadets and Community Service Officers (40 positions), plus tuition and uniforms",4335178,40],["Contracts (Hennepin County Jail, State Patrol, training, software, buildings)",3100000,0],["Cut 17 budgeted positions",-2102708,-17]],n:"The budget book says MPD's 2026 overtime budget was $2.3 million, while overtime cost $10.9 million by mid-2026 with $21.8 million forecast for the year. It says overtime is \"forecasted to remain above currently budgeted levels for most of 2027.\" The City Charter requires 731 sworn officers; the book says hiring is short of that."},
+ "Fire":{g:"Community safety",d:"Fights fires, answers medical and rescue calls, and inspects buildings for fire safety.",c:[["Overtime budget raised (the book says it has run $4M–$6M over budget each year)",3400000,0],["15 more firefighters: 3.75 paid by the General Fund…",454373,3.75],["…and 11.25 paid by an expected federal SAFER grant",1363120,11.25],["Utilities, equipment, IT and training costs",698000,0]]},
+ "911":{g:"Community safety",d:"Answers 911 calls and sends police, fire and medical help.",c:[["Keep a social worker inside 911 dispatch (contract with Hennepin County)",160000,0]]},
+ "Emergency Management":{g:"Community safety",d:"Plans for and coordinates the City's response to disasters and emergencies.",c:[]},
+ "Neighborhood Safety":{g:"Community safety",d:"Runs violence prevention and other public safety work that does not use police.",c:[["Hire 23 Community Safety Ambassadors as City employees",2276694,23],["Cut contracts for violence interrupters and violence prevention services",-2696120,0],["Cut 2 positions",-308589,-2],["Curfew/truancy program completed; its federal CDBG money is removed",-100000,0]]},
+ "Office of Community Safety Administration":{g:"Community safety",d:"Leads and coordinates the City's public safety departments.",c:[["Cut 1 position",-203109,-1]]},
+ "Public Works":{g:"Public services",d:"Builds and maintains streets, bridges, water, sewer and stormwater systems; picks up trash and recycling; plows snow.",c:[["Cut about 4.75 positions",-595089,-4.75],["Put 13 service workers on seasonal reserve from Thanksgiving to March 31 (snow and ice pilot)",-195444,-1.69],["Move part of one position's pay to the capital budget",-116310,-0.6],["Reduce consultant support for special service districts",-100000,0],["Reduce payment to the Downtown Improvement District safety partnership",-50000,0],["Traffic safety camera pilot (one-time)",601865,0]]},
+ "Community Planning & Economic Development":{g:"Public services",d:"Plans land use, reviews development, funds affordable housing and supports businesses (CPED).",c:[["Affordable Housing Trust Fund, one-time (state housing aid and federal CDBG)",8289279,0],["Minneapolis Homes program, one-time",1600000,0],["Vacant & Boarded Building Program, one-time",325000,0],["Cowles Center property management, one-time",240000,0],["Cut about 7 positions (General Fund and grant-funded)",-784746,-7],["Cut travel, dues and some nonprofit contracts",-80670,0]]},
+ "Health":{g:"Public services",d:"Runs public health programs, inspections of restaurants and pools, lead-safe homes work and the City's climate and sustainability programs.",c:[["Cut Climate Legacy Initiative / sustainability contracts and operations",-3657139,0],["Cut 9 positions (7.25 General Fund, 1.75 grant-funded)",-1309549,-9],["Opioid response, one-time (opioid settlement money)",1370000,0],["Reduce federal CDBG money for Lead and Healthy Homes",-86106,0]]},
+ "Regulatory Services":{g:"Public services",d:"Inspects rental housing and buildings, handles licensing, animal care and traffic control.",c:[["Cut 8 General Fund positions",-1047083,-8],["Cut 1 grant-funded position",-130116,-1],["Overtime and on-call pay",278000,0],["Parking and custodial costs at the Hawthorne ramp",130000,0],["Traffic safety camera pilot (one-time)",458135,0]]},
+ "Assessing":{g:"Public services",d:"Sets the market value of every property in the city, which is used to divide up property taxes.",c:[["Cut 4 positions",-691868,-4]]},
+ "Civil Rights":{g:"Public services",d:"Enforces civil rights and labor standards laws (minimum wage, sick time, wage theft) and runs City contracting programs.",c:[["Cut 3 positions",-510315,-3],["Cut the labor standards 'co-enforcement' contract",-427862,0],["Central Certification Program membership",25000,0]]},
+ "Arts & Cultural Affairs":{g:"Public services",d:"Supports public art and the City's cultural districts.",c:[["Cultural Districts program (continues at $395,000)",-200000,0],["Civic Arts program (continues at $45,000)",-45000,0],["Arts maintenance",-5000,0]]},
+ "311 Service Center":{g:"Public services",d:"Answers calls and online requests about City services.",c:[["Cut 2 positions",-236917,-2]]},
+ "Convention Center/Downtown Assets":{g:"Public services",d:"Runs the Minneapolis Convention Center and other downtown facilities, paid mostly by local sales and lodging taxes.",c:[["Host the Big Ten Women's Volleyball Tournament in 2027 and 2028 (one-time)",300000,0]]},
+ "Finance and Property Services":{g:"Internal support",d:"Manages the City's money, budget, purchasing and buildings.",c:[["Central fund for settlement agreement contracts (police reform)",4054609,0],["4 new building staff (custodians, plumber, engineer)",429432,4],["Cut 3 positions",-454487,-3],["Banking fees and required audit costs",100000,0],["Central Certification Program membership",25000,0]]},
+ "Information Technology":{g:"Internal support",d:"Runs the City's computers, networks, software and cybersecurity.",c:[]},
+ "Human Resources":{g:"Internal support",d:"Hires, pays and trains City employees and runs labor relations.",c:[["Cut 6 positions",-898679,-6],["Take in the Racial Equity, Inclusion and Belonging department (moved budget)",672242,0]],n:"The Mayor proposes merging the Racial Equity, Inclusion and Belonging department into Human Resources."},
+ "Racial Equity, Inclusion and Belonging":{g:"Internal support",d:"Provides racial equity training, guidance and tools for City departments.",c:[["Cut 3 positions",-480336,-3]],n:"Proposed to merge into Human Resources. Some merges need a change to City ordinance, which the Council would vote on separately."},
+ "Office of Public Service Administration":{g:"Internal support",d:"Leads the City's public service departments under the City Operations Officer.",c:[["Cut 2 positions",-277517,-2],["Take in Performance Management & Innovation (moved budget)",1429805,0]]},
+ "Performance Management and Innovation":{g:"Internal support",d:"Analyzes data and measures how well City services work.",c:[["Cut 2 positions",-167069,-2],["Cut contracts",-144888,0]],n:"Proposed to merge into the Office of Public Service Administration."},
+ "Communications":{g:"Internal support",d:"Shares City news, broadcasts public meetings and makes City publications.",c:[],n:"Proposed to merge with Neighborhood & Community Relations. See that department for the combined changes."},
+ "Neighborhood & Community Relations":{g:"Internal support",d:"Connects residents and neighborhood groups to the City, offers services in many languages and runs the Office of Immigrant and Refugee Affairs.",c:[["Cut 9 positions in the merged department",-1231245,-9],["Cut the Partnership Engagement Fund",-500000,0],["Cut cultural media contracts",-100000,0],["Add a web accessibility specialist and accessibility services",312394,1],["Social media management tool",14352,0]],n:"Changes shown are for the proposed merged Communications and Neighborhood & Community Relations department (net −7 positions)."},
+ "Intergovernmental Relations":{g:"Internal support",d:"Represents the City with the state and federal governments.",c:[["Cut 1 position",-113855,-1],["Membership dues",12259,0]]},
+ "Mayor's Office":{g:"Elected and charter offices",d:"The Mayor and staff.",c:[["Cut 1 position",-129333,-1]]},
+ "City Council":{g:"Elected and charter offices",d:"The 13 Council Members and their staff.",c:[["Cut 2 positions",-259236,-2]]},
+ "Office of City Attorney":{g:"Elected and charter offices",d:"Gives the City legal advice, defends lawsuits and prosecutes misdemeanors.",c:[["Cut 1 position",-139118,-1],["Cut training costs",-10586,0],["Traffic safety camera pilot",20000,0]]},
+ "Office of City Clerk":{g:"Elected and charter offices",d:"Keeps official records, supports the Council and runs elections.",c:[["Elections & Voter Services for the 2028 presidential election (one-time; $7.3M planned in 2028)",1005862,0],["Cut 6 positions",-791025,-6],["Cut contracts",-337685,0]]},
+ "Office of City Auditor":{g:"Elected and charter offices",d:"Audits City departments and programs independently.",c:[["Cut 2 positions",-285918,-2],["Cut contracts and training",-100000,0]]}
+};
+const CITYWIDE={"Capital Improvements":"Construction projects in the capital plan (streets, bridges, water, buildings, parks).","Debt Service":"Paying back money the City borrowed.","Transfers":"Money moved from one City fund to another (counted twice if added to spending).","Self-Insurance":"Employee health and dental plans the City pays for itself.","Workers' Compensation Self-Insurance":"Costs for employees hurt on the job.","General Liability Self-Insurance":"Lawsuit settlements and claims.","Pensions":"Payments for old City pension funds now merged into the state system (PERA).","General Revenues":"Citywide costs not assigned to one department.","General Fund Contingency":"A reserve for unplanned costs (about 1% of the General Fund).","HUD Projects - Non-Departmental":"Small federal housing grant payments."};
+
+/* Council amendments described in public sources. The full packet (58–59 amendments) is on LIMS.
+   st:'pass' = approved by the Budget Committee on the date given; st:'pend' = not yet voted on as of AS_OF (label is built from AS_OF). */
+const AMEND=[
+ {t:"Four levy-reduction amendments (and other Dec. 10 actions)",a:"Authors not named in the City's release",w:"Five levy-reduction amendments were considered on Dec. 10 and four passed; the City says they had the biggest effect on Assessing, Communications and the City Attorney's Office.",amt:"−$10.7M+ levy (all Dec. 10 actions)",s:"Approved by Budget Committee, Dec. 10",st:"pass",src:["nDec10"],x:"The City says the Budget Committee's Dec. 10 actions together reduced the levy by more than $10.7 million, to a 9.89% increase."},
+ {t:"Minneapolis Climate Equity Fund",a:"Council Member Soren Stevenson (Ward 8), per his Nov. 20 newsletter",w:"Changes the City's financial policies to create a dedicated fund that commits a portion of utility franchise fees to programs in the City's Climate Equity Plan.",amt:"Policy",s:"Approved by Budget Committee, Dec. 10",st:"pass",src:["nDec10","ward8"]},
+ {t:"Shaffer–Rainville package: cut about $31M across departments to lower the levy",a:"Council Members Elizabeth Shaffer (Ward 7) and Michael Rainville (Ward 3)",w:"MinnPost reports a $31.4M cut, including $5M from Police, $3M from Public Works and $2.7M from CPED, focused on vacant positions and management. Council Member Shaffer's newsletter describes about $32M in savings ($25M ongoing, $6.9M one-time) aimed at holding the levy increase to about 6%.",amt:"About −$31M to −$32M",s:"",st:"pend",src:["minnpost","ward7"],x:"MinnPost reports Council Member Shaffer said the levy increase would fall to 5.5% if all of the cuts passed and all savings went to the levy."},
+ {t:"Wonsley amendments: move money from Police to programs and lower the levy",a:"Council Member Robin Wonsley (Ward 2)",w:"Several amendments, including five that cut MPD's budget. They state that MPD's past spending \"should not be treated as a legitimate measure of future budget needs.\" Others she leads restore the Partnership Engagement Fund and fund Zero Waste recycling and organics programs.",amt:"Not confirmed",s:"",st:"pend",src:["minnpost","ward8"]},
+ {t:"Restore Neighborhood Safety cuts",a:"Led by Council Vice President Jamal Osman (Ward 6)",w:"Restores $3 million of the proposed cuts to the Neighborhood Safety Department.",amt:"+$3M",s:"",st:"pend",src:["ward8"]},
+ {t:"HOME Line tenant hotline",a:"Council Members Soren Stevenson, Aisha Chughtai, Jason Chavez and Robin Wonsley",w:"Funds HOME Line, which gives free legal help to renters. It asked the City for $365,000; the Mayor's budget keeps the City's previous $125,000.",amt:"Up to $365K",s:"",st:"pend",src:["ward8"]},
+ {t:"Civilian case investigators",a:"Council Members Soren Stevenson and Jamison Whiting and Council Vice President Jamal Osman",w:"Restores three MPD civilian case investigator positions the Mayor's budget would cut.",amt:"3 positions",s:"",st:"pend",src:["ward8"]},
+ {t:"Community Service Officer program",a:"Council Member LaTrisha Vetaw (Ward 4)",w:"Cuts $1.5M from Police by reducing the Community Service Officer program from 34 positions to 16.",amt:"−$1.5M",s:"",st:"pend",src:["minnpost"],x:"Council Member Vetaw called it \"a difficult decision because CSOs play an important role in building relationships and strengthening trust between our communities and the police department.\" Police Chief Bill Peterson has said the program is one of the department's primary recruitment pathways (MinnPost)."},
+ {t:"Constitutional policing",a:"Council Member LaTrisha Vetaw (Ward 4)",w:"Cuts $1.3M from MPD's constitutional policing work. She says the cut represents \"the minimum amount that would still allow the City to comply with its legal obligations\" under the settlement agreement.",amt:"−$1.3M",s:"",st:"pend",src:["minnpost"]},
+ {t:"Off-duty fees",a:"Co-authored by Council Member Pearll Warren (Ward 5)",w:"Several amendments that together cut about $3M from MPD, which the authors say estimates off-duty fees for officers that have not been put in place.",amt:"−$3M",s:"",st:"pend",src:["minnpost"]},
+ {t:"Immigration legal services",a:"Council Member Jason Chavez (Ward 9)",w:"Moves $104,000 from MPD to immigration legal services.",amt:"$104K moved",s:"",st:"pend",src:["minnpost"]},
+ {t:"Restore programs named by the Council",a:"Several Council Members",w:"Amendments to restore cuts to the Climate Legacy Initiative, labor standards co-enforcement, Elections & Voter Services, Homegrown Minneapolis, housing inspectors, immigration legal services, NCR, Neighborhood Safety, the City Auditor and the Partnership Engagement Fund.",amt:"Varies",s:"",st:"pend",src:["nDec8"]}
+];
+
+const TIMELINE=[
+ ["2026-06","June 2026","Budget staff brief leaders on the cost of keeping current services: General Fund costs growing 5.1% vs. revenue 1.9%, a $28M–$33M gap.","rec"],
+ ["2026-08-12","Aug. 12","Mayor Frey releases the 2027-28 Recommended Budget and gives his budget address: $2.3B, 11.3% levy increase.","nAug12"],
+ ["2026-08-13","Aug. 13","City Council receives the budget and sends it to the Budget Committee (all 13 members).","nAug12c"],
+ ["2026-09-09","Sept. 9","Board of Estimate and Taxation (BET) public hearing on the maximum levy.","nAug12c"],
+ ["2026-09-14","Sept. 14 – Oct. 26","About 40 staff presentations to the Council on what the budget means for each department.","nSep14"],
+ ["2026-09-23","September","BET sets the maximum levy increase at 11.87%. The final levy can go down from here, but not up.","nNov9"],
+ ["2026-10-07","Oct. 7 and Oct. 19","Council public hearings in City Hall. The City says nearly 120 people spoke.","nNov9"],
+ ["2026-10-29","Oct. 29 and Nov. 5","Council listening sessions in North Minneapolis and Whittier.","nOct16"],
+ ["2026-11-20","By late November","Hennepin County mails estimated 2027 property tax statements, with the date of the City's Truth in Taxation hearing.","steps"],
+ ["2026-12-08","Dec. 7–8","Council publishes 58 proposed amendments (59 by Dec. 10).","nDec8"],
+ ["2026-12-10","Dec. 10","Budget Committee markup, day 1: 8 of 59 amendments considered; levy increase now 9.89%.","nDec10"],
+ ["2026-12-11","Dec. 11","Markup, day 2 (10 a.m.).","nDec10"],
+ ["2026-12-14","Dec. 14","Markup, day 3 if needed (1:30 p.m.).","nDec10"],
+ ["2026-12-15","Dec. 15","Truth in Taxation public hearing at 6:05 p.m.; the Council votes on the budget right after. Seven votes are needed to adopt.","nDec10"],
+ ["2026-12-16","After the vote","The Mayor can sign or veto. Overriding a veto takes nine votes (MPR News). The City lists remaining Council meetings on Dec. 17 and Dec. 22 (if needed). MPR News reported Dec. 17 as the final vote date; the City's releases say the vote follows the Dec. 15 hearing.","nDec1"],
+ ["2026-12-28","Dec. 28","Deadline to send the final levy to Hennepin County.","mprEx"],
+ ["2026-12-31","Dec. 31","A budget must be adopted by the end of the year.","nDec10"]
+];
+
+/* Contested items. Each side's stated reasons, in their own terms, with sources. */
+const ISSUES=[
+ {t:"Police overtime and the police budget",p:"The Mayor's plan raises the Police budget from $229.3M to $249.6M (all funds), including $13.1M more for overtime (to about $15.4M) and $4.3M for recruiting. Pending Council amendments would cut about $11.6M from Police and about 81 civilian jobs, according to the Mayor (FOX 9, CBS). This site has not confirmed a Council total.",m:["The budget book says overtime is needed to keep enough officers on each shift for fast 911 response while the department is below the 731 officers the Charter requires, and calls the increase a correction of a known imbalance.","Mayor Frey said cutting civilian staff would shift work to officers on overtime: \"if you cut civilians, you're increasing police overtime.\" (MinnPost)"],c:["Council Member Robin Wonsley: \"Residents are essentially subsidizing their overspending, and I don't see how that's equitable.\" (KSTP)","Budget Chair Aisha Chughtai said the cuts are \"incredibly targeted, looking at a small chunk of overtime and looking at contracts,\" and that the police budget \"is going to grow in 2027.\" (FOX 9, KSTP)"],src:["rec","fox9","cbs","minnpost","kstp8"]},
+ {t:"How big the tax increase should be",p:"The Mayor proposed 11.3%. The Board of Estimate and Taxation allowed up to 11.87% (Council Member Shaffer describes the difference as room for the Park Board's request). After Dec. 10 votes, the Budget Committee's version is 9.89%.",m:["The budget book says costs to keep current services are growing faster than revenue, and that without cuts the gap would have meant a levy increase of more than 17% (the Mayor's address said more than 19%).","Mayor Frey said he offered a compromise in the 8.5%–9.5% range and that the Council's plan \"funds the nice-to-haves and it cuts the need-to-haves.\" (FOX 9)"],c:["Council Member Elizabeth Shaffer wrote that the levy is \"up 74% in ten years while prices rose 33%\" and is aiming for about 6%. (MinnPost, Ward 7 newsletter)","Council Member Aurin Chowdhury said residents have shown her tax increases of 20% or more and asked for \"a solution.\" (CBS Minnesota)"],src:["rec","speech","fox9","minnpost","ward7","cbs"]},
+ {t:"Staffing and layoffs",p:"The Mayor's plan cuts about 100 positions; MPR News reports about half are vacant, and Council Member Shaffer's newsletter counts 94 positions, 47 filled and 47 vacant. KSTP reported that the Council's amended budget, as it stood Dec. 10, would put job cuts at around 300, some of them vacant positions.",m:["Mayor Frey said many of the cut positions \"were supported by grants, one-time funding, or temporary contracts,\" and that the City reduced contracts and held vacancies open before cutting filled jobs. The City says the cuts do \"not necessarily equate to lay-offs.\"","On the Council's changes, Mayor Frey said: \"This is going to increase overtime costs dramatically.\" (KSTP)"],c:["Budget Chair Aisha Chughtai: \"The amount of money leaving departments is modest and is not going to hinder their ability to deliver front-line services.\" (KSTP)","Council Member Michael Rainville: \"I see the city staff's point of view, who are facing layoffs, but I also see the point of view from the taxpayers.\" (KSTP)"],src:["speech","nAug12","mprEx","ward7","kstp10","kstp8"]},
+ {t:"Violence prevention and Community Safety Ambassadors",p:"The Mayor's plan cuts $2.7M in violence interrupter and violence prevention contracts and adds $2.3M to hire 23 Community Safety Ambassadors as City employees. An amendment led by Council Vice President Jamal Osman would restore $3M to Neighborhood Safety.",m:["The budget book says bringing the work in-house builds long-term relationships and reduces reliance on contracted services, and calls the ambassador program a proven strategy."],c:["Council Member Aurin Chowdhury: \"We cannot talk about public safety while simultaneously cutting the community-based infrastructure that helps prevent violence.\" (KSTP)","The City says violence interrupters were one of the programs residents spoke about most at Council hearings."],src:["rec","ward8","kstp8","nNov9"]},
+ {t:"Climate programs",p:"The Mayor's plan cuts $3.66M from Climate Legacy Initiative and sustainability contracts in the Health Department. The Budget Committee approved a Climate Equity Fund policy on Dec. 10.",m:["The budget book says the City keeps an \"over $18M annual commitment\" to climate initiatives and still funds the Sustainability Division."],c:["Council Member Soren Stevenson wrote that the fund \"will make sure that franchise fee money, that is intended to fund and support the City's Climate Equity work, actually goes toward what it is intended for.\" (Ward 8 newsletter)","Council Member Aurin Chowdhury wrote that franchise-fee money raised for climate programs \"should have never been touched for anything but its stated purpose.\" (KSTP)"],src:["rec","nDec10","ward8","kstp8"]},
+ {t:"Housing and homelessness",p:"The Mayor's plan adds $8.3M one-time to the Affordable Housing Trust Fund and $1.6M one-time to Minneapolis Homes (both mostly from state housing aid), keeps the $5M levy for the Public Housing Authority and continues Stable Homes Stable Schools. Regulatory Services' Homeless & Encampment division goes from $1.0M (2026) to $1.3M. Council amendments described so far would restore rental housing inspectors and fund the HOME Line tenant hotline; none described so far changes the homelessness response budget.",m:["The budget book says that \"especially during turbulent economic times, continued investment in affordable housing expands opportunities for Minneapolis residents to live in homes they can afford.\"","Mayor Frey said Stable Homes Stable Schools \"will not be\" cut: \"This program has helped improve children's physical and mental health, has kept them out of homelessness, and in school.\""],c:["Council Member Stevenson wrote that without more funding HOME Line \"will likely be unable to continue serving all Minneapolis households that need services.\" (Ward 8 newsletter)","Council Member Chowdhury wrote that rental inspectors are \"essential to holding landlords accountable for unsafe and undignified housing conditions.\" (KSTP)"],src:["rec","speech","nAug12","ward8","nDec8","kstp8"]},
+ {t:"Park Board levy",ml:"The Mayor's stated reasons",cl:"The Park Board's stated reasons",p:"The Mayor's budget includes a 2.5% placeholder for the Park Board levy. The Park Board asked for 5.86%, a difference of $3.1 million. The 11.87% maximum leaves room for the larger request.",m:["Mayor Frey said the City and Park Board don't need \"two HR systems; two IT systems; two payroll systems\" and proposed talks on combining them."],c:["The Park Board says the shortfall could mean 26 layoffs and changes at recreation centers. Board President Tom Olsen said: \"we wouldn't be able to fully staff North Commons.\" (FOX 9)"],x:"On the Board of Estimate and Taxation, President Steve Brandt called the City's ask \"unsustainable,\" while member Eric Harris Bernstein said he would support the Park Board's 5.86% because \"we also have to take seriously the cost of underinvesting in our shared resources.\" (KSTP)",src:["speech","fox9park","kstpBet","ward7"]}
+];
+
+const HISTORY=[
+ {y:"2026 budget (adopted December 2025)",x:"The Mayor proposed a $2 billion budget with a 7.8% levy increase. The Board of Estimate and Taxation set an 8% maximum; the final levy rose 8.0%. The Council added nearly 40 amendments, and after a deal between the Mayor and Council it passed the amended $2 billion budget 11-0-0-2.",src:["fox2026","n2025","rec","minnpost"]},
+ {y:"2025 budget (adopted December 2024)",x:"The Council passed more than 70 amendments and lowered the levy increase from the Mayor's proposed 8.1% (some outlets reported 8.3%) to about 6.8% (MPR News reported \"just below 7 percent\"). Mayor Frey vetoed the budget but approved the levy; the Council overrode the veto 9-4, the minimum needed.",src:["mpr2025a","mpr2025","minnpost","acfr"]}
+];
+
+{
+const NAME='Minneapolis Money Ledger';
+const $=s=>document.querySelector(s),$$=s=>[...document.querySelectorAll(s)];
+const esc=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const nf=new Intl.NumberFormat('en-US');const N=x=>nf.format(Math.round(x));
+/* M: value in millions of dollars -> $1.9B / $412M / $45K */
+const M=m=>{const a=Math.abs(m),s=m<0?'−':'';if(a>=1000)return s+'$'+(a/1000).toFixed(a>=10000?1:2).replace(/\.?0+$/,'')+'B';if(a>=100)return s+'$'+Math.round(a)+'M';if(a>=1)return s+'$'+a.toFixed(1).replace(/\.0$/,'')+'M';if(a>=0.001)return s+'$'+Math.round(a*1000)+'K';return '$0'};
+const M2=m=>{const a=Math.abs(m),s=m<0?'−':'';if(a>=1000)return s+'$'+(a/1000).toFixed(2)+'B';return M(m)};
+const D$=x=>(x<0?'−':'')+'$'+N(Math.abs(x));
+const Dsign=x=>(x>0?'+':x<0?'−':'')+'$'+N(Math.abs(x));
+const Msign=x=>(x>0?'+':'')+M(x);
+const pct=(a,b)=>b?((a-b)/Math.abs(b)*100):0;
+const P=(x,d=1)=>(x>0?'+':x<0?'−':'')+Math.abs(x).toFixed(d)+'%';
+const share=(a,b)=>(a/b*100).toFixed(a/b<0.1?1:0)+'%';
+const slug=s=>encodeURIComponent(s);
+const fp=v=>Math.abs(v*10-Math.round(v*10))<1e-6?v.toFixed(1):v.toFixed(2);
+const FTEf=x=>(Math.round(x*100)/100).toLocaleString('en-US',{maximumFractionDigits:2});
+const POP=D.pop[2025];
+const CPI=D.cpi,real=(v,y)=>v*CPI[2025]/CPI[y];
+const AS=D.asofText;
+/* AS_OF drives every status label: 'Today', 'Pending as of', the status bar. Change D.asof in scripts/build_data.py to update. */
+const AS_OF=D.asof;const MON=['Jan.','Feb.','March','April','May','June','July','Aug.','Sept.','Oct.','Nov.','Dec.'];const fmtD=iso=>{const [y,m,d]=iso.split('-').map(Number);return MON[m-1]+' '+d};
+const asof=(t)=>'<p class="asof"><i></i>'+(t||'Status as of '+AS)+'</p>';
+const src=(...k)=>'<p class="src">Source: '+k.filter(x=>SRC[x]).map(x=>'<a href="'+SRC[x][1]+'" target="_blank" rel="noopener">'+esc(SRC[x][0])+'</a>').join(' · ')+'</p>';
+const srcs=k=>k.filter(x=>SRC[x]).map(x=>'<a href="'+SRC[x][1]+'" target="_blank" rel="noopener">'+esc(SRC[x][0].split(':')[0].split(' (')[0])+'</a>').join(', ');
+const chg=(a,b)=>b?'<span class="chg '+(a>=b?'up':'dn')+'">'+(a>=b?'▲ ':'▼ ')+Math.abs(pct(a,b)).toFixed(1)+'%</span>':'';
+let OBS=[];const observe=(el,fn)=>{let w=0;const ro=new ResizeObserver(()=>{if(el.clientWidth!==w){w=el.clientWidth;fn(false)}});ro.observe(el);OBS.push(ro)};
+const seg=(id,opts,cur,label)=>'<div class="seg" id="'+id+'" role="group" aria-label="'+esc(label||'Chart view')+'" style="--n:'+opts.length+';--x:'+Math.max(0,opts.findIndex(o=>o[0]===cur))+'"><span class="th"></span>'+opts.map(o=>'<button type="button" data-v="'+o[0]+'" aria-pressed="'+(o[0]===cur)+'">'+esc(o[1])+'</button>').join('')+'</div>';
+const onSeg=(id,fn)=>{const s=$('#'+id);if(!s)return;s.addEventListener('click',e=>{const b=e.target.closest('button');if(!b)return;const bs=[...s.querySelectorAll('button')];bs.forEach(x=>x.setAttribute('aria-pressed',x===b));s.style.setProperty('--x',bs.indexOf(b));fn(b.dataset.v)})};
+const C=D.cols;const Y={a24:0,a25:1,b26:2,r27:3,p28:4};
+
+/* ---------- line chart (area, draw-in, hover). o.dashFrom = index where the line turns dashed (proposed values) ---------- */
+let GID=0;
+function niceStep(top){const raw=top/4;const p=10**Math.floor(Math.log10(raw));const m=raw/p;return (m<1.5?1:m<3.5?2:m<7.5?5:10)*p}
+function trend(el,pts,o){const id='g'+(GID++);
+ const draw=anim=>{const W=el.clientWidth,H=el.clientHeight;if(!W)return;
+  const mL=12,mR=W<520?54:66,mT=34,mB=30,iw=W-mL-mR,ih=H-mT-mB;const n=pts.length;
+  const vals=pts.map(p=>p[1]);const top=Math.max(...vals)*1.12||1;const step=o.tick||niceStep(top);
+  const x=i=>mL+(n===1?iw/2:i*iw/(n-1)),y=v=>mT+ih-(Math.max(0,v)/top)*ih;
+  let g='';for(let t=step;t<top;t+=step)g+='<line x1="'+mL+'" x2="'+(W-mR+4)+'" y1="'+y(t).toFixed(1)+'" y2="'+y(t).toFixed(1)+'" stroke="var(--line)"/><text x="'+(W-mR+10)+'" y="'+(y(t)+4).toFixed(1)+'">'+esc(o.fmt(t,true))+'</text>';
+  const df=o.dashFrom!=null?o.dashFrom:n-1;
+  const seg1=pts.slice(0,df+1),seg2=pts.slice(df);
+  const path=(arr,off)=>arr.map((p,i)=>(i?'L':'M')+x(i+off).toFixed(1)+','+y(p[1]).toFixed(1)).join('');
+  const line=path(seg1,0);let len=0;for(let i=1;i<=df;i++)len+=Math.hypot(x(i)-x(i-1),y(pts[i][1])-y(pts[i-1][1]));
+  const area=path(pts,0)+'L'+x(n-1).toFixed(1)+','+y(0)+'L'+x(0).toFixed(1)+','+y(0)+'Z';
+  let ticks='';const every=W<520?(n>10?3:n>6?2:1):(n>14?2:1);pts.forEach((p,i)=>{if((n-1-i)%every===0)ticks+='<text x="'+x(i).toFixed(1)+'" y="'+(H-8)+'" text-anchor="middle">'+esc(o.xl?o.xl(p[0]):"'"+String(p[0]).slice(2))+'</text>'});
+  const L=pts[n-1],F=pts[0];
+  let h='<defs><linearGradient id="'+id+'" x1="0" x2="0" y1="0" y2="1"><stop offset="0" style="stop-color:var(--acc);stop-opacity:.22"/><stop offset="1" style="stop-color:var(--acc);stop-opacity:0"/></linearGradient></defs>'+g;
+  h+='<path class="'+(anim?'fade':'')+'" d="'+area+'" fill="url(#'+id+')"/>';
+  h+='<path class="'+(anim?'draw':'')+'" style="--len:'+len.toFixed(0)+'" d="'+line+'" fill="none" stroke="var(--acc)" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>';
+  if(df<n-1)h+='<path class="'+(anim?'fade':'')+'" d="'+path(seg2,df)+'" fill="none" stroke="var(--acc)" stroke-width="3" stroke-dasharray="2 7" stroke-linecap="round"/>';
+  h+='<line x1="'+mL+'" x2="'+(W-mR+4)+'" y1="'+y(0)+'" y2="'+y(0)+'" stroke="var(--acc2)"/>'+ticks;
+  h+='<g class="'+(anim?'fade':'')+'"><circle cx="'+x(0)+'" cy="'+y(F[1])+'" r="4" fill="var(--card)" stroke="var(--acc)" stroke-width="2"/><text class="v" x="'+x(0)+'" y="'+(y(F[1])-12)+'" text-anchor="start">'+esc(o.fmt(F[1]))+'</text><circle cx="'+x(n-1)+'" cy="'+y(L[1])+'" r="6" fill="'+(df<n-1?'var(--card)':'var(--acc)')+'" stroke="var(--acc)" stroke-width="3"/><text class="v ve" x="'+x(n-1)+'" y="'+(y(L[1])-14)+'" text-anchor="end">'+esc(o.fmt(L[1]))+'</text></g>';
+  h+='<g class="hov" style="opacity:0"><line class="hl" y1="'+mT+'" y2="'+y(0)+'" stroke="var(--faint)" stroke-dasharray="3 3"/><circle class="hc" r="5" fill="var(--acc)" stroke="var(--card)" stroke-width="2"/></g><rect x="0" y="0" width="'+W+'" height="'+H+'" fill="transparent"/>';
+  el.innerHTML='<svg role="img" aria-label="'+esc(o.label||'')+'">'+h+'</svg><div class="tip"></div>';
+  const svg=el.querySelector('svg'),tip=el.querySelector('.tip'),hov=svg.querySelector('.hov');
+  const mv=e=>{const r=svg.getBoundingClientRect();const cx=(e.touches?e.touches[0].clientX:e.clientX)-r.left;let i=Math.round((cx-mL)/(iw/(n-1||1)));i=Math.max(0,Math.min(n-1,i));const px=x(i),py=y(pts[i][1]);
+   hov.style.opacity=1;hov.querySelector('.hl').setAttribute('x1',px);hov.querySelector('.hl').setAttribute('x2',px);hov.querySelector('.hc').setAttribute('cx',px);hov.querySelector('.hc').setAttribute('cy',py);
+   tip.innerHTML=esc(o.fmt(pts[i][1]))+'<small>'+esc(o.tl?o.tl(pts[i][0],i):pts[i][0])+'</small>';tip.style.left=Math.max(60,Math.min(W-60,px))+'px';tip.style.top=py+'px';tip.style.opacity=1};
+  const out=()=>{hov.style.opacity=0;tip.style.opacity=0};
+  svg.addEventListener('pointermove',mv);svg.addEventListener('pointerleave',out);svg.addEventListener('touchstart',mv,{passive:true})};
+ observe(el,draw);draw(true)}
+/* ---------- column chart: items [{l,v,s(sublabel),hl(bool),dash(bool)}] ---------- */
+function columns(el,items,o){
+ const draw=()=>{const W=el.clientWidth,H=el.clientHeight;if(!W)return;const n=items.length;const mT=30,mB=o.mB||34,ih=H-mT-mB;const mx=Math.max(...items.map(i=>i.v))*1.15||1;
+  const gap=W<520?4:8,bw=(W-gap*(n-1))/n;let h='';
+  items.forEach((it,i)=>{const bh=Math.max(2,it.v/mx*ih),x=i*(bw+gap),y=mT+ih-bh;
+   h+='<rect x="'+x.toFixed(1)+'" y="'+y.toFixed(1)+'" width="'+bw.toFixed(1)+'" height="'+bh.toFixed(1)+'" rx="'+Math.min(6,bw/4)+'" fill="'+(it.hl?'var(--acc)':'color-mix(in oklab,var(--acc) 38%,var(--track))')+'"'+(it.dash?' fill-opacity=".35" stroke="var(--acc)" stroke-width="2" stroke-dasharray="4 4"':'')+'><title>'+esc(it.l+': '+o.fmt(it.v))+'</title></rect>';
+   if(W>=420||i%2===n%2||it.hl)h+='<text class="v" x="'+(x+bw/2).toFixed(1)+'" y="'+(y-8).toFixed(1)+'" text-anchor="middle" style="font-size:'+(W<520?11.5:13.5)+'px">'+esc(o.fmt(it.v))+'</text>';
+   h+='<text x="'+(x+bw/2).toFixed(1)+'" y="'+(H-mB+16)+'" text-anchor="middle" style="font-size:'+(W<520?11:12.5)+'px">'+esc(W<520&&it.ls?it.ls:it.l)+'</text>';
+   if(it.s)h+='<text x="'+(x+bw/2).toFixed(1)+'" y="'+(H-mB+30)+'" text-anchor="middle" style="font-size:11px">'+esc(it.s)+'</text>'});
+  h+='<line x1="0" x2="'+W+'" y1="'+(mT+ih)+'" y2="'+(mT+ih)+'" stroke="var(--acc2)"/>';
+  el.innerHTML='<svg role="img" aria-label="'+esc(o.label||'')+'">'+h+'</svg>'};
+ observe(el,draw);draw()}
+const bars=(items,o={})=>{const mx=o.max||Math.max(...items.map(i=>Math.abs(i.v)))||1;return '<div class="rows">'+items.map(i=>'<'+(i.href?'a href="'+i.href+'"':'div')+' class="row"><div class="nm">'+esc(i.n)+(i.s?'<small>'+i.s+'</small>':'')+'</div><div class="track" aria-hidden="true"><i style="width:'+Math.max(0.6,Math.abs(i.v)/mx*100).toFixed(1)+'%'+(i.q?';background:var(--acc2)':'')+'"></i></div><div class="val">'+(o.f?o.f(i.v,i):M(i.v))+'</div></'+(i.href?'a':'div')+'>').join('')+'</div>'};
+/* simple static table */
+const stable=(head,rows,num)=>'<div class="scroll"><table><thead><tr>'+head.map((h,i)=>'<th scope="col" class="'+(num&&num[i]?'n':'')+'" style="cursor:default">'+h+'</th>').join('')+'</tr></thead><tbody>'+rows.map(r=>'<tr>'+r.map((c,i)=>'<td class="'+(num&&num[i]?'n':'')+'">'+c+'</td>').join('')+'</tr>').join('')+'</tbody></table></div>';
+/* sortable table (from the state site) */
+function table(host,cols,rows,o={}){
+ let sortK=o.sort??cols.findIndex(c=>c.num),dir=o.dir||-1,q='',filt=o.filter?o.filter.def:'',limit=o.limit||100;
+ host.innerHTML='<div class="tbar"><label class="sr" for="'+o.id+'-q">Filter</label><input type="search" id="'+o.id+'-q" placeholder="'+esc(o.ph||'Filter')+'">'+(o.filter?'<label class="sr" for="'+o.id+'-f">Group</label><select id="'+o.id+'-f">'+o.filter.opts.map(x=>'<option'+(x===filt?' selected':'')+'>'+esc(x)+'</option>').join('')+'</select>':'')+'<span class="count" id="'+o.id+'-n"></span></div><div class="scroll"><table><thead><tr></tr></thead><tbody></tbody></table></div>';
+ const tb=host.querySelector('tbody'),hr=host.querySelector('thead tr'),cnt=host.querySelector('#'+o.id+'-n');
+ const head=()=>{hr.innerHTML=cols.map((c,i)=>'<th class="'+(c.num?'n ':'')+(c.hide?'hide-s':'')+'" data-i="'+i+'" scope="col" tabindex="0"'+(i===sortK?' aria-sort="'+(dir<0?'descending':'ascending')+'"':'')+'>'+esc(c.h)+'</th>').join('')};
+ const render=()=>{let r=rows.filter(x=>(!q||x._s.includes(q))&&(!o.filter||filt===o.filter.all||o.filter.get(x)===filt));
+  const c=cols[sortK];r.sort((a,b)=>{const va=c.v(a),vb=c.v(b);return (typeof va==='string'?va.localeCompare(vb):(va-vb))*dir});head();
+  cnt.textContent=N(r.length)+' of '+N(rows.length);
+  tb.innerHTML=r.slice(0,limit).map(x=>'<tr class="'+(o.href?'click':'')+'" data-k="'+rows.indexOf(x)+'">'+cols.map(c=>'<td class="'+(c.num?'n ':'')+(c.hide?'hide-s':'')+'">'+c.f(x)+'</td>').join('')+'</tr>').join('')||'<tr><td colspan="'+cols.length+'" style="color:var(--mute)">No matches. Try a shorter word.</td></tr>'};
+ rows.forEach(x=>x._s=(o.text?o.text(x):cols.map(c=>typeof c.v(x)==='string'?c.v(x):'').join(' ')).toLowerCase());
+ host.querySelector('input').addEventListener('input',e=>{q=e.target.value.toLowerCase().trim();render()});
+ if(o.filter)host.querySelector('select').addEventListener('change',e=>{filt=e.target.value;render()});
+ const sortBy=th=>{const i=+th.dataset.i;if(i===sortK)dir=-dir;else{sortK=i;dir=cols[i].num?-1:1}render()};
+ hr.addEventListener('click',e=>{const th=e.target.closest('th');if(th)sortBy(th)});
+ hr.addEventListener('keydown',e=>{const th=e.target.closest('th');if(th&&(e.key==='Enter'||e.key===' ')){e.preventDefault();sortBy(th)}});
+ tb.addEventListener('click',e=>{const tr=e.target.closest('tr.click');if(!tr)return;location.hash=o.href(rows[+tr.dataset.k])});
+ render()}
+
+/* ---------- derived data ---------- */
+/* Total levy series: ACFR "taxes levied" 2015-2025 exclude the $5M Public Housing Authority levy; adding it for 2024-2025 reproduces the City's stated
+   changes (6.2% in 2024, 6.8% in 2025). 2026 adopted and 2027 proposed come from the 2027-28 budget book. */
+const LEVY=[];for(let y=2015;y<=2025;y++)LEVY.push([y,D.levyACFR[y]+(y>=2024?5:0)]);LEVY.push([2026,D.levyTotal['2026']],[2027,D.levyTotal['2027']]);
+const LEVYPCT=LEVY.slice(1).map((p,i)=>[p[0],pct(p[1],LEVY[i][1])]);
+const L26=D.levyTotal['2026'],L27=D.levyTotal['2027'],LMAX=L26*1.1187,LCOUNCIL=L26*1.0989;
+const NONDEPT=Object.keys(CITYWIDE);
+const DEPTS=Object.keys(D.deptAll).filter(k=>!k.startsWith('Total')&&!NONDEPT.includes(k)).map(n=>{const v=D.deptAll[n],f=D.fte[n]||[0,0,0,0],g=D.deptGF[n]||[0,0,0,0,0],c=DEPT[n]||{g:'Other',d:'',c:[]};return {n,v,f,g,info:c,b26:v[2],r27:v[3],d:v[3]-v[2]}});
+const ACCTS=NONDEPT.filter(k=>D.deptAll[k]).map(n=>({n,v:D.deptAll[n],d:CITYWIDE[n]}));
+const TOT=D.deptAll['Total Expenditures'];
+const EXT=D.expCat['Total Expenditures'];/* excl. boards & transfers */
+const GF=D.deptGF['Total Expenditures'];
+const FTE=D.fte['Total Authorized FTEs'];
+const AC=D.acfr;
+
+/* ---------- search ---------- */
+const IDX=[];
+[['#/','Overview','Totals, levy and where the 2027 budget stands'],['#/proposals','2027 proposals','Mayor vs. Council amendments, votes, each side\'s reasons'],['#/timeline','Timeline','Every step of the 2027 budget process'],['#/revenue','Revenue','Property tax, LGA, sales tax, fees'],['#/spending','Spending','By type, fund and year'],['#/departments','Departments','Budgets and staff by department'],['#/taxes','Property taxes','Levy history and the typical homeowner'],['#/capital','Capital, debt, reserves, pensions','Streets, bonds, fund balance'],['#/about','Sources and methods','Every document used']].forEach(p=>IDX.push({t:p[1],s:p[2],v:'',h:p[0]}));
+DEPTS.forEach(d=>IDX.push({t:d.n,s:'Department · '+d.info.g,v:M(d.r27),h:'#/dept/'+slug(d.n)}));
+ACCTS.forEach(a=>IDX.push({t:a.n,s:'Citywide account',v:M(a.v[3]),h:'#/departments'}));
+AMEND.forEach(a=>IDX.push({t:a.t,s:'Council amendment · '+a.a,v:a.amt,h:'#/proposals'}));
+ISSUES.forEach(a=>IDX.push({t:a.t,s:'Contested item',v:'',h:'#/proposals'}));
+const qi=$('#q'),res=$('#res');let sel=-1;
+qi.addEventListener('input',()=>{const q=qi.value.toLowerCase().trim();sel=-1;if(q.length<2){res.classList.remove('on');return}
+ const w=q.split(/\s+/);const hits=IDX.filter(x=>w.every(t=>(x.t+' '+x.s).toLowerCase().includes(t))).sort((a,b)=>(b.t.toLowerCase().startsWith(q)-a.t.toLowerCase().startsWith(q))).slice(0,12);
+ res.innerHTML=hits.length?hits.map(h=>'<a href="'+h.h+'" role="option">'+esc(h.t)+'<small>'+esc(h.s)+'</small><b>'+esc(h.v)+'</b></a>').join(''):'<a href="#/departments" role="option">No match. See all departments<small>Or try another word</small><b>→</b></a>';res.classList.add('on')});
+qi.addEventListener('keydown',e=>{const a=[...res.querySelectorAll('a')];if(!a.length)return;if(e.key==='ArrowDown'||e.key==='ArrowUp'){e.preventDefault();sel=(sel+(e.key==='ArrowDown'?1:-1)+a.length)%a.length;a.forEach((x,i)=>x.classList.toggle('sel',i===sel))}if(e.key==='Enter')(a[sel]||a[0]).click();if(e.key==='Escape')res.classList.remove('on')});
+document.addEventListener('click',e=>{if(!e.target.closest('.search'))res.classList.remove('on')});
+res.addEventListener('click',()=>{res.classList.remove('on');qi.value=''});
+
+/* ---------- theme ---------- */
+const root=document.documentElement;let TH='auto';
+try{const s=localStorage.getItem('mpls-theme');if(['auto','light','dark'].includes(s))TH=s}catch(e){}
+const applyTheme=()=>{if(TH==='auto')root.removeAttribute('data-theme');else root.setAttribute('data-theme',TH);$$('#theme button').forEach(b=>b.setAttribute('aria-pressed',b.dataset.t===TH))};
+$('#theme').addEventListener('click',e=>{const b=e.target.closest('button');if(!b)return;TH=b.dataset.t;applyTheme();try{localStorage.setItem('mpls-theme',TH)}catch(e){}});applyTheme();
+
+/* ---------- views ---------- */
+const V={};
+const statusSteps=()=>{const S=[['2026-08-12','2026-08-12','Mayor proposes','Aug. 12'],['2026-09-01','2026-09-30','Tax board sets 11.87% maximum','September'],['2026-09-14','2026-12-09','Hearings and presentations','Sept.–Nov.'],['2026-12-10','2026-12-14','Council Budget Committee amends','Dec. 10–14'],['2026-12-15','2026-12-15','Truth in Taxation hearing and Council vote','Dec. 15 (scheduled)'],['2026-12-16','2026-12-31','Mayor signs or vetoes','By Dec. 31']];
+ return '<ol class="status" aria-label="Where the 2027 budget stands as of '+esc(AS)+'">'+S.map(s=>{const c=AS_OF>s[1]?'done':AS_OF>=s[0]?'now':'';return '<li class="'+c+'"'+(c==='now'?' aria-current="step"':'')+'><b>'+esc(s[2])+(c==='now'?' (in progress as of '+fmtD(AS_OF)+')':'')+'</b>'+esc(s[3])+'</li>'}).join('')+'</ol>'};
+
+V.home=()=>{
+ const up=DEPTS.slice().sort((a,b)=>b.d-a.d),growers=up.slice(0,6),cutters=up.slice().reverse().slice(0,6).filter(d=>d.d<0);
+ const rv=D.revCat,rk=Object.keys(rv).filter(k=>!k.startsWith('Total')).sort((a,b)=>rv[b][3]-rv[a][3]);
+ $('#main').innerHTML=`<div class="wrap stack" style="padding-top:clamp(18px,3vw,34px)">
+ <section class="card feat rise"><div class="glow"></div>
+  <div class="fbody"><div><div class="eyebrow"><i></i>Mayor's proposed 2027 budget · status as of ${esc(AS)}</div>
+   <p class="fnum">$2.3<small>B</small></p>
+   <h1 class="ftitle" style="margin-top:12px">Minneapolis is deciding its 2027 budget this month</h1>
+   <p class="fdet">Mayor Jacob Frey proposed a $2.3 billion budget with an <b>11.3% property tax levy increase</b>. The City Council is changing it now: after votes on Dec. 10, its version has a <b>9.89%</b> increase. The Council is scheduled to vote on the budget after a public hearing on Dec. 15.</p></div>
+   ${seg('hseg',[['levy','Total levy'],['pct','Yearly increase']],'levy','Levy chart view')}</div>
+  <div><div class="fig panel" id="hero-fig" style="min-height:340px"></div><p class="src" id="hero-cap"></p></div>
+ </section>
+ <section class="card"><div class="phead"><div><h2>Where the 2027 budget stands</h2><p class="cap" style="margin:0">As of Dec. 10, the Council's Budget Committee had voted on 8 of 59 amendments. Markup was scheduled to continue Dec. 11 at 10 a.m. and, if needed, Dec. 14; the Truth in Taxation hearing and Council vote are set for Dec. 15 at 6:05 p.m.</p></div><a class="chip" style="display:inline-flex;align-items:center;text-decoration:none" href="#/timeline">Full timeline →</a></div>
+  ${statusSteps()}${src('nDec10','nNov9','nAug12')}</section>
+ <section class="kpis">
+  <div class="kpi acc"><div class="v">${M(L27)}</div><div class="l">Property tax levy the Mayor proposed for 2027 (${P(pct(L27,L26))})</div></div>
+  <div class="kpi"><div class="v">9.89%</div><div class="l">Levy increase in the Council's version after Dec. 10 votes</div></div>
+  <div class="kpi"><div class="v">+$409</div><div class="l">Yearly city tax change for the median single-family home, Mayor's plan</div></div>
+  <div class="kpi"><div class="v">${M(GF[Y.r27])}</div><div class="l">General Fund, the main operating account ${chg(GF[Y.r27],GF[Y.b26])}<span class="s" style="display:block">including transfers; +7.1% without them</span></div></div>
+  <div class="kpi"><div class="v">${N(FTE[2])}</div><div class="l">Budgeted full-time jobs (FTEs), vs. ${N(FTE[1])} in 2026<span class="s" style="display:block">About 100 cut; added police recruits, ambassadors, firefighters and others offset most</span></div></div>
+ </section>
+ <section class="g2">
+  <div class="card"><h2>Where the money comes from</h2><p class="cap">2027 proposed revenue, all City funds: ${M(rv['Total Revenues'][3])}. Leaves out the independent boards and money moved between funds. Many sources can only be spent on certain things: water bills pay for water, for example.</p>
+   ${bars(rk.map(k=>({n:REVNAME[k]||k,v:rv[k][3],s:share(rv[k][3],rv['Total Revenues'][3])+' of revenue'})))}${src('rec')}
+   <p class="navnote"><a href="#/revenue">More on revenue →</a></p></div>
+  <div class="card"><h2>Where it goes</h2><p class="cap">2027 proposed spending by department, all funds (${M(TOT[3])} including money moved between funds). Biggest first.</p>
+   ${bars(DEPTS.slice().sort((a,b)=>b.r27-a.r27).slice(0,10).map(d=>({n:d.n,v:d.r27,s:'2026: '+M(d.b26)+' · '+P(pct(d.r27,d.b26)),href:'#/dept/'+slug(d.n)})))}${src('rec')}
+   <p class="navnote"><a href="#/departments">All departments →</a></p></div>
+ </section>
+ <section class="g2">
+  <div class="card"><h2>Biggest increases from 2026</h2><p class="cap">Change from the 2026 adopted budget to the Mayor's 2027 proposal, all funds.</p>
+   ${bars(growers.map(d=>({n:d.n,v:d.d,s:M(d.b26)+' → '+M(d.r27),href:'#/dept/'+slug(d.n)})),{f:v=>Msign(v)})}${src('rec')}</div>
+  <div class="card"><h2>Biggest decreases from 2026</h2><p class="cap">Some drops come from one-time money ending or from merging departments, not only cuts.</p>
+   ${bars(cutters.map(d=>({n:d.n,v:d.d,q:1,s:M(d.b26)+' → '+M(d.r27),href:'#/dept/'+slug(d.n)})),{f:v=>Msign(v)})}${src('rec')}</div>
+ </section>
+ <section class="card"><h2>What the Mayor's plan changes</h2><p class="cap">The City started with a gap of more than $60 million between expected costs and revenue. The Mayor's plan cuts about $24 million and adds about $33 million in General Fund spending. The budget book describes most of the additions as \u201cright-sizing\u201d department budgets to match costs such as overtime; some Council Members dispute that past spending should set future budgets.</p>
+  <div class="g2" style="gap:12px 30px">
+   <div>${bars([{n:'Police overtime',v:13.1,s:'2026 overtime budget was $2.3M'},{n:'Police recruiting: cadets and CSOs',v:4.335},{n:'Settlement agreement contracts',v:4.055,s:'Police reform, paid centrally'},{n:'Fire overtime',v:3.4},{n:'23 Community Safety Ambassadors',v:2.277},{n:'15 firefighters',v:1.817,s:'11.25 paid by an expected federal grant'}],{f:v=>'+'+M(v)})}</div>
+   <div>${bars([{n:'Climate Legacy Initiative contracts',v:-3.657,q:1,s:'Health Department'},{n:'Violence interrupter contracts',v:-2.696,q:1,s:'Neighborhood Safety'},{n:'Police: 17 positions',v:-2.103,q:1},{n:'Merging Communications and NCR',v:-1.504,q:1,s:'General Fund change'},{n:'Labor standards co-enforcement',v:-0.428,q:1,s:'Civil Rights'},{n:'About 100 positions cut citywide',v:0,q:1,s:'MPR News reports about half are vacant; the Mayor says many were paid for with grants or one-time money'}],{f:(v,i)=>v?M(v):'—',max:13.1})}</div>
+  </div>${src('rec','nAug12','speech','mprEx')}</section>
+ <section class="g3 more3">
+  <a class="card lk" href="#/proposals"><span class="eyebrow"><i></i>2027 proposals</span><b>59 amendments</b><span>Who proposed what, what has passed so far, and each side's stated reasons</span></a>
+  <a class="card lk" href="#/taxes"><span class="eyebrow"><i></i>Property taxes</span><b>${M(LEVY[0][1])} → ${M(L27)}</b><span>Total levy from 2015 to the Mayor's 2027 proposal, and what changes for homeowners</span></a>
+  <a class="card lk" href="#/capital"><span class="eyebrow"><i></i>Reserves</span><b>${M(AC.gfBal[8])} → ${M(AC.gfBal[9])}</b><span>General Fund balance at the end of 2024 and 2025, per the audited financial statements</span></a>
+ </section></div>`;
+ const hf=$('#hero-fig');
+ const setH=v=>{OBS.forEach(o=>o.disconnect());OBS=[];
+  if(v==='levy'){trend(hf,LEVY,{fmt:(x,ax)=>ax?'$'+Math.round(x)+'M':M2(x),dashFrom:LEVY.length-2,xl:y=>"'"+String(y).slice(2),tl:y=>y===2027?'2027, Mayor\'s proposal':y===2026?'2026 adopted':y+' (annual report)',label:'Minneapolis total property tax levy 2015 to 2027'});
+   $('#hero-cap').innerHTML='Total property tax levy, including the Park Board and other boards. Dashed: the Mayor\'s 2027 proposal. From 2015 to 2025 the levy rose '+Math.round(pct(LEVY[10][1],LEVY[0][1]))+'%, while consumer prices (CPI) rose '+Math.round(pct(CPI[2025],CPI[2015]))+'%; population rose about '+Math.round(pct(D.pop[2025],D.pop[2016]))+'% from 2016 to 2025. <a href="#/about">How we built this</a>'}
+  else{columns(hf,LEVYPCT.map(p=>({l:"'"+String(p[0]).slice(2),v:p[1],hl:p[0]>=2026,dash:p[0]===2027})),{fmt:v=>v.toFixed(1)+'%',label:'Yearly levy increase'});
+   $('#hero-cap').innerHTML='Yearly change in the total levy. 2027 (dashed) is the Mayor\'s proposal; the Council\'s version is 9.89% so far. <a href="#/taxes">Levy history</a>'}};
+ setH('levy');onSeg('hseg',setH)};
+const REVNAME={'Charges for Services and Sales':'Charges for services (utility bills, fees)','Taxes':'Taxes (mostly property tax)','Intergovernmental Revenues':'State and federal aid and grants','Bond Activity':'Borrowing (bonds)','Rents':'Rents','Miscellaneous':'Other','Special Assessments':'Special assessments','Licenses and Permits':'Licenses and permits','Non-Operating':'Interest and other non-operating','Fines and Forfeits':'Fines'};
+
+V.proposals=()=>{
+ $('#main').innerHTML=`<div class="wrap stack" style="max-width:1100px"><div class="page-head" style="padding-bottom:0">${asof('Last updated '+AS+' · reflects actions through the Dec. 10 markup session')}<h1>2027 budget proposals</h1><p class="sub">What the Mayor proposed, what the Council is changing, and what each side says about it. Nothing is final until the Council adopts a budget and the Mayor signs it or the Council overrides a veto.</p></div>
+ <section class="card"><h2>How much should property taxes go up?</h2><p class="cap">Percent increase in the total 2027 levy over the 2026 levy of ${M2(L26)}. Dollar amounts marked “about” are this site's math: the 2026 levy times the percent.</p>
+  <div class="big3">
+   <div class="opt"><span class="l">Mayor Frey's proposal (Aug. 12)</span><span class="v">11.3%</span><span class="l">${M2(L27)} · budget book</span></div>
+   <div class="opt"><span class="l">Maximum set by the Board of Estimate and Taxation (September)</span><span class="v">11.87%</span><span class="l">about ${M2(LMAX)} · the final levy can't go higher</span></div>
+   <div class="opt acc"><span class="l">Council Budget Committee after Dec. 10 votes</span><span class="v">9.89%</span><span class="l">about ${M2(LCOUNCIL)} · ${'more than $10.7M cut so far'}</span></div>
+  </div>
+  <div class="note" style="margin-top:14px"><b>Other numbers in the debate.</b><ul><li>Mayor Frey said Dec. 10 that he offered the Council a compromise in the 8.5%–9.5% range, and that the Council turned it down. (FOX 9, KSTP)</li><li>Council Member Elizabeth Shaffer's package aims for about 6% (KSTP, Ward 7 newsletter); MinnPost reports she said 5.5% if all its cuts passed and all savings went to the levy.</li><li>After the Dec. 10 session, eight more levy-cutting amendments were waiting for a vote. (City of Minneapolis)</li></ul></div>
+  ${src('rec','nNov9','nDec10','fox9','kstp10','kstp8','ward7','minnpost')}</section>
+ <section class="card"><h2>Council amendments</h2><p class="cap">Council Members filed 58 amendments on Dec. 7–8 (59 by Dec. 10). The full packet, vote counts and later changes are posted on the City's <a href="${SRC.lims[1]}" target="_blank" rel="noopener">LIMS file 2026-00942</a>. This site could not open LIMS, so the list below covers only amendments described by the City or in news coverage, and it will be incomplete until the final votes.</p>
+  <div class="amends">${AMEND.map(a=>'<div class="amend"><div class="ah"><h3>'+esc(a.t)+'</h3><span class="pill '+a.st+'">'+esc(a.st==='pend'?'Pending as of '+fmtD(AS_OF):a.s)+'</span></div><p class="aa">'+esc(a.a)+' · <b>'+esc(a.amt)+'</b></p><p>'+esc(a.w)+'</p>'+(a.x?'<p class="mini">'+esc(a.x)+'</p>':'')+'<p class="src" style="margin-top:4px">Source: '+srcs(a.src)+'</p></div>').join('')}</div>
+  <p class="src">Vote counts for individual amendments are in the City's markup summary on LIMS, which this site could not open. KSTP reported that on Dec. 10 “all but one amendment passed, many unanimously.”</p></section>
+ <section class="card"><h2>The main disagreements</h2><p class="cap">What is proposed, and each side's stated reasons in their own words. Quotes are from the sources linked under each item.</p>
+  ${ISSUES.map(i=>'<div class="issue"><h3>'+esc(i.t)+'</h3><p class="p">'+esc(i.p)+'</p><div class="sides"><div class="side"><h4>'+esc(i.ml||'The Mayor\'s stated reasons')+'</h4><ul>'+i.m.map(x=>'<li>'+esc(x)+'</li>').join('')+'</ul></div><div class="side"><h4>'+esc(i.cl||'Stated reasons of Council Members backing changes')+'</h4><ul>'+i.c.map(x=>'<li>'+esc(x)+'</li>').join('')+'</ul></div></div>'+(i.x?'<p class="mini" style="margin:10px 0 0">'+esc(i.x)+'</p>':'')+src(...i.src)+'</div>').join('')}
+ </section>
+ <section class="card"><h2>What happens if they don't agree</h2><p>A budget needs seven Council votes. The Mayor can then sign it or veto it, and nine votes override a veto. The City must send its levy to Hennepin County by Dec. 28 and adopt a budget by the end of the year. News outlets report the City has prepared for a possible partial shutdown in January if no budget is in place; the Mayor and the Budget Committee chair have both said they expect to avoid one.</p>${src('nSep29','mprEx','fox9','cbs')}</section>
+ <section class="card"><h2>Recent years</h2>${HISTORY.map(h=>'<div class="gap"><span class="badge">'+esc(h.y.slice(0,4))+'</span><div><b>'+esc(h.y)+'</b><p>'+esc(h.x)+'</p><p class="src" style="margin-top:4px">Source: '+srcs(h.src)+'</p></div></div>').join('')}</section>
+ </div>`};
+
+V.timeline=()=>{const today=AS_OF;
+ $('#main').innerHTML=`<div class="wrap stack" style="max-width:1000px"><div class="page-head" style="padding-bottom:0">${asof()}<h1>2027 budget timeline</h1><p class="sub">Each step from the Mayor's proposal to final adoption, with the source for each date. Future dates are scheduled and can change; check the <a href="https://lims.minneapolismn.gov/calendar/citycouncil/upcoming" target="_blank" rel="noopener">City Council calendar</a>.</p></div>
+ <section class="card">${statusSteps()}</section>
+ <section class="card"><ol class="tl">${TIMELINE.map(t=>{const done=t[0]<today,isT=t[0]===today;return '<li class="'+(done?'done':'')+(isT?' today':'')+'"><div class="d">'+esc(t[1])+'<small>'+(isT?'Today':done?'Done':'Scheduled')+'</small></div><div class="x">'+esc(t[2])+'<p class="src">Source: '+srcs([t[3]])+'</p></div></li>'}).join('')}</ol></section>
+ <section class="card"><h2>How the yearly process works</h2><ul style="margin:0;padding-left:20px">
+ <li><b>January–July:</b> City staff build a base budget; departments ask for changes; a citizen committee (CLIC) ranks capital projects.</li>
+ <li><b>By mid-August:</b> the Mayor proposes a budget. Since the 2023–24 budget, the Mayor proposes two years at a time; the second year is revisited and adopted the following December.</li>
+ <li><b>September:</b> the Board of Estimate and Taxation sets the highest levy allowed. It has six members: the Mayor, the Council President, the Budget Committee chair, a Park Board member and two members elected by voters.</li>
+ <li><b>September–December:</b> the Council's Budget Committee holds hearings, hears from departments and amends the budget.</li>
+ <li><b>November:</b> Hennepin County mails estimated tax statements with the date of the City's Truth in Taxation hearing.</li>
+ <li><b>December:</b> the Council adopts the budget and levy and sends them to the Mayor.</li></ul>${src('steps','nAug12c','s2023','fox2026')}</section></div>`};
+
+V.revenue=()=>{const rv=D.revCat,rk=Object.keys(rv).filter(k=>!k.startsWith('Total')),gr=D.gfRev,gk=Object.keys(gr).filter(k=>!k.startsWith('Total'));const st=D.salesTax;
+ $('#main').innerHTML=`<div class="wrap stack"><div class="page-head" style="padding-bottom:0">${asof()}<h1>Where the money comes from</h1><p class="sub">Property taxes pay for most of the General Fund. Across all funds, the biggest source is charges for services, mostly water, sewer and trash bills, which by law can only pay for those services.</p></div>
+ <section class="card"><h2>Revenue by type, all City funds</h2><p class="cap">Excludes the independent boards and money moved between funds. ${esc(C[0])} and ${esc(C[1])} are actual; later years are budgets.</p>
+  ${stable(['Type',...C.map(c=>esc(c))],rk.sort((a,b)=>rv[b][3]-rv[a][3]).map(k=>[esc(REVNAME[k]||k),...rv[k].map(v=>M(v))]).concat([['<b>Total</b>',...rv['Total Revenues'].map(v=>'<b>'+M(v)+'</b>')]]),[0,1,1,1,1,1])}${src('rec')}</section>
+ <section class="g2">
+  <div class="card"><h2>General Fund revenue, 2027 proposed</h2><p class="cap">The General Fund pays for police, fire, 911, street repair and most other everyday services. Total ${M(gr['Total Revenues'][3])}, including transfers from other funds.</p>
+   ${bars(gk.sort((a,b)=>gr[b][3]-gr[a][3]).map(k=>({n:k==='Transfers'?'Transfers from other funds':(REVNAME[k]||k),v:gr[k][3],s:share(gr[k][3],gr['Total Revenues'][3])})))}${src('rec')}</div>
+  <div class="card"><h2>State aid and local sales taxes</h2><p class="cap">Minneapolis is certified to receive ${M(D.lga['2027'])} in Local Government Aid (LGA) from the state in 2027: ${M(72.1421)} to the General Fund, ${M(9.675297)} to the Park Board and ${M(0.246191)} to the Municipal Building Commission.</p>
+   ${stable(['Local sales taxes',...C.map(c=>esc(c))],Object.keys(st).filter(k=>!k.startsWith('Total')).map(k=>[esc(k.replace(' And Use',' and use')),...st[k].map(v=>M(v))]).concat([['<b>Total</b>',...st['Total Revenues'].map(v=>'<b>'+M(v)+'</b>')]]),[0,1,1,1,1,1])}
+   <p class="cap" style="margin-top:12px">Local sales taxes mostly go to the Downtown Assets Fund (the Convention Center and related costs), with part moved to the General Fund.</p>${src('rec','lgaweb')}</div>
+ </section>
+ <section class="card"><div class="phead"><div><h2>Ten years of actual revenue</h2><p class="cap" style="margin:0">From the statistical section of the City's 2025 annual financial report (Schedule 2, unaudited summary of the audited statements), 2016–2025. Pick a source.</p></div><div class="tbar" style="margin:0"><label class="sr" for="rsel">Revenue source</label><select id="rsel"><option value="p">Property taxes</option><option value="c">Charges for services</option><option value="g">Grants</option><option value="l">Local Government Aid</option><option value="s">Local sales taxes</option></select></div></div>
+  <div class="fig" id="rev-fig"></div><p class="src" id="rev-cap"></p>${src('acfr')}</section>
+ </div>`;
+ const keys={p:'Property taxes (incl. fiscal disparities)',c:'Charges for services (incl. utility bills)',g:'Grants (operating and capital)',l:'Local Government Aid',s:'Local sales & entertainment taxes'};
+ const setR=v=>{OBS.forEach(o=>o.disconnect());OBS=[];const s=AC.rev[keys[v]];const pts=AC.years.map((y,i)=>[y,s[i]]);trend($('#rev-fig'),pts,{fmt:(x,ax)=>ax?'$'+Math.round(x)+'M':M(x),label:keys[v]+' 2016 to 2025'});
+  $('#rev-cap').textContent=keys[v]+': '+M(s[0])+' in 2016, '+M(s[9])+' in 2025 ('+P(pct(s[9],s[0]),0)+'). '+({p:'Governmental activities only.',c:'Includes water, sewer, stormwater, trash and parking bills.',g:'Federal pandemic aid raised grants in 2022–2024.',l:'Unrestricted LGA as reported in the audit.',s:'Sales taxes fell in 2020–2021 during the pandemic.'}[v])};
+ setR('p');$('#rsel').addEventListener('change',e=>setR(e.target.value))};
+
+V.spending=()=>{const ec=D.expCat,ek=Object.keys(ec).filter(k=>!k.startsWith('Total'));const g=D.gfExpCat,gk=Object.keys(g).filter(k=>!k.startsWith('Total'));
+ const EN={'Salaries and Wages':'Salaries and wages','Contractual Services':'Contracts and services','Operating Costs':'Operating costs (supplies, utilities)','Fringes':'Benefits (health, pension)','Capital Equipment':'Capital and equipment','Transfers':'Transfers','Internal Service Charges':'Charges from internal City services'};
+ $('#main').innerHTML=`<div class="wrap stack"><div class="page-head" style="padding-bottom:0">${asof()}<h1>Where the money goes</h1><p class="sub">The Mayor's 2027 budget spends ${M(EXT[3])} across all City funds, not counting the independent boards or money moved between funds. That is about ${D$(EXT[3]*1e6/POP)} per resident. The General Fund, ${M(D.gfExpCat['Total Expenditures'][3])} on the same basis (${M(GF[3])} with transfers), is about ${D$(D.gfExpCat['Total Expenditures'][3]*1e6/POP)} per resident.</p></div>
+ <section class="card"><div class="phead"><div><h2>Ten years of actual spending</h2><p class="cap" style="margin:0">Actual expenses of the City (not including the Park Board), 2016–2025, from the annual financial report's statistical section (Schedule 2, unaudited summary of the audited statements).</p></div>${seg('sseg',[['nom','Dollars'],['real','After inflation'],['cap','Per resident']],'nom','Spending chart view')}</div>
+  <div class="fig" id="sp-fig"></div><p class="src" id="sp-cap"></p>
+  ${stable(['Area',...AC.years.filter((y,i)=>i%3===0||i===9).map(String)],Object.keys(AC.exp).map(k=>[esc(k),...AC.exp[k].filter((v,i)=>i%3===0||i===9).map(v=>M(v))]).concat([['<b>Total</b>',...AC.total.filter((v,i)=>i%3===0||i===9).map(v=>'<b>'+M(v)+'</b>')]]),[0,1,1,1,1,1])}
+  ${src('acfr','bls')}</section>
+ <section class="g2">
+  <div class="card"><h2>By type of cost, 2027 proposed</h2><p class="cap">All funds, excluding independent boards and transfers.</p>${bars(ek.sort((a,b)=>ec[b][3]-ec[a][3]).map(k=>({n:EN[k]||k,v:ec[k][3],s:'2026: '+M(ec[k][2])})))}${src('rec')}</div>
+  <div class="card"><h2>By fund, 2027 proposed</h2><p class="cap">Funds keep restricted money separate. Total ${M(TOT[3])} including transfers between funds.</p>${bars(D.funds.map(f=>({n:f[0],v:f[1][3],s:'2026: '+M(f[1][2])})))}${src('rec')}</div>
+ </section>
+ <section class="card"><h2>General Fund by type of cost</h2><p class="cap">The General Fund grows ${P(pct(g['Total Expenditures'][3],g['Total Expenditures'][2]))} in the Mayor's plan not counting transfers, or ${P(pct(GF[3],GF[2]))} counting them. The budget book's \u201cGeneral Fund spending is increasing by 14.4%\u201d matches the increase in the General Fund's share of the levy, not spending. Pay and benefits are about ${share(g['Salaries and Wages'][3]+g['Fringes'][3],g['Total Expenditures'][3])} of it.</p>
+  ${stable(['Type',...C.map(c=>esc(c))],gk.map(k=>[esc(EN[k]||k),...g[k].map(v=>M(v))]).concat([['<b>Total</b>',...g['Total Expenditures'].map(v=>'<b>'+M(v)+'</b>')]]),[0,1,1,1,1,1])}${src('rec')}</section>
+ <section class="card"><h2>Budget totals over time</h2><p class="cap">Headline totals the City reported for each adopted budget. The City has counted these differently over the years (with or without the independent boards and transfers), so they are not exact comparisons. For a consistent trend, use the ten-year spending chart above.</p>
+  ${stable(['Year','Total','What it includes','Source'],[['2019','$1.70B','All funds, including component units, excluding transfers','<a href="'+SRC.b2019[1]+'" target="_blank" rel="noopener">2019 budget</a>'],['2020','$1.89B','All funds, including component units','<a href="'+SRC.b2020[1]+'" target="_blank" rel="noopener">2020 budget</a>'],['2021','$1.45B','All funds, excluding component units','<a href="'+SRC.b2021[1]+'" target="_blank" rel="noopener">2021 budget</a>'],['2023','About $1.7B','As reported at adoption','<a href="'+SRC.f2023[1]+'" target="_blank" rel="noopener">FOX 9</a>'],['2024','$1.84B','Excluding transfers and component units','<a href="'+SRC.quick[1]+'" target="_blank" rel="noopener">Quick facts</a>'],['2025','$1.91B','Excluding transfers and component units','<a href="'+SRC.quick[1]+'" target="_blank" rel="noopener">Quick facts</a>'],['2026',M2(EXT[2]),'Excluding independent boards and transfers','<a href="'+SRC.rec[1]+'" target="_blank" rel="noopener">2027-28 budget book</a>'],['2027 proposed',M2(EXT[3])+' ('+M2(TOT[3])+' with transfers)','Excluding independent boards and transfers','<a href="'+SRC.rec[1]+'" target="_blank" rel="noopener">2027-28 budget book</a>']],[0,1,0,0])}
+  <p class="src">2022 is left out: the adopted 2022 budget is on LIMS, which this site could not open.</p></section>
+ </div>`;
+ const setS=m=>{OBS.forEach(o=>o.disconnect());OBS=[];const pts=AC.years.map((y,i)=>[y,m==='nom'?AC.total[i]:m==='real'?real(AC.total[i],y):real(AC.total[i],y)*1e6/D.pop[y]]);
+  trend($('#sp-fig'),pts,{fmt:m==='cap'?((v,ax)=>ax?'$'+Math.round(v/100)/10+'K':D$(v)):((x,ax)=>ax?'$'+(x/1000).toFixed(1)+'B':M2(x)),label:'City expenses 2016 to 2025'});
+  const f=pts[0][1],l=pts[9][1];$('#sp-cap').textContent=(m==='nom'?'Expenses grew from '+M2(f)+' in 2016 to '+M2(l)+' in 2025 ('+P(pct(l,f),0)+').':m==='real'?'In 2025 dollars, expenses went from '+M2(f)+' to '+M2(l)+' ('+P(pct(l,f),0)+').':'Per resident, in 2025 dollars: '+D$(f)+' in 2016, '+D$(l)+' in 2025.')+' Accrual-basis expenses, including pension and other accounting adjustments, so single years can jump.'};
+ setS('nom');onSeg('sseg',setS)};
+
+V.departments=()=>{
+ const groups=['All groups',...new Set(DEPTS.map(d=>d.info.g))];
+ $('#main').innerHTML=`<div class="wrap stack"><div class="page-head" style="padding-bottom:0">${asof()}<h1>Departments</h1><p class="sub">${DEPTS.length} departments in the Mayor's 2027 proposal, all funds. Select a row for its budget, staff and proposed changes. The City's schedules list departments the way they are today, before the proposed mergers.</p></div>
+ <section class="card"><div id="dt"></div>${src('rec')}</section>
+ <section class="card"><h2>Citywide accounts</h2><p class="cap">Spending that belongs to the whole City rather than one department.</p>
+  ${stable(['Account','What it is','2026 adopted','2027 proposed'],ACCTS.sort((a,b)=>b.v[3]-a.v[3]).map(a=>[esc(a.n),'<span class="mini">'+esc(a.d)+'</span>',M(a.v[2]),M(a.v[3])]),[0,0,1,1])}${src('rec')}</section></div>`;
+ table($('#dt'),[
+  {h:'Department',v:d=>d.n,f:d=>'<span class="nm">'+esc(d.n)+'</span><span class="sub2">'+esc(d.info.g)+'</span>'},
+  {h:'2026 adopted',num:1,v:d=>d.b26,f:d=>M(d.b26),hide:1},
+  {h:'2027 proposed',num:1,v:d=>d.r27,f:d=>M(d.r27)},
+  {h:'Change',num:1,v:d=>d.d,f:d=>Msign(d.d)+'<span class="hide-s"> '+chg(d.r27,d.b26)+'</span>'},
+  {h:'Jobs (FTE) 2026→27',num:1,v:d=>d.f[2]-d.f[1],f:d=>FTEf(d.f[1])+' → '+FTEf(d.f[2]),hide:1}],
+  DEPTS,{id:'dt',sort:2,ph:'Filter departments',href:d=>'#/dept/'+slug(d.n),filter:{opts:groups,def:'All groups',all:'All groups',get:d=>d.info.g}})};
+
+V.dept=(name)=>{name=decodeURIComponent(name||'');const d=DEPTS.find(x=>x.n===name);if(!d){V.nf();return}
+ const i=d.info,cs=i.c||[],gfShare=d.g[3]&&d.r27?share(d.g[3],d.r27):'0%';
+ $('#main').innerHTML=`<div class="wrap stack" style="max-width:1100px"><div class="page-head" style="padding-bottom:0">${asof()}<p class="mini" style="margin:0 0 6px"><a href="#/departments">Departments</a> · ${esc(i.g)}</p><h1>${esc(d.n)}</h1><p class="sub">${esc(i.d)}</p></div>
+ <section class="node"><div class="nstats">
+  <div><b>${M(d.r27)}</b><span>2027 proposed, all funds</span></div>
+  <div><b>${Msign(d.d)}</b><span>vs. 2026 adopted (${M(d.b26)}) ${chg(d.r27,d.b26)}</span></div>
+  <div><b>${FTEf(d.f[2])}</b><span>Budgeted jobs (FTE) in 2027, ${FTEf(d.f[1])} in 2026</span></div>
+  <div><b>${gfShare}</b><span>Paid from the General Fund</span></div></div>
+  <div class="fig sm" id="dfig" style="min-height:230px"></div>
+  <p class="src">Spending by year, all funds: 2024 and 2025 actual, 2026 adopted, 2027 proposed, 2028 planned (lighter). Source: <a href="${SRC.rec[1]}" target="_blank" rel="noopener">${esc(SRC.rec[0])}</a></p></section>
+ <section class="card"><h2>Changes the Mayor proposed for 2027</h2><p class="cap">These are on top of normal cost growth (raises, benefits, inflation) needed to keep current service. Positive amounts add money; negative amounts cut it. Positions are full-time equivalents.</p>
+  ${cs.length?'<div class="rows chlist">'+cs.map(c=>'<div class="row"><div class="nm">'+esc(c[0])+'</div><div class="fte">'+(c[2]?(c[2]>0?'+':'−')+FTEf(Math.abs(c[2]))+' FTE':'')+'</div><div class="val">'+Dsign(c[1])+'</div></div>').join('')+'</div>':'<p>No changes beyond normal cost growth.</p>'}
+  ${i.n?'<div class="note" style="margin-top:14px">'+esc(i.n)+'</div>':''}${src('rec')}</section>
+ <section class="card"><h2>By year</h2>${stable(['',...C.map(c=>esc(c))],[['All funds',...d.v.map(v=>M(v))],['General Fund',...d.g.map(v=>M(v))]],[0,1,1,1,1,1])}
+ ${stable(['Budgeted jobs (FTE)',...D.fteCols],[['All funds',...d.f.map(v=>FTEf(v))]],[0,1,1,1,1])}${src('rec')}
+ <p class="cap" style="margin-top:12px">The Council can change any of this before it adopts the budget. See <a href="#/proposals">2027 proposals</a>.</p></section></div>`;
+ columns($('#dfig'),d.v.map((v,k)=>({l:['2024','2025','2026','2027','2028'][k],s:['actual','actual','adopted','proposed','planned'][k],v,hl:k===3,dash:k===4})),{fmt:M,label:d.n+' spending by year',mB:44})};
+
+V.taxes=()=>{const lp=D.levyParts;
+ $('#main').innerHTML=`<div class="wrap stack"><div class="page-head" style="padding-bottom:0">${asof()}<h1>Property taxes</h1><p class="sub">The levy is the total amount the City collects in property taxes. It pays for the General Fund, the Park Board, debt, pensions and a few other boards. What one property owner pays also depends on how that property's value changed compared with others.</p></div>
+ <section class="g2">
+  <div class="card"><h2>The total levy since 2015</h2><p class="cap">Dashed: the Mayor's 2027 proposal. The final 2027 levy will be set in December.</p><div class="fig" id="lv-fig" style="min-height:300px"></div>${src('acfr','rec')}</div>
+  <div class="card"><h2>Yearly increase</h2><p class="cap">Percent change in the adopted levy. Since 2015 the levy is up ${Math.round(pct(L26,LEVY[0][1]))}% through 2026; prices (CPI) rose ${Math.round(pct(CPI[2025],CPI[2015]))}% from 2015 to 2025.</p>
+   ${stable(['Year','Increase','Levy','Source'],LEVYPCT.slice().reverse().map(p=>{const s=D.levyPct.find(x=>x[0]===p[0]);return [String(p[0])+(p[0]===2027?' proposed':''),(s?fp(s[1]):p[1].toFixed(1))+'%',M(LEVY.find(x=>x[0]===p[0])[1]),s?srcs([{b2019:'b2019',b2020:'b2020',b2021:'b2021',n2022:'acfr',n2023:'f2023',n2024:'m2024',n2025:'acfr',rec:'rec'}[s[2]]]):'<span class="mini">Computed from the audit</span>']}),[0,1,1,0])}
+   <p class="src">Levy amounts: 2025 annual financial report, statistical section, Schedule 8 (unaudited) for 2015–2025, plus the $5M Public Housing Authority levy in 2024–2025) and the 2027-28 budget book (2026–2027). Percents as the City or news reports stated them; each matches the change in the annual-report amounts. 2022: computed from the annual report, matching the Mayor's recommended 5.45%. 2025: the annual-report amounts give 6.8%; MPR News reported \u201cjust below 7 percent.\u201d Years without a source link are computed from the annual report.</p></div>
+ </section>
+ <section class="card"><h2>What the levy pays for</h2><p class="cap">2026 adopted vs. 2027 proposed, by part of the levy. The City's General Fund share would grow 14.4%; the Park Board placeholder is 2.5%.</p>
+  <div class="two h"><span>Part of the levy</span><span class="val">2026</span><span class="val">2027 proposed</span></div>
+  ${lp.map(p=>'<div class="two"><span>'+esc(p[0])+' '+chg(p[2],p[1])+'</span><span class="val">'+M(p[1])+'</span><span class="val">'+M(p[2])+'</span></div>').join('')}
+  <div class="two"><b>Total</b><span class="val">${M2(L26)}</span><span class="val">${M2(L27)}</span></div>${src('rec')}</section>
+ <section class="g2">
+  <div class="card"><h2>For every $1,000 of city property tax</h2><p class="cap">How the City says each $1,000 of 2027 city property tax would be split under the Mayor's plan.</p>${bars(D.per1000.map(p=>({n:p[0],v:p[1]})),{f:v=>'$'+v})}${src('rec')}</div>
+  <div class="card"><h2>Why homeowners pay more even at 0%</h2><p class="cap">Downtown office and industrial values fell, and home values rose. That shifts more of the same levy onto homes.</p>
+   <div class="two h"><span>Estimated market value</span><span class="val">For 2026 taxes</span><span class="val">For 2027 taxes</span></div>
+   ${D.emv.map(e=>'<div class="two"><span>'+esc(e[0])+' '+chg(e[2],e[1])+'</span><span class="val">'+M(e[1]/1e6)+'</span><span class="val">'+M(e[2]/1e6)+'</span></div>').join('')}
+   <div class="two"><b>Total</b><span class="val">${M(D.emvTotal[0]/1e6)}</span><span class="val">${M(D.emvTotal[1]/1e6)}</span></div>
+   <div class="note" style="margin-top:14px"><ul style="margin:0"><li>With <b>no levy increase</b>, the median single-family homeowner's city tax would still rise about <b>$131</b> a year.</li><li>With the Mayor's <b>11.3%</b>, it would rise about <b>$409</b> a year, or $34 a month.</li><li>The City's estimate by ward (at an 11.5% levy) shows median city-tax increases from <b>12.74% to 20.41%</b>, depending on the ward.</li></ul></div>
+   <p class="src">These are city taxes only, not county or school taxes. Values are preliminary. Source: <a href="${SRC.rec[1]}" target="_blank" rel="noopener">${esc(SRC.rec[0])}</a></p></div>
+ </section>
+ <section class="card"><h2>The City's five-year levy plan</h2><p class="cap">From the Mayor's five-year financial direction. The City calls it a planning tool, not a promise.</p><div class="cols" id="plan-fig"></div>${src('rec')}</section>
+ <section class="card"><h2>How the levy is set</h2><ul style="margin:0;padding-left:20px"><li>In September, the <b>Board of Estimate and Taxation</b> sets the highest levy allowed. For 2027 it set <b>11.87%</b>.</li><li>Hennepin County mails estimated tax statements in November.</li><li>At the <b>Truth in Taxation</b> hearing (Dec. 15, 6:05 p.m., third floor of City Hall, 350 S. Fifth St.), anyone can speak. The Council then adopts the final levy, which can be lower than the maximum but not higher.</li><li>The City's levy is one part of a tax bill. Hennepin County, Minneapolis Public Schools and other districts set their own.</li></ul>${src('steps','nDec10','nNov9')}</section>
+ </div>`;
+ trend($('#lv-fig'),LEVY,{fmt:(x,ax)=>ax?'$'+Math.round(x)+'M':M2(x),dashFrom:LEVY.length-2,tl:y=>y===2027?'2027, Mayor\'s proposal':String(y),label:'Total property tax levy 2015 to 2027'});
+ columns($('#plan-fig'),D.levyPlan.map(p=>({l:String(p[0]),ls:"'"+String(p[0]).slice(2),s:M(p[1]),v:p[2],hl:p[0]===2027})),{fmt:v=>v.toFixed(1)+'%',label:'Planned levy increase 2027 to 2032',mB:44})};
+
+V.capital=()=>{const cp=D.cip;
+ $('#main').innerHTML=`<div class="wrap stack"><div class="page-head" style="padding-bottom:0">${asof()}<h1>Capital, debt, reserves and pensions</h1><p class="sub">How the City pays for streets, bridges, pipes and buildings, how much it owes, and how much it keeps in savings.</p></div>
+ <section class="card"><h2>Six-year capital plan, 2027–2032</h2><p class="cap">The Mayor's plan totals about ${M2(cp.total.reduce((a,b)=>a+b,0))}. Only 2027 (${M(cp.total[0])}) is approved with the budget; later years are plans. Street paving averages ${M(cp.streetAvg)} a year. The technology plan adds ${M(cp.tip2027)} in 2027 (${M(cp.tip6)} over six years).</p>
+  ${stable(['Department',...cp.years.map(String)],cp.dept.map(d=>[esc(d[0]),...d[1].map(v=>M(v))]).concat([['<b>Total</b>',...cp.total.map(v=>'<b>'+M(v)+'</b>')]]),[0,1,1,1,1,1,1])}${src('rec')}</section>
+ <section class="g2">
+  <div class="card"><h2>How 2027 capital is paid for</h2><p class="cap">Most capital is paid with borrowed money: bonds repaid by property taxes or by utility bills.</p>${bars(cp.src2027.map(s=>({n:s[0],v:s[1]})))}${src('rec')}</div>
+  <div class="card"><h2>Debt</h2><p class="cap">Total outstanding debt of the City, from the annual financial report's statistical section (Schedule 9, unaudited). In 2025: ${M(AC.debt[9])}, or ${D$(AC.debtPerCap[9])} per resident. The City says it keeps a AAA bond rating.</p><div class="fig sm" id="debt-fig"></div>${src('acfr','rec')}</div>
+ </section>
+ <section class="g2">
+  <div class="card"><h2>General Fund savings</h2><p class="cap">City policy is to keep 17% of the next year's General Fund spending in reserve: ${M(109.1)} for 2026. The General Fund balance in the audited statements fell from ${M(AC.gfBal[8])} at the end of 2024 to ${M(AC.gfBal[9])} at the end of 2025 (the budget book reports ${M(140.6)} on a budget basis). The budget book says it is forecast to keep falling in 2026 and proposes no use of reserves in 2027. Council Member Shaffer's newsletter says savings are forecast to fall to $88 million by the end of 2026, $22 million below the City's minimum.</p><div class="fig sm" id="gfb-fig"></div>${src('acfr','rec','ward7')}</div>
+  <div class="card"><h2>Pensions</h2><p class="cap">City workers are in statewide plans run by PERA. The City's share of those plans' unfunded pension liability was ${M(AC.pension.primary)} as reported Dec. 31, 2025 (measured June 30, 2025) (${M(AC.pension.gov)} for general government, ${M(AC.pension.bta)} for utilities), or ${M(AC.pension.withUnits)} counting the Park Board and Municipal Building Commission.</p>
+   <p class="cap">The levy also pays for three old City pension funds (police, fire and city employees) now merged into PERA: ${M(11.942323)} in 2026, ${M(9.942)} proposed for 2027 (a one-year cut), back to ${M(11.942)} in 2028, plus ${M(1.632323)} a year for the old teachers' fund.</p>${src('acfr','rec')}</div>
+ </section>
+ <section class="card"><h2>2025: spending above budget</h2><p class="cap">The General Fund's 2025 budget started at ${M(AC.gf2025.orig)} and was raised to ${M(AC.gf2025.final)}. Public safety finished ${M(AC.gf2025.safetyOver)} over budget, which the audit says was “primarily due overtime issues due to staff shortages,” new parking leases and a pension adjustment. Savings elsewhere covered most of it; the General Fund overall spent ${M(AC.gf2025.over)} more than budgeted.</p>${src('acfr')}</section>
+ </div>`;
+ trend($('#debt-fig'),AC.years.map((y,i)=>[y,AC.debt[i]]),{fmt:(x,ax)=>ax?(x>=1000?'$'+(x/1000).toFixed(1)+'B':'$'+Math.round(x)+'M'):M(x),label:'Debt outstanding 2016 to 2025'});
+ columns($('#gfb-fig'),AC.years.map((y,i)=>({l:"'"+String(y).slice(2),v:AC.gfBal[i],hl:i>=8})),{fmt:M,label:'General Fund balance 2016 to 2025'})};
+
+V.about=()=>{
+ const G=[['have','2027-28 Mayor\'s Recommended Budget','Every table used here (revenue, spending, departments, staff, levy, capital) was read from the City\'s online budget book, including its 2024–2025 actuals and 2026 adopted columns.'],
+ ['have','Annual Comprehensive Financial Report (ACFR) 2025','Fund balance, pension liability and 2025 budget results from the audited financial statements and notes; ten years of levies, spending, revenue, debt and population from the statistical section, which the report marks “unaudited.”'],
+ ['have','Council Member newsletters (Wards 7 and 8)','Used only for each Council Member\'s own amendments and stated reasons, attributed by name.'],
+ ['have','City news releases and the Mayor\'s address','Dates, the 11.87% maximum, the Dec. 10 markup results and the process.'],
+ ['have','Adopted budget books 2019–2021','Headline totals and levy changes for those years.'],
+ ['gap','2026 Adopted Budget and 2022–2025 budget books','They are posted on LIMS, the City\'s legislative system, which blocked this site\'s tools. 2026 adopted figures come from the 2026 column of the 2027-28 budget book instead.'],
+ ['gap','Council amendment packet and vote counts','Also on LIMS. Amendments listed here come from City releases and news coverage. Individual roll-call votes are not shown.'],
+ ['gap','Payroll and checkbook data','No City payroll or payments dataset was found on the City\'s open data portal.'],
+ ['gap','2026 actual results','The City\'s quarterly financial reports are on LIMS. 2026 overtime figures shown are mid-year numbers from the budget book.'],
+ ['gap','Park Board budget','The Park Board adopts its own budget. Only its share of the City levy and capital plan is shown.']];
+ $('#main').innerHTML=`<div class="wrap stack" style="max-width:1000px"><div class="page-head" style="padding-bottom:0">${asof('Sources checked through '+AS)}<h1>Sources, methods and corrections</h1><p class="sub">This site describes the Minneapolis budget without taking sides. It reports what was proposed, by whom, what passed and what each side says, and it links every number to a public document.</p></div>
+ <section class="card"><h2>What's covered and what's missing</h2>${G.map(g=>'<div class="gap"><span class="badge '+(g[0]==='have'?'have':'')+'">'+(g[0]==='have'?'Included':'Gap')+'</span><div><b>'+esc(g[1])+'</b><p>'+esc(g[2])+'</p></div></div>').join('')}</section>
+ <section class="card"><h2>Sources</h2><div class="scroll"><table><thead><tr><th scope="col" style="cursor:default">Document</th><th scope="col" style="cursor:default">Used for</th></tr></thead><tbody>${Object.keys(SRC).map(k=>'<tr><td><a href="'+SRC[k][1]+'" target="_blank" rel="noopener">'+esc(SRC[k][0])+'</a></td><td class="mini">'+esc(SRC[k][2])+'</td></tr>').join('')}</tbody></table></div></section>
+ <section class="card"><h2>Methods</h2><ul style="margin:0;padding-left:20px">
+ <li><b>Years.</b> The City's fiscal year is the calendar year. “Adopted” means the budget the Council passed; “proposed” means the Mayor's 2027 recommendation; “planned” means the Mayor's 2028 plan; “actual” means spending reported in the annual financial report.</li>
+ <li><b>Totals.</b> The City reports totals several ways. “$2.3 billion” counts all funds including money moved between funds; ${M2(EXT[3])} leaves out transfers and the independent boards. This site says which one each number uses.</li>
+ <li><b>Levy history.</b> 2015–2025 levies are “taxes levied” from the annual report's statistical section (Schedule 8, unaudited). That table does not include the $5 million Public Housing Authority levy, so we add it for 2024 and 2025; with it, the yearly changes match the City's stated increases (6.2% in 2024, 6.8% in 2025, 8.0% in 2026). The 2024 start date of that levy is our inference from those matches. 2026 and 2027 levies are from the 2027-28 budget book.</li>
+ <li><b>“About” amounts.</b> The 11.87% and 9.89% levy dollar amounts are our math: the 2026 levy times one plus the percent.</li>
+ <li><b>Inflation.</b> National CPI-U annual averages from the Bureau of Labor Statistics (${CPI[2016].toFixed(1)} in 2016, ${CPI[2025].toFixed(1)} in 2025), shown in 2025 dollars.</li>
+ <li><b>Per resident.</b> Population from the annual report's statistical section (Schedule 14, unaudited); 2027 per-resident figures use the 2025 population (${N(POP)}).</li>
+ <li><b>Ten-year spending.</b> Expenses of the City's governmental and business-type activities from the statistical section (Schedule 2, unaudited, summarizing the audited statements), which use accrual accounting and include non-cash items like pension adjustments. They are not the same as budget numbers.</li>
+ <li><b>Department changes</b> are copied from each department's “2027-28 budget changes” table. Combined lines (for example, positions cut in two funds) are added together and say so.</li>
+ <li><b>Amendments.</b> Listed only when a City release or a news report described them; we name the outlet next to each. Status is as of Dec. 10, 2026.</li>
+ <li><b>Status date.</b> Every “as of,” “Today” and “Pending” label is generated from one date (${esc(AS)}). Amendments marked pending had not been voted on as of that date.</li>
+ <li><b>Links.</b> LIMS (the City's legislative system) and bls.gov may refuse automated link checkers; open them in a normal browser. This site does not depend on them for any figure.</li>
+ <li><b>Neutral language.</b> We use officials' titles, quote each side in its own words and avoid loaded adjectives. Tell us if we fall short.</li></ul></section>
+ <section class="card"><h2>Corrections log</h2>
+ <div class="log"><b>December 10, 2026</b> · After an independent fact-check, we corrected: the description of the Mayor's ~100 position cuts (now attributed: MPR News reports about half are vacant; the Mayor says many were grant- or one-time-funded); the Shaffer–Rainville package figures (now only $5M Police, $3M Public Works, $2.7M CPED per MinnPost, and about $32M per Council Member Shaffer; removed an unsourced IT figure and part count); the Police overtime line (the increase brings the budget to about $15.4M, below the book's $21.8M 2026 forecast); labels that called the annual report's unaudited statistical tables “audited”; and a broken City link for the 2026 proposed levy (now FOX 9). We also attributed the police-cut totals to the Mayor's office, replaced an AI-assisted news source with Council Members' own newsletters for amendment authors, compared levy growth and inflation over the same years, explained the different General Fund growth rates, and added sections on staffing, housing and homelessness, and the Park Board's stated reasons.</div>
+ <div class="log"><b>December 10, 2026</b> · Site built with the Mayor's 2027-28 Recommended Budget, the 2025 annual financial report and the Budget Committee's Dec. 10 markup results.</div>
+ <p class="cap" style="margin-top:12px">Found an error? Each number links to its source; please compare and report it to the site's maintainers.</p></section></div>`};
+V.nf=()=>{$('#main').innerHTML='<div class="wrap page-head"><h1>Not found</h1><p class="sub">That page isn\'t here. Try search, or go back to the <a href="#/">overview</a>.</p></div>'};
+
+/* ---------- histogram-free tooltip for column bars ---------- */
+/* ---------- router ---------- */
+const TT={'':'',proposals:'2027 proposals',timeline:'Timeline',revenue:'Revenue',spending:'Spending',departments:'Departments',dept:'',taxes:'Property taxes',capital:'Capital, debt, reserves & pensions',about:'Sources'};
+const NAV={'':'#/',proposals:'#/proposals',timeline:'#/timeline',revenue:'#/revenue',spending:'#/spending',departments:'#/departments',dept:'#/departments',taxes:'#/taxes',capital:'#/capital',about:'#/about'};
+let first=true;
+function route(){OBS.forEach(o=>o.disconnect());OBS=[];const h=location.hash.replace(/^#\/?/,'');const [p,a]=h.split('/');
+ const t=p==='dept'?decodeURIComponent(a||''):TT[p];document.title=(t?t+' · ':'')+NAME;
+ $$('#nav a').forEach(x=>{if(x.getAttribute('href')===NAV[p||''])x.setAttribute('aria-current','page');else x.removeAttribute('aria-current')});
+ try{if(!p)V.home();else if(V[p]&&p!=='nf')V[p](a);else V.nf()}catch(e){console.error(e);$('#main').innerHTML='<div class="wrap page-head"><p class="sub">Something went wrong drawing this page. <a href="#/">Back to the overview</a>.</p></div>'}
+ window.scrollTo(0,0);if(!first)$('#main').focus({preventScroll:true});first=false}
+const toast=t=>{const e=$('#toast');e.textContent=t;e.classList.add('on');clearTimeout(e._t);e._t=setTimeout(()=>e.classList.remove('on'),1800)};
+$('#share').addEventListener('click',async()=>{const url=location.href,title=document.title;try{if(navigator.share){await navigator.share({title,url});return}await navigator.clipboard.writeText(url);toast('Link copied')}catch(e){if(e&&e.name!=='AbortError')toast('Copy the address bar to share')}});
+addEventListener('hashchange',route);route();
+}
+</script>
+</body>
+</html>
