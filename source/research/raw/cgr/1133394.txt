@@ -1,0 +1,17 @@
+Schedule 6 - Enterprise Funds
+
+Financial schedules
+Schedule 6: All interfund transfer expenses by fund
+Schedule 6 - Enterprise Funds
+Enterprise funds transfer expenses
+Category	FY 2024 Actual	FY 2025 Actual	FY 2026 Adopted Budget	FY 2027 Recommended Budget	FY 2028 Planned Budget
+Transfer To City Gen 00100	$1,210,000	$2,610,000	$3,010,000	$6,585,000	$6,585,000
+Transfer To Other Spec Rev Fds	$1,400,000	-	-	-	-
+Transfer to TCC Spec Rev 01910	-	-	-	$1,000,000	-
+Transfer To City Capital 04100	$1,609,000	$1,625,000	$1,641,000	$1,656,933	$1,673,503
+Transfer to Sidewalk Capital 04170	-	-	-	$2,800,000	-
+Transfer To Water 07400	$1,020,462	$1,536,390	$1,717,118	$1,808,140	$1,911,880
+Trnsfr To Solid Waste 07700	$146,000	$146,000	$146,000	$146,000	$146,000
+
+Total Expenditures	$5,385,462	$5,917,390	$6,514,118	$13,996,073	$10,316,383
+Back to top

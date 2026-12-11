@@ -1,0 +1,353 @@
+Glossary
+
+About the budget
+Glossary
+Glossary
+
+Accrual Basis of Accounting - Recognizes transactions when they occur, regardless of the related cash flows. Recognizes revenues in the accounting period in which they are earned and measurable.
+
+Actuarial Accrued Liability - This is an estimated value of the benefits that employees have already earned in a pension or retiree benefit plan. It represents the amount that the plan needs to have set aside now to pay for those future benefits, after accounting for what will be covered by future yearly contributions.
+
+Actuarial Assumptions - Term used in connection with defined benefit pension and other post-employment benefit plans to describe assumptions that an actuary must make as to the occurrence of future events affecting benefit costs (e.g., mortality).
+
+Actuarial Value of Assets - Term used in connection with defined benefit pension and other post-employment benefit plans. The value assigned to plan assets for actuarial purposes. Because this value often represents an average over time, and because the valuation date may be different from the reporting date, the actuarial value of assets may differ from the amount reported in the financial statements as of the end of the fiscal period.
+
+Advance Refunding - A transaction in which new debt is issued to refinance existing debt (old debt), but the proceeds must be placed in escrow pending call date or maturity (i.e., refunding in advance of redemption).
+
+Affordable Housing Trust Fund (AHTF) - Provides gap financing for multifamily rental projects with 10 units or more, and 20% of the total project units are at 50% area median income (AMI) or less.
+
+Agency - This is the term for the highest organizational level, in most cases, a city department or independent board.
+
+Alternative Dispute Resolution (ADR) - Different ways people can resolve disputes without a trial, including mediation, arbitration, and neutral evaluation.
+
+American Rescue Plan Act (ARPA) - Federal law that provided emergency grants, lending, and investment to hard-hit small businesses, sent direct payments to individuals, and guaranteed direct funding to all cities, towns, and villages in the United States.
+
+Americans with Disabilities Act (ADA) - Federal law that protects people with disabilities in many areas of public life.
+
+Amortization - The process of allocating the cost of an intangible asset over a period of time. It also refers to the repayment of loan principal over time.
+
+Annual Comprehensive Financial Report (ACFR) - A set of financial statements for a state, municipality, or other government entity that complies with the accounting requirements established by the Governmental Accounting Standards Board (GASB).
+
+Appropriation - Spending authority created by City Council resolutions that are signed into law with related revenue estimates, which include all revenues, transfers, allocations, and other legally authorized budget changes. Appropriations expire at the end of the year unless action is taken by the Council (or delegated to the City Finance Officer) to reappropriate unspent balances. 
+
+Arbitrage - In government finance, this refers to the reinvestment of the proceeds of tax-exempt securities in materially higher-yielding taxable securities. Assessed Valuation - Valuation set upon real estate or other property by a government as a basis for levying taxes. 
+
+Assessments - Improvements paid for partially or wholly by property owners. 
+
+Audit - Examination of an entity's accounting records, as well as the physical inspection of its assets. 
+
+Automated Clearing House (ACH) - A System used for electronic funds transfers that are electronically deposited in financial institutions, and payments are made online. 
+
+Balanced Budget - A budget in which revenues equal expenditures. 
+
+Basis of Budgeting - A method used to determine when revenues and expenditures are recognized for budgetary purposes. 
+
+Black, Indigenous, and People of Color (BIPOC) - An Acronym that aims to emphasize the historic oppression of Black and Indigenous people. 
+
+Blended Component Unit - An organization that has a governing body that is substantially the same as the governing body of the City, or it provides services almost entirely to the primary government and its financial information is reported within the government's financial statements (as if it were part of the government). The Board of Estimate and Taxation is an example of a blended component unit. 
+
+Board of Estimate and Taxation (BET) - The independent body that coordinates various taxing and borrowing powers for the City and is defined by the city charter. It consists of the Mayor, the President of the City Council, the Chair of the City Council Budget Committee, one member of the Park and Recreation Board, and two members elected by the voters. 
+
+Body Worn Camera (BWC) - Small video camera worn on the body, typically used by police officers to record arrests and evidence from crime scenes. 
+
+Bond Anticipation Note - Short-term, interest-bearing note issued by a government in anticipation of bond proceeds to be received at a later date. The note is retired from the proceeds of the bonds to which it is related. 
+
+Budget - An estimate of revenues and expenditures for a set period. 
+
+Business-type Activities - One of two classes of activities reported in the government-wide financial statements. These activities are financed in whole or in part by fees charged to external parties for goods or services and are usually reported in enterprise funds. 
+
+Capital Assets - Land, improvements to land, easements, buildings, building improvements, vehicles, machinery, equipment, works of art and historical treasures, infrastructure, and all other tangible or intangible assets that are used in operations and that have initial useful lives extending beyond a single reporting period. 
+
+Capital Budget Request (CBR) - Proposal for capital funding prepared by City departments and submitting agencies that are reviewed by the Capital Long-Range Improvement Committee (CLIC) for consideration in the six-year Capital Improvement Plan (CIP). 
+
+Capital Improvement Plan (CIP) - A six-year plan for proposed capital improvements. The first year of the CIP is formally adopted as the Capital Budget.
+
+Capital Long-Range Improvement Committee (CLIC) - A committee of 33 private residents appointed by the 13 Council Members (2 per ward) and Mayor (7). The committee reviews capital proposals and recommends priorities for capital spending within specified resource parameters.
+
+Capital Projects Funds - Used to account for financial resources and expenditures applied to the construction of capital facilities and major purchased items for governmental fund types.
+
+Cash - In the context of cash flows reporting, not only currency on hand, but also demand deposits with banks or other financial institutions. Cash also includes deposits in other types of accounts or cash management pools that have the general characteristics of demand deposit accounts, in that the governmental enterprise may deposit additional cash at any time and effectively withdraw cash at any time without prior notice or penalty.
+
+Cash Basis of Accounting - Basis of accounting that recognizes transactions or events when related cash amounts are received or disbursed.
+
+Claims - Requests for reimbursement for damages resulting from fault or liability of the City.
+
+Classification Rate - The percentage set by state statute that is applied to the market value of each property to arrive at the tax capacity.
+
+Collective Bargaining Agreement (CBA) - The process in which employees, through their unions, negotiate contracts with their employer to determine their terms of employment, including pay, benefits, hours, leave, job health and safety policies, ways to balance work and family, and more.
+
+Community Development Block Grant (CDBG) - Grants provided to the City, based on its submitted consolidated plan. They are annual direct grants that can be used to revitalize neighborhoods, expand affordable housing and economic opportunities, and/or improve community facilities and services, principally to benefit low- and moderate-income persons.
+
+Component Unit - Legally separate organization for which the elected officials of the primary government are financially accountable. In addition, component units can be other organizations for which the nature and significance of their relationship with a primary government are such that exclusion would cause the reporting entity's financial statements to be misleading or incomplete.
+
+Computer Aided Dispatch (CAD) - Computer software used by emergency dispatch centers to manage and coordinate calls for service. It helps call-takers and dispatchers record information quickly, track the location of units, and communicate efficiently with responders in the field.
+
+Computer Assisted Mass Appraisal (CAMA) - Software for assessors who need accurate results for property valuations and assessments.
+
+Conduit Debt - Certain limited-obligation revenue bonds, certificates of participation, or similar debt instruments issued by a state or local governmental entity for the express purpose of providing capital financing for a specific third party that is not a part of the issuer's financial reporting entity. Although conduit debt obligations bear the name of the governmental issuer, the issuer has no obligation for such debt beyond the resources provided by a lease or loan with the third party on whose behalf they are issued.
+
+Contingency - Budget for undesignated expenditures. These expenditures cannot be placed in departmental budgets, primarily because the level and timing of expenditures are uncertain when the budget is adopted. These funds are earmarked for emergency or unanticipated expenses, special projects, or revenue shortfalls.
+
+Contractual Services - The summary expense category, which displays expenses such as contracts for service, quasi-contractual arrangements such as utilities, or services billed by another unit of government.
+
+Cost of Living Adjustment (COLA) - An increase to salary and wages to counteract the effects of inflation and rising prices in the economy negotiated through collective bargaining agreements.
+
+Council Dedicated Funds (Earmarks) - Changes to the Mayor's Recommended Budget adopted through the General Appropriation Resolution that set aside funding for a specific purpose, rather than for general departmental operations or ongoing program expenses. These amendments are sometimes referred to as 'earmarks.'
+
+County State-Aid Highway (CSAH) - Minnesota counties receive formula-based state assistance for the construction and maintenance of county highways within a state-aid system. Aid is provided through this fund, which is established by the Minnesota Constitution. The bulk of the revenue comes from a formula-based share of taxes on motor fuels, vehicle registration, and vehicle sales. A portion of state general sales tax revenue, known as the motor vehicle lease sales tax (MVLST), is also directed to some Twin Cities metropolitan area counties.
+
+Current Service Level (CSL) - A baseline of what the City would have to spend in order to maintain its operations without any policy changes.
+
+Custodial Funds - Funds used to account for assets held by the City as an agent for individuals, private organizations, other governments, and/or other funds.
+
+Debt Service - Amount of resources required for payment of principal and interest on outstanding bonds and notes.
+
+Debt Service Funds - Used to account for the accumulation of resources for, and the payment of, general long-term debt, principal, interest, and related costs.
+
+Dedicated Spending - Funding that is legally or formally restricted to a particular program, service, or activity and cannot be redirected to other uses.
+
+Defined Benefit Pension Plan - A pension plan having terms that specify the amount of pension benefits to be provided at a future date or after a certain period of time; the amount specified usually is a function of one or more factors such as age, years of service, and compensation.
+
+Depreciation - Reduction in the value of an asset with the passage of time, due in particular to wear and tear.
+
+Derivatives - Financial contracts, set between two or more parties, that derive their value from an underlying asset, group of assets, or benchmark.
+
+Direct Expense - Expense that is specifically associated with a service, program, or department and, thus, is clearly identifiable to a particular function.
+
+Discretely Presented Component Unit - An organization that is legally separate from the City and its financial information is reported separately in government-wide financial statements. The Minneapolis Park and Recreation Board and the Municipal Building Commission are examples of discretely presented component units and links to their financial data are included in the City's annual budget report.
+
+Discretionary Spending - Budget appropriations, excluding mandatory spending, representing non-mandatory spending decisions.
+
+Duration - In the context of investment disclosure, a measure of a debt investment's exposure to fair value arising from changing interest rates based upon the present value of cash flows, weighted for those cash flows as a percentage of the investment's full price. 
+
+Earmark - Designate or set aside specific funding for a particular, targeted purpose or activity. 
+
+Employer Contributions - Term used in the context of pension and other post-employment benefits to describe contributions actually made by the employer in relation to the annual required contribution (ARC) of the employer. (Only amounts paid to trustees and outside parties qualify.) 
+
+Encumbrances - Commitments related to unperformed (executable) contracts for goods or services. For financial reporting purposes, encumbrance accounting is restricted to governmental funds. 
+
+Enterprise Bonds/Revenue - Bonds related to Sewer, Water, and Parking enterprises of the City. Debt Service is paid for by user fees charged for these enterprise services. Enterprise revenues are 'Pay as you go' sources anticipated to be available in the enterprise funds. 
+
+Enterprise Funds - Used to account for those activities of the City which are financed and operated in a manner similar to private business enterprises where costs and expenses, including depreciation, are recovered principally through user charges. Examples include the Water and Sewer Funds. 
+
+Equivalent Stormwater Unit (ESU) - The stormwater utility fee is based on impervious area and is charged on a per unit basis. Each ESU (Equivalent Stormwater Unit) is 1,530 square feet of impervious area on a property. 
+
+Expenditure - Funds paid, or designated to be paid, for an asset or goods and services 
+
+Fiduciary Funds - Funds used to report assets held in a trustee or agency capacity for others and which therefore cannot be used to support the government's own programs. The fiduciary fund category includes pension (and other employee benefit) trust funds, investment trust funds, private-purpose trust funds, and agency funds. 
+
+Final Amended Budget - Original budget adjusted by all reserves, transfers, allocations, supplemental appropriations, and other legally authorized legislative and executive changes applicable to the fiscal year, whenever signed into law or otherwise legally authorized. Also referred to as current budget or amended budget. 
+
+Financial Accounting Standards Board (FASB) - Independent, private-sector organization that establishes accounting and financial reporting standards for public and private companies, as well as non-profit organizations in the United States known as Generally Accepted Accounting Principles (GAAP). 
+
+Fiscal Disparities - Fiscal disparities is a law by which commercial-industrial tax base growth is shared annually among metropolitan taxing jurisdictions according to a statutory formula. 
+
+Fiscal Year (FY) - A year as determined for taxing or accounting purposes. The City of Minneapolis fiscal year starts on January 1. 
+
+Formula Grants - Government-mandated or voluntary non-exchange transactions involving the provision of resources based upon established criteria (e.g., number of full-time equivalent students) other than the incurrence of qualifying expenditures. 
+
+Full-Time Equivalent (FTE) - A unit of measurement to account for the number of positions authorized to departments. 
+
+Fund - A major accounting vehicle used by the City to account for revenues, expenditures, assets, and liabilities of major sectors of city activities as established by legal requirements. 
+
+Fund Balance - Difference between assets and liabilities reported in a governmental fund. 
+
+Fund Classifications - One of the three categories (governmental, proprietary, and fiduciary) used to classify fund types.
+
+Fund Financial Statements - Basic financial statements presented on the basis of funds, in contrast to government-wide financial statements.
+
+Fund Type - One of eleven classifications into which all individual funds can be categorized. Governmental fund types include the general fund, special revenue funds, debt service funds, capital projects funds, and permanent funds. Proprietary fund types include enterprise funds and internal service funds. Fiduciary fund types include pension (and other employee benefit) trust funds, investment trust funds, private-purpose trust funds, and agency funds.
+
+Funded Ratio - In the context of defined benefit pension and other post-employment benefit plans, the actuarial value of assets expressed as a percentage of the actuarial accrued liability
+
+General Fund - The general operating fund of the City. It is used to account for all financial resources except those that are required to be accounted for in another fund.
+
+General Obligation Bond (GO Bond) - A bond secured by the 'full faith and credit' of the issuing government and backed by taxing power.
+
+General Obligation Debt - General obligation debt reduced by the amount of any accumulated resources restricted to repaying the principal of such debt.
+
+Generally Accepted Accounting Principles (GAAP) - Consists of a common set of accounting rules, requirements, and practices issued by the Financial Accounting Standards Board (FASB) and the Governmental Accounting Standards Board (GASB). GAAP sets out to standardize the classifications, assumptions, and procedures used in accounting in industries across the US.
+
+Governmental Accounting Standards Board (GASB) - Private, non-governmental organization that establishes accounting and financial reporting standards for U.S. state and local governments, known as Generally Accepted Accounting Principles (GAAP).
+
+Government Finance Officers Association (GFOA) - The association of finance professionals in the public sector.
+
+Governmental Activities - Activities generally financed through taxes, intergovernmental revenues, and other non-exchange revenues. These activities are usually reported in governmental funds and internal service funds.
+
+Governmental Entity - For accounting and financial reporting purposes, an entity subject to the hierarchy of GAAP applicable to state and local governmental unity.
+
+Governmental Funds - Used to account for functions of the City principally supported by taxes and intergovernmental revenues.
+
+Government-wide Financial Statements - Financial statements that incorporate all of a government's governmental and business-type activities, as well as its non-fiduciary component units. There are two basic government-wide financial statements: the statement of net assets and the statement of activities.
+
+Improvement - Addition made to, or change made in, a capital asset, other than maintenance, to prolong its life or to increase its efficiency or capacity. The cost of the addition or change is normally added to the book value of the asset.
+
+Indirect Expenses - Expenses that cannot be specifically associated with a given service, program, or department and that cannot be clearly associated with a particular functional category.
+
+Industrial Revenue Bond - Bond proceeds are used to finance the purchase or construction of facilities or equipment to be leased to a private corporation. The bonds are backed by the revenue generated by the lease payment and ultimately by the credit of the corporation.
+
+Infrastructure - Long-lived capital assets that normally are stationary in nature and normally can be preserved for a significantly greater number of years than most capital assets. Examples of infrastructure assets include roads, bridges, tunnels, drainage systems, water and sewer systems, dams, and lighting systems.
+
+Interfund Activity - Activity between funds of the primary government, including blended component units. Interfund activities are divided into two broad categories: reciprocal and nonreciprocal.
+
+Interfund Loans - Amounts provided between funds and blended component units of the primary government with a requirement for repayment.
+
+Interfund Transfers - Flows of assets (such as cash or goods) between funds and blended component units of the primary government without equivalent flows of assets in return and without a requirement for repayment.
+
+Internal Service Funds (ISF) - Funds used to account for those City services which are financed and operated in a manner similar to private business enterprises, and the customer is other City departments instead of the public.
+
+Legal Debt Margin - Excess of the amount of debt legally authorized over the amount of debt outstanding.
+
+Legal Level of Budgetary Control - The level at which a government's management may not reallocate resources without special approval from the legislative body.
+
+Levy Funded Debt - Property tax supported bonds issued to finance general infrastructure improvements. Debt service is paid by taxes collected from the annual Bond Redemption Levy.
+
+Local Government Aid (LGA) - Aid received by every city in Minnesota from the state that is an annual investment intended to pay for essential services and reduce property taxes.
+
+Major Fund - Governmental fund or enterprise fund reported as a separate column in the basic fund financial statements and subject to a separate opinion in the independent auditor's report. The general fund is always a major fund. Otherwise, major funds are funds whose revenues, expenditures/expenses, assets, or liabilities (excluding extraordinary items) are at least 10 percent of corresponding totals for all governmental or enterprise funds and at least 5 percent of the aggregate amount for all governmental and enterprise funds for the same item. Any other governmental or enterprise fund may be reported as a major fund if the government's officials believe that the fund is particularly important to financial statement users.
+
+Mandatory Spending - Funds appropriated for activities required by previously enacted laws.
+
+Market Value - The estimated amount as determined by the City Assessor that a willing seller and a willing buyer would agree upon for a piece of property.
+
+Mayor's Recommendation - The recommended budget by the Mayor as required by the City Charter.
+
+Meet Minneapolis (MM) - The City's official Convention and Visitor's Association.
+
+Minneapolis 311 - Serves as the single point of contact to the City for all non-emergency requests for information and services, which simplifies access to city services and information; enables city employees to deliver services more effectively; tracks requests for service delivery from inception to completion; and provides access to city services by voice, e-mail and the web.
+
+Minneapolis Employee Retirement Fund (MERF) - A closed retirement plan for general City employees that merged with the statewide plan.
+
+Minneapolis Firefighter's Relief Association (MFRA) - A retirement plan for firefighters that is closed to new members.
+
+Minneapolis Park and Recreation Board (MPRB) - A directly elected body that is responsible for the City's park and recreation programs and assets.
+
+Minneapolis Police Relief Association (MPRA) - A retirement plan for police officers that is closed to new members.
+
+Minneapolis Public Housing Authority (MPHA) - The public agency responsible for administering public housing and Section 8 rental assistance programs for eligible individuals and families in Minneapolis.
+
+Minnesota Department of Human Rights (MDHR) - The state's civil rights enforcement agency that works to ensure Minnesotans can live free from discrimination.
+
+Modified Accrual Accounting - Recognizes expenses in the accounting period in which they are incurred and measurable. Recognizes revenues in the accounting period in which they are measurable and available.
+
+Municipal Building Commission (MBC) - A component unit of the City which operates the City Hall/Courthouse Building.
+
+Municipal Refuse Incorporated (MRI) - A provider of solid waste disposal in parts of Minneapolis.
+
+Municipal State Aid (MSA) - Refers to gas tax dollars distributed to local governments for use on state designated Municipal State Aid streets - usually major thoroughfares.
+
+Net Tax Levy - This is the total tax levy (including fiscal disparities). The net tax levy is now the certified tax levy as required by a change in state law.
+
+Non Appropriated (NON APPROP) - Reflects cost participation from county, state or federal dollars and usually on these types of projects, the City of Minneapolis is not the lead agency.
+
+Normal Cost - In the context of defined benefit pension and other post-employment benefit plans, that portion of the actuarial present value of plan benefits and expenses which is allocated to a valuation year by the actuarial cost method.
+
+Operating Activities - Term used in connection with cash flows reporting. Operating activities generally result from providing services and producing and delivering goods, and include all transactions and other events that are not defined as capital and related financing, non-capital financing, or investing activities.
+
+Operating Budget - Financial plan that allows City departments to maintain adequate service levels at reasonable costs by following sound financial management practices. Each City department prepares its own budget for review by the Mayor to assist the Mayor in preparing a budget recommendation for the City Council. A department's operating budget authorizes designated spending, revenue, and personnel levels.
+
+Operating Revenues and Expenses - Cost of goods sold and services provided to customers and the revenue thus generated.
+
+Operating Tax Funds - Those funds at least partially financed by property taxes, which support the normal functions of city government. They include the general fund, Board of Estimate and Taxation fund, Municipal Building Commission fund, and the Park Tax funds.
+
+Original Budget - First complete appropriated budget. The original budget may be adjusted by reserves, transfers, allocations, supplemental appropriations, and other legally authorized legislative and executive changes before the beginning of the fiscal year. The original budget should also include actual appropriation amounts automatically carried over from prior years by law. For example, a legal provision may require the automatic rolling forward of appropriations to cover prior-year encumbrances.
+
+Original/Current Appropriation - The amount of money allocated by the respective governing body for the budgeted year. The original appropriation is the amount approved at the time the budget was initially adopted. The current appropriation is the original budget as amended to reflect any approved changes.
+
+Other Post-Employment Benefits (OPEB) - Post-employment benefits other than pension benefits. Other post-employment benefits (OPEB) include post-employment healthcare benefits, regardless of the type of plan that provides them, and all post-employment benefits provided separately from a pension plan, excluding benefits defined as termination offers and benefits.
+
+Outcome Measures - In the context of service efforts and accomplishments reporting, indicators that measure accomplishments or results that occur (at least partially) because of services provided. Results also include measures of public perceptions of outcomes.
+
+Own-source Revenues - Revenues that are generated by a government itself (e.g., tax revenues; water charges; investment income) rather than provided from some outside source (e.g., intergovernmental aid and shared revenues).
+
+Pass-through Grants - Grants and other financial assistance received by a governmental entity to transfer to, or spend on behalf of, a secondary recipient.
+
+Pavement Condition Index - A numerical index between 0 and 100, which is used to indicate the general condition of a pavement section.
+
+Payment In Lieu of Taxes (PILOT) - Payment that a property owner not subject to taxation makes to a government to compensate it for services that the property owner receives that normally are financed through property taxes.
+
+Pension Benefits - Retirement income and all other benefits (e.g. disability benefits, death benefits, life insurance) except healthcare benefits that are provided through a defined benefit pension plan to plan members and beneficiaries after termination of employment or after retirement. Post-employment healthcare benefits are considered other post-employment benefits, regardless of how they are provided.
+
+Pension Cost - Accrual measure of the periodic cost of an employer's participation in a defined benefit pension plan.
+
+Pension Obligation Bonds - Bonds issued by employers to finance one or more elements of their pension obligation to employees.
+
+Pension Plan - Arrangement for the provision of pension benefits in which all assets accumulated for the payment of benefits may legally be used to pay benefits (including refunds of member contributions) to any of the plan members or beneficiaries, as defined by the terms of the plan.
+
+Permanent Fund - A designated fund used to report resources that are legally restricted to the extent that only earnings (and not principal, thus making the fund a nonexpendable trust) may be used for purposes that support the reporting government's programs.
+
+Post-employment - Period following termination of employment, including the time between termination and retirement.
+
+Post-employment Healthcare Benefits - Medical, dental, vision, and other health-related benefits provided to terminated employees, retired employees, dependents, and beneficiaries.
+
+Primary Government - Term used in connection with defining the financial reporting entity. A state government or general purpose local government. Also, a special-purpose government that has a separately elected governing body, is legally separate, and is fiscally independent of other state or local governments. The primary government is the focus of the financial reporting entity.
+
+Program Revenue - Revenues that derive directly from the program itself or from parties outside the reporting government's taxpayers or citizenry; as a whole, they reduce the net cost of the function to be financed from the government's general revenues.
+
+Proprietary Funds - Funds that focus on the determination of operating income, changes in net assets or cost recovery, financial position, and cash flows. There are two types of proprietary funds: enterprise funds and internal service funds.
+
+Public Employees Retirement Association (PERA) - A statewide pension plan, to which a majority of the City's employees belong.
+
+Ranked-Choice Voting (RCV) - An electoral system in which voters rank the candidates for a given office by preference on their ballots. If a candidate wins an outright majority of first-preference votes, the candidate is declared the winner. If no candidate wins a majority of first-preference votes, the candidate with the fewest first-preference votes is eliminated. Ballots that ranked a failed candidate as their first, or highest choice, depending on the round, are then reevaluated and counted as first-preference ballots for the next highest ranked candidate in that round. A new tally is conducted to determine whether any candidate has won a majority ballots. The process is repeated until a candidate wins an outright majority.
+
+Reappropriation - Inclusion of a balance from the prior year's budget as part of the budget of the subsequent fiscal year. Reappropriation is common for encumbrances outstanding at the end of a fiscal year that a government intends to honor in the subsequent fiscal year.
+
+Refunding - Issuance of new debt whose proceeds are used to repay previously issued debt. The proceeds may be used immediately for this purpose (a current refunding), or they may be placed with an escrow agent and invested until they are used to pay principal and interest on the old debt at a future time (an advance refunding).
+
+Reimbursements (REIMB) - Capital work performed by divisions of Public Works for which reimbursements are received from other City departments, outside government agencies, or private businesses.
+
+Request for Committee Action (RCA) - A briefing memo explaining the purpose, background, and impact of the requested action for City Council consideration.
+
+Request for Proposal (RFP) - The process by which the City receives service descriptions and estimates of costs from potential providers of a service.
+
+Revenue - Funds received from various sources used to finance City expenditures.
+
+Schedule of Employer Contributions - In the context of defined benefit pension plans and other post-employment benefits plans, trend data on employers' annual required contribution to a plan of actual contributions.
+
+Schedule of Funding Progress - In the context of defined benefit pension plans and other post-employment benefit plans, trend data on the relationship between the actuarial value of plan assets and the related actuarial accrued liability.
+
+Special Assessment - Compulsory levy made against certain properties to defray all or part of the cost of a specific capital improvement or service deemed to benefit primarily those properties.
+
+Special Revenue Funds - Used to account for the proceeds of specific revenue sources that are restricted by legal and regulatory provisions to finance specific activities.
+
+Sponsor - In the context of pension and other post-employment benefits, the entity that established the plan.
+
+Staffing for Adequate Fire and Emergency Response (SAFER) - A federal grant program aiming to help fire departments increase the number of frontline firefighters. SAFER is part of the Assistance to Firefighters Grants and is under the purview of the Office of Grants and Training of the Department of Homeland Security.
+
+Supervisory Control and Data Acquisition (SCADA) - A control systems program that provides monitoring, control, historical logging, and reporting data for industrial systems - for water treatment and water pumping systems.
+
+Target-Based Budgeting - Budgeting process that sets clear spending limits for core services and may include department submissions for additional funding.
+
+Tax Capacity - That amount of estimated market value subject to taxes after the total estimated value is multiplied by a 'tax classification rate'.
+
+Tax Capacity Rate - This rate is calculated by each taxing jurisdiction after determining the total dollars to be levied. It represents the percentage of tax capacity that will be paid in taxes.
+
+Tax Classification Rate - The percentage set by state statute that is applied to the market value of each property classification to arrive at tax capacity (replaced assessment ratios).
+
+Tax Increment (TI) - Tax increment of real property within a municipality whose assessed valuation for tax purposes is frozen when the tax increment district is certified. The proceeds from the tax increment bond sale are used to develop this distressed or under-utilized property. Taxes collected from the frozen assessed valuation continue to be distributed to the various taxing districts. As development caused the valuation of the property of rise, the difference or increment between the frozen valuation levels and increased value after development provides the needed payment to pay off the bonds.
+
+Tax Increment Finance Bonds - Bonds sold to investors to raise capital for development activities. Interest paid to bond purchasers is usually exempt from state and federal taxation, although TIF bonds can also be sold to investors with no interest exemption from state and federal taxes.
+
+Tax-Increment Financing (TIF) - Financing secured by the anticipated incremental increase in tax revenue, resulting from the redevelopment of an area.
+
+Technology Budget Request (TBR) - Proposal for funding prepared by City departments that are reviewed for consideration in the six-year Technology Improvement Plan (TIP).
+
+Technology Improvement Plan (TIP) - A six-year plan for proposed technology-related improvements.
+
+Total Expenses - The total costs of a cost center or department including debt service and capital improvements.
+
+Transfer - Movement of funds from one City fund to another.
+
+Truth in Taxation Statement (TNT) - A statement mailed to property owners each November, with approximate City taxes to be paid in following year.
+
+Unallotment - Executive branch power to reduce spending to avoid a deficit without legislative action.
+
+Undesignated Unreserved Fund Balance - Available expendable financial resources in a governmental fund that are not the object of tentative management plans (i.e., designations).
+
+Unfunded Actuarial Accrued Liability - Excess of the actuarial accrued liability over the actuarial value of assets. This value may be negative, in which case it may be expressed as a negative unfunded actuarial accrued liability, the excess of the actuarial value of assets over the actuarial accrued liability, or the funding excess.
+
+Unrealized Gains and Losses - Difference between the carrying value of an asset and its fair value prior to sale.
+
+Variable-rate Investment - In the context of investment disclosure, and investment with terms that provide for the adjustment of its interest rate on set dates (such as the last day of a month or calendar quarter).
+
+Back to top

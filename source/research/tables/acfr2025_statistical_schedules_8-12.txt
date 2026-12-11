@@ -1,0 +1,196 @@
+Schedule 8
+City of Minneapolis
+Property Tax Levies and Collections
+Last Ten Fiscal Years
+(in thousands of dollars)
+December 31, 2025
+
+                                                            Collections within the
+                                                            Fiscal Year of the Levy                                       Total Collections to Date
+    Fiscal                 Taxes Levied                                                            Collections
+  Year Ended                  for the                                          Percentage        in Subsequent                            Percentage
+ December 31               Fiscal Year*                 Amount                   of Levy              Years               Amount            of Levy
+
+     2015              $         287,630         $         285,190               99.15%          $        1,618       $      286,808        99.71%
+
+     2016                        297,580                   294,605               99.00%                   1,334              295,939        99.45%
+
+     2017                        313,941                   310,480               98.90%                     774              311,254        99.14%
+
+     2018                        331,208                   327,272               98.81%                   1,757              329,029        99.34%
+
+     2019                        349,971                   345,887               98.83%                   1,947              347,834        99.39%
+
+     2020                        374,309                   368,655               98.49%                   3,294              371,949        99.37%
+
+     2021                        395,827                   390,211               98.58%                   1,107              391,318        98.86%
+
+     2022                        417,419                   413,005               98.94%                    (403) **          412,602        98.85%
+
+     2023                        444,387                   433,670               97.59%                      34 **           433,704        97.60%
+
+     2024                        467,038                   451,583               96.69%                  (2,754)             448,829        96.10%
+
+     2025                        499,011                   485,745               97.34%                     -                485,745        97.34%
+
+Source: Minneapolis Finance and Property Services Department
+* Includes special levies
+
+** This negative amt is the result of adjustments, refunds and/or tax court orders exceeding the collection amt
+
+                                          (UNAUDITED)
+                                                                         170
+Schedule 9
+City of Minneapolis
+Outstanding Debt by Type and Per Capita
+Last Ten Fiscal Years
+(in thousands of dollars, except per capita)
+December 31, 2025
+
+
+                                                      Governmental Activities                                                  Business-type Activities
+
+                       General                                                                     Software           General                                             Total
+     Fiscal           Obligation            Revenue             Notes              Lease         Subscriptions       Obligation         Revenue            Lease         Primary       Per
+     Year           Bonds & Notes            Bonds             Payable            Liability         Liability      Bonds & Notes         Bonds            Liability    Government    Capita (1)   Population
+
+     2016          $       439,908      $      21,625      $       4,115                                          $      221,637    $       76,315                     $   763,600      1,851         412,517
+
+     2017                  460,116             20,305              3,705                                                 216,456            64,300                         764,882      1,849         413,645
+
+     2018                  462,799             18,940              3,270                                                 235,830            61,565                         782,404      1,853         422,326
+
+     2019                  517,235             17,520              2,805                                                 255,579            58,835                         851,974      2,003         425,403
+
+     2020                  498,174             16,040              2,310                                                 272,914            40,550                         829,988      1,904         435,885
+
+     2021                  530,631             14,500              1,785                                                 307,508            24,640                         879,064      2,045         429,956
+
+     2022                  527,825             12,880              1,225               3,883           22,051            324,403                  -            5,136       897,403      2,066         434,346
+
+     2023                  532,799             11,190                630               4,499           19,953            330,725                  -            4,664       904,460      2,070         436,934
+
+     2024                  564,326              5,720                    -             3,739           23,702            327,495                  -            4,158       929,140      2,134         435,483
+
+     2025                  556,888              4,320                    -            12,943           36,014            345,997                  -            3,651       959,813      2,219         432,603
+
+Notes:
+Details regarding the City's outstanding debt can be found in the notes to the financial statements
+(1) See Schedule 14 for population data.
+
+Source: Minneapolis Finance & Property Services Department - Banking, Investments, & Debt
+
+                                                                                               (UNAUDITED)
+
+
+
+
+                                                                                                                 171
+Schedule 10
+City of Minneapolis
+Ratios Of Net General Bonded Debt Outstanding
+Last Ten Fiscal Years
+(in thousands of dollars, except per capita)
+December 31, 2025
+
+
+                                               Net General Bonded Debt Outstanding
+                         Governmental           Business-type                                                        Percentage of
+                            General                General          Less Resources                                    Total Taxable
+       Fiscal              Obligation             Obligation       Restricted to Pay                                 Assessed Value       Per
+       Year              Bonds & Notes          Bonds & Notes        Debt Service                  Total             of Property (1)   Capita (2)
+       2016            $         439,908      $         221,637   $           38,695        $         622,850            1.55%                1,510
+
+       2017                      460,116                216,456                  35,070               641,502            1.46%               1,551
+
+       2018                      462,799                235,830                  29,399               669,230            1.40%               1,585
+
+       2019                      517,235                255,579                  35,579               737,235            1.40%               1,733
+
+       2020                      498,174                272,914                  38,060               733,028            1.30%               1,682
+
+       2021                      530,631                307,508                  63,127               775,012            1.31%               1,803
+
+       2022                      527,825                324,403                  43,561               808,667            1.33%               1,862
+
+       2023                      532,799                330,725                  40,680               822,844            1.27%               1,883
+
+       2024                      564,326                327,495                  43,333               848,488            1.26%               1,948
+
+       2025                      556,888                345,997                  45,695               857,190            1.31%               1,981
+
+Notes:
+Details regarding the City's outstanding debt can be found in the notes to the financial statements.
+(1) See Schedule 5 for property value data. Assessed value used is consistent with valuations on the legal debt margin schedule.
+(2) Population data can be found in Schedule 14.
+
+Source: Minneapolis Finance & Property Services Department - Banking Investments & Debt
+
+                                                                      (UNAUDITED)
+                                                                           172
+Schedule 11
+City of Minneapolis
+Direct and Overlapping Governmental Activities Debt
+(in thousands of dollars)
+December 31, 2025
+                                                                                                                                            Estimated
+                                                                         Governmental                    Estimated                           Share of
+                                                                             Debt                        Percentage                         Direct and
+Governmental Unit                                                        Outstanding (1)                Applicable (2)                   Overlapping Debt
+
+City of Minneapolis - Direct Debt                                    $             610,165                 100.00%                   $            610,165
+
+Overlapping Debt:
+
+  Special School District No. 1                                                    645,802                 100.00%                                645,802
+
+  Hennepin County                                                                 1,210,482                 25.64%                                310,368
+
+  Hennepin County Regional Railroad Authority                                       71,549                  25.64%                                  18,345
+
+  Metropolitan Council                                                                 426                  11.44%                                      49
+
+  Metro Transit                                                                     73,513                  13.59%                                   9,990
+
+Subtotal, Overlapping Debt                                                                                                           $            984,554
+
+
+Total Direct and Overlapping Debt                                                                                                    $           1,594,719
+
+Notes:
+Details regarding the City's outstanding debt can be found in the notes to the financial statements.
+(1) This table represents the governmental debt of the City of Minneapolis and the net debt share of the overlapping jurisdictions.
+(2) The estimated percentage applicable is determined by Hennepin County and represents the tax capacity of the City in relation to the
+tax capacity of the overlapping jurisdictions as calculated by Hennepin County.
+
+
+
+Sources:
+Minneapolis Finance &Property Services Department - Investments & Debt Management
+Minneapolis Public School District 1
+Hennepin County
+MET Council Report of Outstanding Indebtedness
+
+                                                                      (UNAUDITED)
+                                                                            173
+Schedule 12
+City of Minneapolis
+Legal Debt Margin Information
+Last Ten Fiscal Years
+(in thousands of dollars)
+December 31, 2025
+
+
+                                                                                                           Fiscal Year
+                                                 2016               2017             2018          2019               2020            2021               2022              2023          2024           2025
+
+Debt Limit                                 $     1,350,986      $ 1,472,354      $ 1,598,184    $ 1,754,691      $ 1,871,515      $ 2,169,516        $ 2,215,147       $ 2,365,416    $ 2,482,909   $    2,400,562
+
+Total net debt applicable to limit                 109,926          106,843           141,957      261,336           241,735           241,475            265,267           277,646      312,918           340,215
+
+Legal debt margin                          $     1,241,060      $ 1,365,511      $ 1,456,227    $ 1,493,355      $ 1,629,780      $ 1,928,041        $ 1,949,880       $ 2,087,770    $ 2,169,991   $    2,060,347
+
+Total net debt applicable to limit                      8.14%          7.26%            8.88%        14.89%            12.92%            11.13%            11.98%            11.74%        12.60%              14.17%
+as a percentage of debt limit
+                                                                                                                Legal Debt Margin Calculation for Fiscal Year 2025
+

@@ -1,0 +1,840 @@
+Financial Policies
+
+About the budget
+Financial Policies
+Financial Policies
+Chapter 1: Operating budget 
+ 
+
+The objective of the operating budget policies is to ensure that sufficient information is available to decision makers to provide for adequate levels of funding for essential City services at reasonable costs. 
+
+1.1 Balanced budget 
+ 
+
+The operating budget for the City shall be balanced. For each fund, ongoing costs are not to exceed ongoing revenues plus available fund and cash balances used in accordance with reserve policies. 
+
+1.2 Basis of budgeting
+ 
+
+The basis of budgeting and accounting are the same, except as noted below. The budgets of all governmental funds are created using the modified accrual basis. Revenues are budgeted if they are measurable and available as net current assets. Major revenues determined to meet these standards for accrual and budgeting include the following: property taxes, special assessments, grants-in-aid, intergovernmental revenues, rentals, franchise fees, and intra-city charges. 
+
+Interest on investments, short-term notes, and loans receivable are budgeted, but interest on special assessments receivable is not budgeted. Major revenues that are not accrued because they are not available soon enough to pay liabilities of the current period or are not objectively measurable include the following: delinquent property taxes and assessments, licenses, permits, fines and forfeitures. Delinquent property taxes are not budgeted, while the other categories are budgeted on a cash basis. 
+
+In the governmental funds, expenditures are generally budgeted when the related fund liability is incurred. Only the current portion of principal and interest expense on general long-term debt is budgeted. Compensated Absences and Other Post-Employment Benefits (OPEB) are not budgeted and are considered expenditures at the time they are paid. Salary expenditures are budgeted based on full time equivalents (FTEs), regardless of the type of pay. 
+
+Proprietary (internal service and enterprise) funds use the accrual basis, and revenues are budgeted as they are anticipated to be earned. Unbilled utility service receivables are recorded at year end. Utility service revenue estimates are based on the number of users and volume of service consumed, without a factor for delinquencies. Long-term liabilities are recorded at full cost, including Compensated Absences and the actuarial accrued liability for Other Post-Employment Benefits. 
+
+1.3 Budgetary controls 
+ 
+
+Legal level of budgetary control, budget amendments, and reporting
+
+Pursuant to City Charter Article IX, the City Council adopts an annual budget for the City’s revenues and expenses, which includes appropriations for the operations and programs of each City board, commission, department, and officer (“department/fund level budget”). As such, the legal level of budgetary control is at the department level within a fund (department/fund level budget), even though budgetary data may be presented at lower levels within the department/fund level budget. 
+
+Pursuant to Article IX, amendments to a department/fund level budget must be approved by the City Council through a budget amendment. During the fiscal year, the Finance Department has the authority to administratively authorize payments exceeding a department's adopted budget outside the annual budget process to pay payroll and routine claims and bills as provided by Section 9.2(b) & (c) of the City Charter and Ordinance. Any such administrative authorizations must be included in the Finance Department’s next quarterly report. Departments may not modify their adopted budget at the department/fund level outside the annual budget process except as provided above.
+
+Council Dedicated Funds 
+
+“Council Dedicated Funds” are amendments to the Mayor’s recommended budget, adopted as part of the General Appropriation Resolution, that dedicate funds for a specific purpose, as opposed to appropriations for general departmental operations and programmatic expenses (these amendments are also sometimes referred to as “earmarks”). Council Dedicated Funds are restricted and may not be expended or reallocated for any purpose other than for the purpose specified in the appropriation (“Council Designated Purpose”), except as provided below. 
+
+Reporting on Council Dedicated Funds 
+
+By April 30 of each year, the Administration must provide a written report to the City Council on the Administration’s plan for spending Council Dedicated Funds within the Council Designated Purpose. By August 31 of each year, the Administration must provide a written report updating the City Council on the status of such expenditure. If the Administration determines that the Council Designated Purpose cannot be carried out for any reason, or that the amount of Council Dedicated Funds exceeds the amount required for the Council Designated Purpose, the Administration must provide a written report to the City Council within 60 days. The report must include:
+
+the amount of Council Dedicated Funds no longer required; 
+the reason the Council Dedicated Funds are no longer required; 
+the effect on the Council Dedicated Purpose; 
+and any other relevant budgetary or operational impacts.
+
+Reallocation of Council Dedicated Funds 
+
+If the Administration determines that the Council Designated Purpose cannot be carried out for any reason, or that the amount of Council Dedicated Funds exceeds the amount required for the Council Designated Purpose, the Administration may request that Council Dedicated Funds be reallocated to a different purpose. If the City Council approves a budget amendment reallocating any portion of the Council Dedicated Funds to a different purpose, the funds may be used for that new purpose. If the City Council does not approve such reallocation, the Council Dedicated Funds may not be used for another purpose.
+
+Reporting on anticipated overspending 
+
+In alignment with the Finance Department’s quarterly reports, if a department’s expenditures exceed the pro-rated share of its annual department/fund level budget, the department must submit a report to the City Council that explains the overage and a proposed corrective action plan, if applicable.
+
+If, at any time, a department reasonably expects that by the end of the year it will exceed its annual department/fund level budget, the department must promptly notify the Finance Department and submit the information in their next quarterly report.
+
+Any department that in fact exceeds its annual department/fund level budget must, in the next budget year, submit monthly budget status reports to the City Council. 
+
+To ensure transparency in budgeting and spending, the Legislative Department shall have complete read-only access to all public data in the City’s financial system.
+
+Lapses and roll-over
+
+Generally, all appropriations for operating activities lapse at year-end. Encumbrances and other requests may be approved during the roll-over process after year-end [see re-appropriation authority in 4.13.10 Related to rollover under 4.13 Authority of Finance Officer of the Administrative Policies].
+
+ 
+
+Purchase orders, certain contracts, and other commitments are recorded as encumbrances, which may reserve appropriation authority. Encumbrances outstanding at year-end are reported as restrictions of fund balance. The appropriations for these encumbrances do not automatically transfer to the following year, but rather are included as part of the annual roll-over process.
+
+ 
+
+1.4 Proprietary funds vs. discretionary budget
+ 
+
+Proprietary funds include only those internal service and enterprise funds that are considered separate and subject to the intended purposes of those internal services and enterprises. Discretionary budget is the appropriation that is included as part of a department’s base budget, but which is not associated with the need to fund the costs of a given position within that department. Whenever discretionary budget is assigned to support a given position on an ongoing basis, it will remain in the base budget but will no longer be considered discretionary.
+
+1.5 Current Service Level
+
+
+The City uses a Current Service Level methodology of budgeting, meaning any ongoing service level commitments from a prior year constitute the starting point for the next year’s budget. Finance and Property Services, in conjunction with other internal service providing departments, works annually to determine the costs for the continuation of current services into each successive year.
+
+Departments, programs, and activities supported by the General Fund shall receive an allocation each year to cover expenses for operating costs including: increases for personnel (including salary and fringe) and calculated increases for internal services (including IT, Fleet, Rent, etc.). Departments, programs, and activities supported by non-General Funds shall cover current service level operational expense, including General Fund Overhead expense, with fund revenues.
+
+Departments, programs, and activities shall receive an allocation each year to cover expenses for related charges to the Self-Insurance Workers’ Compensation and Liability Funds. These allocations are based on actuarial reports. Increases in allocated amounts shall be reviewed by Finance and Property Services staff annually and presented as a part of the Current Service Level Budget along with the rationale for the change.
+
+Changes in service levels shall be governed by the following:
+
+1.5.1 Budget process and new spending proposals
+
+The budget process is intended to weigh all competing requests for City resources within expected fiscal constraints. Requests for new programs or activities, or expansion of existing programs or activities, shall be submitted as part of the budget process. These submissions shall conform to a format as prescribed by the budget Director, and shall at a minimum separate operating expenses from programmatic expenses, and articulate what outcomes are expected as a result of the new level of service as well as an analysis of the impacts on racial equity. New spending proposals will address the budgeted year and the following planning year as appropriate.
+
+1.5.2 Current Service Level personnel budget
+
+The Budget Office, with support from the Human Resources department, will establish the current service level personnel budget for each department. Departments are to account for the salaries and benefits of permanent employees within this budget. The Current Service Level personnel budget for each department will include funding to cover all known personnel cost increases for budgeted positions including salaries, Premium Pay, Health Insurance and HRA/VEBA contributions. Departments are responsible for managing to the Current Service Level personnel budget as changes in personnel costs that occur during the budget year.
+
+1.5.3 Adding FTE administratively
+
+Departments may increase their approved FTE complement administratively through the budget process if they have sufficient discretionary non-personnel ongoing budget to do so or if the cost of the additional FTE is offset by other permanent changes in the department’s personnel budget. In cases where departments decide to use existing non-personnel ongoing funds, the full cost of adding the FTE will be reduced from the department’s non-personnel budget amount to pay for the increase. Departments that wish to add an FTE administratively should submit a request during the budget process in the manner laid out in budget instructions from the Budget Director.
+
+If a department has a business case for adding an FTE administratively outside the budget process and has the non-personnel ongoing budget to do so, they may submit a memo to the finance officer along with supporting documentation for approval. An example of supporting documentation includes an account-string-level financial plan to offset the cost of the FTE. In such cases, the current budget of the department will be adjusted to reflect this mid-year change. If the finance officer grants approval for adding an FTE administratively outside the budget process, the finance officer will, on a quarterly basis, provide the memos, supporting documentations, and finance officer approvals for such changes to the relevant City Council Committee as a receive and file report. For informational purposes, the relevant budget documents in the subsequent budget process must include a separate report of the FTEs added administratively outside the budget process.
+
+1.5.4 Position reclassification and promotions
+
+During the year departments may, in consultation with Human Resources, decide to reclassify positions and/or promote staff between job classifications - so long as funding exists to support any additional expenses incurred because of this action. In cases where departments incur additional salary expense associated with reallocation or promotion on an annual basis, the marginal increase will be reduced from the following year’s discretionary base budget amount and departments may choose to request additional funding in the budget process with a new spending proposal. Vacancy savings may not be used to cover the costs of reclassification and promotions.
+
+1.5.5 Overtime limitation
+
+If departments are requesting increases to their overtime budgets, departments shall bring those requests through the budget process via a request for new spending in the manner laid out by the Budget Director, so they can provide rationale to support their overtime needs.
+
+1.5.6 Internal Service Fund charges
+
+Internal service funds’ charges shall be fully allocated to the extent possible. Upon approval by the Budget Director, charges allocated to General Fund departments shall be fully budgeted at no cost to the department. Non-General Fund departments, including special revenue funds and enterprise funds, shall fully fund their approved charges with fund revenues. Additional costs incurred by departments throughout the year shall be funded by the department with the understanding that the expenditures were either planned through the annual budget-setting process or as part of the department’s discretionary budget.
+
+1.5.7 Equity in compensation
+
+The City is committed to equity of compensation with units that lag behind based on the timing of settlement of contracts.
+
+1.6 Elected official budgets
+ 
+
+Please see the City Council Ward Budget Guidelines 2022 Revision, Council Action 2022A-0794.
+
+1.7 Five-year financial direction
+ 
+
+City departments prepare business plans with a rolling five-year planning horizon which reflect the anticipated allocation of general City revenues, including property tax and state aid revenue, as well as special revenues other than grant funds. This financial direction is based upon the City’s shared revenue distribution policy, which aligns the revenue growth of City departments and independent boards. The financial direction is updated with each budget release. City departments update their major financial projections prior to their final submission to the Mayor and Council.
+
+1.8 Self-supporting enterprises [including Internal Service Funds]
+ 
+
+All enterprise activities of the City shall be self-supporting, including those activities contained within the Internal Service Funds. To the extent that an activity is not self-supporting, long-term financial plans shall be created to secure a self-supporting state in the future.
+
+1.9 Grant funded programs
+ 
+
+General governmental programs financed with grant awards may be budgeted in special revenue funds, and the service program shall be adjusted to reflect the level of available grant funding. Grant funding for permanent improvement funds and internal service and enterprise fund activities shall be accounted for in those funds. Individual grant budgets are controlled in the financial system at the cost category level. In the event of reduced grant funding, City funding sources may be substituted only after all competing program priorities are considered during the annual budget process. Grant programs that require an ongoing City funding commitment shall be specified at the time of grant acceptance and may be rejected on the basis that the City is unwilling or unable to provide continued funding.
+
+1.10 Grant funding in the five-year financial direction
+ 
+
+All appropriations of grant funding require Council approval. Any department applying for grant funding should be aware of the effect on its budget and other department budgets.
+
+Budget effects include, but are not limited to, such items as: 
+
+local match requirements 
+additional costs for maintenance, operation, and replacement of equipment and other capital assets purchased with grant funding 
+requirements for maintenance of a minimum staffing level and/or maintenance of effort contribution after the grant ends
+communications, information technology and/or other internal service department resources.
+
+The department requesting the approval and acceptance of grant funding shall determine the amount and identity of additional City resources that will be required to fund any local match requirement as well as the ongoing services, maintenance and operation costs, and positions once the grant funding expires. Those estimates shall be reported to the Finance and Property Services department, as well as included as information when seeking Council approval for the application, acceptance and/or entering into the grant agreement.
+
+As a condition of accepting the funds, the Council shall identify the amount and source of permanent resources - by adding to, or repurposing within, existing budgets - necessary to fulfill any ongoing commitments associated with the acceptance. If necessary, the Council shall amend the five-year financial direction to reflect any such changes. In the event the Council fails to provide budgetary resources necessary to fulfill ongoing commitments associated with the acceptance of a grant, the receiving department shall be responsible for absorbing the costs of those ongoing commitments into their existing budget.
+
+For additional grants management policies, see the Administrative Policies section.
+
+Chapter 2: Allocation models
+
+The City employs cost allocation models for a variety of purposes:
+
+Recovery of indirect costs for grants, capital projects, internal and external work-for-others.   
+Internal Service Funds cost recovery.
+To support activities and services of departments which are funded by the General Fund and provide services to other departments which are supported by other fund types.
+Provide for a mechanism to calculate the total cost of service when determining user fees and charges.
+
+The primary methodology used is Activity-Based-Costing which links the cost of the service provided to the consumption of the service. In addition, cost allocation models should conform to the following principles:
+
+Cost allocation models should recover indirect labor, depreciation, general and administrative costs, and costs from other allocation models.
+Cost allocation models should abide by grant agreements, contracts and other applicable Federal, State and local guidelines.
+Cost allocation models should be reviewed and updated during each budget process.
+Costs shall be allocated to the fullest extent possible while maintaining service levels and fund balances that are in line with city policies. When feasible, costs deemed non-allocable (for example, un-utilized space in leased facilities) shall be allocated to a non-department specific cost center in the General Fund to maintain the level of funding needed in the Internal Service Fund. If fund balances exceed the minimum level, funds may be used to reduce the allocations to the General Fund departments.
+2.1 General Fund allocation model
+
+
+The City will recover costs within the General Fund related to services it provides to non-General Fund departments. The allocation of those costs shall be based on a consistent methodology, applied enterprise-wide and developed and administered by the Finance and Property Services department.
+
+The General Fund overhead allocation model is not self-balancing in nature; costs that should be borne by one department will not be subsidized by another unless it is determined by the Finance and Property Services department that a phase-in period is necessary.  
+
+The General Fund overhead allocation model will adhere to the applicable policies set forth for Internal Service Funds.
+
+2.2 Internal Service Funds (ISFs)
+ 
+
+All ISFs use cost allocation models to recover costs.
+
+2.2.1 Definition of ISFs
+Fleet Services – includes all fleet units such as vehicles, on-road and off-road equipment, mobile equipment, rolling stock, trailers, boats, associated components, and associated maintenance costs.
+Information Technology – includes all IT hardware and software licenses and maintenance agreements, and IT department staff.
+Self Insurance – worker’s compensation and tort liability.
+Property Services – leasing, space management, construction management, and security.
+2.2.2 ISF Policies
+
+In addition to using cost allocation models to recover costs:
+
+The City shall use management and governance practices to ensure that applicable expenses are incurred by the correct internal service department. Departments may not make direct purchases of items covered by these internal services unless they agree to be held responsible for all associated and ongoing costs.
+Unless otherwise noted, costs for these services are assumed to continue in perpetuity. For example, vehicles are assumed to be replaced on schedule; leased space is assumed to be needed each year.
+Reasonable inflationary assumptions for these internal services shall be developed in partnership with Finance & Property Services.
+For each of the ISF activities, departments are responsible to request funding to cover expansions of service, for example if a department will need more vehicles or more space. Internal Service providing departments are responsible for clarifying for departments what goods and services are covered under the Current Service Level.
+Where available, funding for these services may include available cash balance to the extent the individual ISF exceeds its target cash balance.
+2.3 Management support charges to independent boards
+ 
+
+The management support charges to the Independent Boards are based upon standard practices for allocating costs. The method and procedure to calculate the prorated costs and collection of the charge are finalized and communicated to the Independent Boards timely for their own budget-setting processes and in accordance with the City’s revenue policies.
+
+Chapter 3: Revenue
+
+The objective of the revenue policies is to ensure that funding is derived from a fair, equitable, defensible, and adequate resource base, while minimizing tax burdens.
+
+3.1 Revenue structure and sources
+ 
+
+The City shall maintain a stable and diverse revenue system to shelter programs and services from short-term fluctuations in any single revenue source. Services with a citywide benefit shall be financed with revenue sources generated from a broad base, such as property taxes, state aids, and general fees. Services where the customer determines the use shall be financed with a combination of broad-based revenues as well as user fees, charges, and assessments related to the level of service provided.
+
+3.2 Revenues default to General Fund
+ 
+
+All non-restricted revenues shall be deposited in the General Fund and appropriated through the annual budget process. Except where required by law, ordinance, generally accepted accounting principles (GAAP), or resolution, no revenues shall be dedicated for specific purposes.
+
+3.3 Shared revenue distribution
+ 
+
+Subject to annual review as part of the budget process, major sources of broad-based revenue, including Local Government Aid (LGA) and property tax revenue, shall be treated in the aggregate, allowing for changes in the level of resources to be consistently aligned among the City and independent boards. Future increases and decreases will be aligned with available resources, and the annual percentage change in revenues covered by this policy available for activities of the City, Park Board and MBC will be similar for each entity.
+
+Costs of shared services among the jurisdictions will be funded prior to determining the amount of resources available for general operating expenditures. These costs may include, but are not limited to, closed pension obligations, the Bond Redemption Fund levy, the Permanent Improvement Fund levy, the Minneapolis Public Housing Authority special levy, the Teacher’s Retirement Association special levy, the Library Market Value Referendum levy, the levy for the Board of Estimate and Taxation, and shared administrative costs.
+
+City and independent board priorities that require an increase for one entity above others will be clearly described to allow for maximum transparency and should be considered within the context of the impact on the overall organization and the ability to provide for such adjustments.
+
+The annual adjustment in revenues available to each entity in a given budget year for general activities will be based on the projected percentage increase in costs and availability of revenue. The funding available for the activities will be based on the sum of the LGA, total tax collections, and total General Fund revenues after funding the costs of shared services outlined above. Available funding shall exclude funds transferred to other entities, including the following:
+
+For the Park Board, the funding amount shall exclude the General Fund Overhead transfer to the City, the General Fund Administration Fee transfer to the City, and the costs of Park Board Capital Improvements funded from the Park Board levy.
+For MBC, the funding amount shall exclude the General Fund Overhead transfer to the City.
+For the City’s General Fund, the funding amount shall exclude the General Fund Overhead recovered from the Park Board, MBC, and others.
+
+The tax revenue percentage change for the City, the Park Board, and MBC may vary from year to year based on adjustments to LGA, total General Fund revenues, and adjustments to those items excluded from general activities, as well as adjustments to the projected change in cost of providing services. Such adjustments will be reviewed and made subject to the annual budget process.
+
+3.4 Local sales taxes
+ 
+
+The City receives five different sources of local taxes related to entertainment, food and beverage, general retail, and lodging. These local taxes are collected by the State of Minnesota’s Department of Revenue and detailed in the State’s Sales Tax Fact Sheet 164M. The use of these local taxes are broadly authorized by state laws and statutes and, more narrowly, by budgetary decisions by the Mayor and City Council. The following shall guide the City’s use of sales tax resources within the Downtown Assets Fund and the associated transfers to the City’s General Fund: 
+
+Entertainment taxes as defined in Laws of Minnesota 1969 Chapter 1092 can be used for any purpose and are not pledged to any particular operational or capital use. A portion of the entertainment taxes will be utilized within the Downtown Assets Fund for operating costs of assets that are not the convention center or marketing costs. The remainder will be transferred to the City’s General Fund.
+Sales taxes related to the downtown food and liquor taxes, as well as the lodging taxes, as described in Laws of Minnesota 2012, Chapter 299, Article 3, Section 3 shall first be utilized for:
+The payment of debt service obligations on the City’s Convention Center.   
+The payment of debt service obligations on the City’s basketball arena.
+The payment of the applicable portion of the State of Minnesota’s debt service obligations and annual capital and operating cost contribution for the MSFA and its stadium.
+Any remainder of the downtown food and liquor taxes, the lodging taxes, together with the 0.5% general sales may then be used for:
+ Operational support of the City’s convention center, inclusive of maintenance, service, and marketing agreements.
+Reserves necessary for the City’s convention center and its basketball arena and financing related to these facilities.
+Economic development.
+Capital projects generally and any debt service associated with capital projects.
+
+For purposes of the City’s annual general fund budget that is supported by local sales taxes, economic development may include a portion of the operations of the Community Planning and Economic Development department, and a portion of any other general fund supported department that enhances the economic vitality of the City.
+
+For purposes of the budget, capital projects can include any general fund cash or debt service for a capital budget item in the City’s capital budget in the current year or any prior year budget, either at the original adoption of the budget or added subsequently through amendments.
+
+3.5 License, permit and user fees
+ 
+
+The City may implement user charges to supplement general revenue sources for identified services where the costs are related to the service. The user charge may not exceed the cost of providing the service, although the City may recoup all associated and indirect costs, subject to limitations imposed by Statute, Charter or Ordinance. The City, at the direction of the City Council, may charge less than the cost of providing the service. Fee schedules shall be reviewed with Finance and Property Services and approved by the Council on an annual basis.
+
+3.6 Cost of service
+ 
+
+The City shall establish user charges and fees at levels that reflect the cost of providing the service. Components of the user charges may include operating and capital costs, as well as the direct and indirect costs of providing the service. Full cost charges shall be imposed unless it is determined that policy, legal or market factors require lower fees.
+
+3.7 Non-resident charges
+ 
+
+User fees and other appropriate charges shall be levied for City activities, services or facilities in which non-residents participate, whenever practical. Non-resident fees may be set at different levels than charges to residents to minimize the tax burden on City residents. The user fee may not exceed the cost of providing the service.
+
+3.8 Enterprise service fees and rates
+ 
+
+User charges for Enterprise Services such as water, sewer, stormwater, and solid waste collection, shall be set at rates sufficient to finance all direct and indirect operating, capital, reserve/working capital, and debt service costs. Overhead expenses and general government services provided to the enterprise activities shall be included as indirect costs. Rates shall be set such that these enterprise funds maintain a positive cash position throughout the year and provide for sufficient reserves as determined by fund policy.
+
+3.9 Administrative fees
+ 
+
+The General Fund Overhead Allocation Model shall be used to recover General Fund costs attributed to all non-General Fund activities and to allocate costs to General Fund activities for the purpose of calculating indirect costs.
+
+3.10 Fines and administrative citations
+ 
+
+Levels of fines shall be set according to legal guidelines, deterrent effect, and administrative costs.
+
+3.11 Private revenues and grants
+ 
+
+All private money donated and accounted for as public money, contributed or loaned to the City shall be subject to grant solicitation and acceptance procedures, deposited in the appropriate City fund, and accounted for as public money through the City's budget and legislative processes and financial system.
+
+3.12 City-administered special assessments
+ 
+
+The City Council has the authority to levy special assessments. There are four main areas of assessments:
+
+Capital or Infrastructure/Public Works Improvements: The most common types of assessments are for infrastructure improvements and replacements such as sidewalks, street improvements, water and sewer line repairs (not including delinquent utility bills) and special service districts.
+Park Board: The most common types of assessments are for tree removal, and parkway and sidewalk reconstruction, similar to Public Works Improvements.
+Inspections and Code Enforcement: The most common types are for rubbish removal; trees, grass and brush cutting; inspection fees for inoperable vehicles towed from private property; re- inspection fees; administrative citations; vacant building registration fees; and inspections.
+Tax-Forfeited Properties: A portion of certain special assessments under State statute may be canceled for tax-forfeited properties.
+Unpaid Citations and Invoices: The most common types are for unpaid administrative citations and utility bills, as well as abatement and service invoices associated with Inspections and Code Enforcement (above).
+Special Districts: Assessments may be collected for the purpose of funding special districts to the extent allowed by State statute, City Charter or Ordinance.
+3.13 Method of payment (Public Works and Park Board improvement assessments)
+ 
+
+Owners of benefiting properties shall have the option of paying their assessments all at once or in installments as part of their annual real estate taxes following the process outlined in MN Statutes 429.061 and Chapter 10 of the City Charter. The City Council shall determine the number of equal annual installments, not to exceed twenty, in which assessments may be paid. The City Council shall also determine the interest rate to be paid annually on all unpaid installments upon certification of the assessment based on market interest rates. Interest rates shall be determined annually for the new projects to be assessed primarily based on a representative municipal bond coupon curve in effect on December 1 of the year prior to the property owner receiving notice of the public hearing of a proposed property assessment. The interest rate will correspond to the anticipated term of the assessment plus 2 percent. An alternate structure for timing interest accrual, shifting all interest to the principal balance, shall also be made available to property owners. The first installment shall be payable in the year following certification of the assessment role to Hennepin County and will be payable in the same manner as real estate taxes. Property owners will receive a bill from the City in November of the year before their first payments are due and can prepay this bill up to December 31st without incurring interest costs.
+
+3.14 Uniform assessment rate
+ 
+
+The Uniform Assessment Rate is a standardized rate applied in street construction, street renovation, street resurfacing, alley construction, and alley resurfacing projects. Assessments shall be part of the funding for all street paving construction/ reconstruction projects for which the City is to bear any part of the cost, except for freeways. This rate shall be applied to the square footage in the project influence area per parcel to arrive at an assessment cost for each benefited property. The goal of the rate is to ensure an equitable distribution of costs between projects and to assess approximately 25% - 75% of Improvement project costs or a cost related to the commensurate benefit for a project. The Uniform Assessment Rate shall be calculated annually and submitted to the relevant City Council Committee for approval. Separate rates must be established based on the type of project (construction, renovation, or resurfacing) and benefited parcel category (non-residential or residential).
+
+3.15 Permanent Improvement Fund
+ 
+
+In accordance with City Charter, the Permanent Improvement Fund is used to account for construction costs on basic governmental infrastructure projects. The fund is used to record both expenditures on projects and revenues received from outside funding sources as well as such internal sources as capital improvement tax levies, special assessments, and proceeds of bonds issued for public infrastructure projects. All project costs not assessed shall be paid from this fund. If the amount of money raised through special assessments is insufficient to pay the maximum amount specified for the project, the insufficiency shall be paid from the revenues or cash balances in the Permanent Improvement Fund. City Council approval is required for the Permanent Improvement Fund to cover funding deficiencies.
+
+3.16 Method of payment (inspections, code enforcement and unpaid citations / invoice assessments)
+ 
+
+Owners of properties with unpaid citations and invoices shall have the amount of the outstanding balance certified to the County by December 15th of the year prior to collection following the process outlined in MN Statutes 429.101. The assessed amount shall be payable in the year following certification of the assessed amount and in the same manner as real estate taxes.
+
+3.17 Proceeds from sale of real property
+ 
+
+See City Ord. Sec. 14.120.
+
+Chapter 4: Administrative
+4.1 Quarterly and year-end reporting
+ 
+
+The Finance and Property Services department will report to the relevant Council Committee following second quarter, third quarter and at year-end, expenditures and revenues by department and fund compared to authorized allocations for the prior fiscal year. This report will identify departments and funds with projected expenditures in excess of authorized appropriations and/or revenues projected to be less than budgeted amounts. Departments may be requested to deliver program updates related to Council budget amendments and address projected year-end actual expenses in excess of authorized appropriations and/or revenues less than budgeted amounts following the quarterly and year-end reports. Council Members may request which departments should present to Council.
+
+For any department where forecasted spending exceeds authorized appropriations or where forecasted revenues are less than budgeted amounts, the department will work with Finance and Property Services to execute a plan that reduces spending to meet authorized appropriations or otherwise addresses the deficit.
+
+4.2 Operating costs for technology
+ 
+
+Departments are directed to clearly identify, within existing resources, the funds that would be used to finance the ongoing costs related to the purchase or development of technology prior to the expenditure of funds for the purchase or development of that technology. The sponsoring department shall prepare a Receive and File notice for consideration by the relevant Council Committee when the annual operating and maintenance cost of any technology project exceeds $50,000. This notice shall be submitted as soon after the sponsoring department has identified the ongoing costs and funding sources. Departments shall work with the Information Technology (IT) department and Finance and Property Services to ensure those costs are identified and included in the contract for technology services. Departments shall also work with IT to jointly determine the appropriateness of the purpose for the City’s technology planning. Operating costs of department-specific technology will be allocated to that department. Technology for use across the City or in support of citywide operations shall be allocated citywide.
+
+4.3 Contract funding
+ 
+
+Prior to committing to conditions requiring a minimum purchase under any contract, the department/departments involved must clearly identify the specific funding sources dedicated for such purchases.
+
+4.4 Gift acceptance
+
+ 
+
+Any non-travel related gifts with a value of $15,000 or less as long as there are no operating cost implications may be received by individual City departments with written notice to the Finance Officer or their designee. The gift shall be accepted by the City Council through either the Finance Department quarterly report or through a separate Request for Council Action (RCA) from the receiving department.
+
+The Finance Department shall submit a quarterly gift report to the appropriate City Council Committee(s) for approval of gifts that do not involve travel, lodging and/or conference costs.
+
+Gifts covering travel, lodging and/or conference costs shall be approved by City Council prior to the use of the gift. The department receiving the gift of travel, lodging and/or conference costs must submit an RCA for approval by City Council prior to the use of gifted travel, lodging and/or conference costs.
+
+Gifts reimbursing the City after travel, lodging and/or conference costs have been incurred are to be avoided. However, a donor will occasionally offer, after a city department has incurred travel, lodging and/or conference costs, a monetary gift to cover the recipient department’s expenditures. This situation is a restricted monetary gift, and the restriction should be noted on the RCA for acceptance of travel, lodging, and/or conference costs.
+
+For any gifts with a value exceeding $15,000, the recipient department shall submit a request for authorization to accept the gift directly to the City Council’s relevant Committee. Consistent with Minnesota Statutes, section 465.03, the department may not use the gift until it has been approved by a two-thirds vote of the City Council.
+
+Minnesota Administrative Rules, Rule 4512.002, Subp. 2, mandates City Council approval prior to use of gifts by elected officials and employees who must file Statements of Economic Interest. Ethics Code § 15.50 and Civil Service Rule 11.03B.12, both relating to acceptance of gifts by covered individuals, apply to all gifts not otherwise accepted by City Council.
+
+Gifts to the City Policy and additional information can be found on the City's website..
+
+4.5 Grants administration
+ 
+
+The following provisions apply to the administrative of grant funds within the City:
+
+4.5.1 Applications for grants
+
+Grant Applications require prior City Council approval if one of the following applies:
+
+More than one department is applying for the same funds and prioritization is required;
+Grant request exceeds $250,000;
+Grant requires any local cash match;
+Grant requires new hiring to implement the project;
+The project, if funded, would require an expectation for the City to continue the funding;
+The application appears to be inconsistent with the City’s Annual Budget; or
+The application appears to be inconsistent with the City’s Comprehensive Plan, Consolidated Plan, or other adopted Plans or Policies.
+
+The Finance and Property Services Controller’s Division must be informed by departments of grant applications through departments’ submittal of the Grant Review Form at time of application.
+
+4.5.2 Acceptance of grants
+
+All grant awards must be submitted by departments via Request for Council Action (RCA), formally accepted by City Council and appropriated to a City grant fund. Final, signed grant agreements should be sent to the Procurement Office to be recorded in the financial software for storage.
+
+4.5.3 Changes to grants after acceptance
+
+Any department which has received a grant shall notify the Finance and Property Services Department of changes in the grant award or terms of the grant that occur after the grant is initially awarded.
+
+4.6 Approval of payments and procurements
+ 
+
+All payments for or procurement of goods and services from external sources, regardless of dollar amount, must be approved. Additionally, where applicable, the system-generated purchase order number will be communicated to the vendor prior to the order being placed. Purchases under the formal bid threshold, with minor exceptions, shall meet the Target Market Program requirements.
+
+View additional procurement policies and procedures here.
+
+4.7 Accounts receivable collections policy
+ 
+
+Services provided in advance of payment are recorded as accounts receivable. Invoices must be created and recorded as receivables as soon as possible after a billing cycle ends or service is provided. Collections of receivables are managed according to type and age. Collection methods may include the use of collection agencies, cancellation of service and assessment of unpaid amounts to real estate property taxes. Installment arrangements may be utilized to facilitate collections. Receivables that are in dispute or are determined to be uncollectible will be processed in accordance with Minneapolis City Ordinance 509.920 or the Write-off section under the Accounts Receivable Policy depending on the receivable type. All efforts to collect or resolve an outstanding receivable must be done in accordance with Federal Regulations, State Statute and Minneapolis City Ordinance or Charter. Write-offs for delinquent billings shall be managed using the allowance for doubtful accounts methodology rather than the direct write-off method.
+
+4.8 PCI information security policy
+ 
+
+The City will comply with the Payment Card Industry Data Security Standard (“PCI DSS”). The data that resides at and is transmitted from the City of Minneapolis merchant locations includes cardholder data as defined by the Payment Card Industry Security Standards Council. Due to the value of cardholder data and contractual requirements of processing credit cards, it is a high priority for the City of Minneapolis to protect such data and maintain compliance with the Payment Card Industry Data Security Standard.
+
+City contractors who accept payments for conducting City business are required to comply with PCI DSS and supply the City with annual certification to such compliance. City contractors experiencing a breach of City data are required to immediately inform the City of all such breaches.
+
+4.9 Medical self-insurance
+ 
+
+The City began implementing medical self-insurance on January 1, 2018. The City’s medical self-insurance plan shall maintain adequate reserve balances as outlined in the reserve policies section. Funding of reserves shall be included in the premium rates paid by the City and employees. Medical self-insurance reserves shall be used only for medical self-insurance purposes and not be allocated for any other purpose.
+
+If the medical self-insurance fund is dissolved for any reason, the reserve shall be transferred to the City’s remaining self-insurance reserves in the Self-Insurance Fund.
+
+4.10 City time reporting
+ 
+
+Every employee of City departments must follow the City’s Time and Labor guidelines for time reporting and approval of compensation, reporting both working and non-working compensable hours. With limited exception, as approved by the Chief Financial Officer, every employee’s timesheet must be approved by a supervisor, regardless of FLSA exemption status.
+
+4.11 Employee pay:overpayment andunderpayment
+ 
+
+City policy is to pay employees all wages earned. In the event it is discovered an employee has been overpaid or underpaid, the City shall inform the employee of the error and the error shall be corrected, either by collection of overpayment or making additional payment to correct underpayment. In most cases, the City will only collect overpayments made in the previous 36 months, although the City reserves the right to seek repayment for any period in which overpayment has been discovered. The City will work with the employee to prepare a repayment plan, and all repayment agreements between the employee and the City shall be approved by the Payroll Director. Payments to correct erroneous underpayments to employees will be made retroactively not to exceed 36 months, unless required otherwise by law. The full amount shall be paid in one payment to the employee promptly after discovering the underpayment. Overpayment and underpayments shall comply with all legal and statutory provisions.
+
+4.12 Surplus property donation
+
+
+All donations of surplus property must be in accordance with Minnesota Statute 471.3459, Minneapolis Ordinance 18.160, Minneapolis Surplus Property Disposal Policy, and Minneapolis Surplus Property Disposal Procedures.
+
+4.13 Authority of the Finance Officer
+ 
+
+The Finance Officer or designee has the following authorities:
+
+4.13.1 Related to loans
+
+To make temporary loans between funds to cover any cash deficits at the end of each fiscal year.
+
+4.13.2 Related to capital and debt
+To create or adjust appropriations in any fund to prepay bonds and facilitate transfers for debt service and to make all appropriate transfers and payments relating to debt service and the administration thereof.
+To call (prepay) bonds in advance of maturity for the following types of bonds: net debt, special assessment, enterprise and tax increment provided sufficient excess cash resources are available.
+To approve the closure of non-bond funded capital projects.
+To authorize the Deputy Finance Officer and/or Controller to sign real estate and bond documents in the absence of the Finance Officer.
+4.13.3 Related to appropriations and transfers
+To amend appropriations related to technical accounting treatment changes.
+To assign fund balance in accordance with GASB 54 based on analysis provided by the City Controller.
+To adjust the appropriations of the special revenue funds for payments to various pension organizations as may be required.
+To establish or adjust appropriations, transfer balances, or make payments to carry out the intent of any action or resolution Passed and Approved, or any legal agreement Passed, Approved and Executed, with respect to any inter-fund loans, advances, residual equity transfers, or operating transfers, or the repayment thereof.
+To make any necessary appropriation adjustments to allow departments to receive and spend funds consistent with Council-approved actions.
+To review and approve any and all transfers of eligible revenues into and out of the Development Account, based on an eligibility assessment and analysis conducted by Finance & Property Services Department staff. To approve any and all transfers of eligible revenues into the Property Disposition Fund based on approval by the Facilities, Space and Asset Management Committee and eligibility assessment conducted by Finance & Property Services Department staff.
+To make appropriation adjustments to correct any errors, omissions or misstatements to accurately reflect the intent of the City Council in adopting the Operating or Capital Budget and/or any subsequent City Council action.
+To administratively increase or decrease capital project appropriations to reflect necessary reductions whenever a revenue source is determined to be uncollectible or to increase appropriations upon receipt of funds and/or a reasonable expectation of receipt of funds based on adopted Council actions.
+To appropriate and transfer revenue within the Tax Increment and other special revenue funds consistent with the management of the City's tax increment districts and development program.
+To establish or amend appropriations related to technical accounting treatment changes and to establish and adjust accounts and appropriations, make payments and transfers, process transactions as necessary for the purpose of cash management of revenues, and facilitate any technical corrections, adjustments and completions authorized for the following project/s: 
+Target Center Finance Plan internal allocation models and the appropriations attached to them.
+4.13.4 Related to expenditures and public purpose
+To develop, implement, and administer food and gift card policies and procedures in accordance with the Public Purpose doctrine and other legal and accounting guidelines.
+4.13.5 Related to contracts
+To make minor changes to insurance requirements, coverage and limits, defense and indemnification, and similar provisions in contracts, after consultation with the City Attorney or their designee. Before exercising this authority, the Finance Officer must first develop, implement, and administer a procedure, in accordance with legal and risk management guidelines, describing the circumstance under which changes may be acceptable and the reasonable limits to the changes which may be made under this authority.
+4.13.6 Related to grants and CDBG
+To make the necessary project and line-item budget adjustments to periodically balance budgets and expenses between objectives within given programs and within normal CDBG program constraints.
+To adjust re-appropriations for grant funds within cost centers as appropriate.   
+To appropriate available grant balances.
+4.13.7 Related to claims administration
+To make the necessary adjustments in Subrogation 3rd party claims, to take the necessary action to increase 3rd party payments and decrease write-offs to the City.
+To provide oversight of related-party or sub-recipient transactions using City or pass-through funds to ensure compliance with applicable rules and regulations.
+4.13.8 Related to interest earnings
+To administratively allocate interest earnings from any City fund as long as such allocations are consistent with State law and federal regulations.
+4.13.9 Related to state aids
+To allocate the State Insurance Aid payments received from the state for pension costs.
+To reduce LGA payments to the Independent Boards if payment of the management support charge, or any other charges required by City Ordinance, are not received prior to the distribution of the December LGA payment. This reduction shall only occur after an affirmative vote of the Council to implement this authority.
+4.13.10 Related to rollover
+
+To re-appropriate funds and certify that an encumbrance is eligible for re-appropriation at the end of the fiscal year. Additionally, the Finance Officer may reject re-appropriation requests based on the financial health of the fund or extenuating circumstances. To be eligible for re-appropriation, requests must meet the following criteria:
+
+Be a valid encumbrance;
+Be a one-time expenditure and not a recurring budget item;
+Have a purpose consistent with the department’s business plan and included as part of the department’s planned expenditures for the year;
+Have the budget year appropriation balance available for the encumbered item; and
+Have a positive fund financial position.
+Chapter 5: Fund balance
+
+The objective of the fund balance policies is to provide adequate working capital for cash flow and contingency purposes, while maintaining reasonable tax rates. For all funds, appropriate balances shall be maintained reflecting the nature of their operating and non-operating costs, including the following:
+
+5.1 General Fund cash flow and contingency
+ 
+
+The City shall maintain a minimum unrestricted, unobligated fund balance in the General Fund equal to 17% of the following year’s General Fund budgeted expenditures, not including transfers out or payments to internal service funds which are in compliance with their own cash balance requirements, to be used for cash flow purposes, unanticipated expenditures of a non-recurring nature, to meet unexpected increases in service delivery costs or unexpected revenue shortfalls. These funds are used to avoid cash flow interruptions, generate interest income, and to avoid the need for short-term borrowing. Adequate operating contingency reserves shall be maintained to provide for business interruption costs and other unanticipated expenditures of a non-recurring nature. Each year, the City shall budget an operating budget contingency of not less than 1% of all budgeted General Fund expenditures in each of the applicable years planned for in the City’s five-year financial direction.
+
+5.2 Enterprise Funds
+ 
+
+The City shall maintain a minimum cash balance in its Enterprise Funds equal to three months of operating expense, or 25% of the funds’ annual operating budget. This balance shall be maintained to ensure adequate maintenance reserves, operating cash flow requirements, debt service requirements and legal restrictions. Enterprise funds shall also maintain adequate capital fund reserves for emergency improvements relating to new regulations, or emergency needs for capital repair or replacement, and for revenue shortfalls. Where cost-effective access to capital markets is available and debt financing is regularly used, replacement balances shall not be maintained in a manner which charges current consumers to pay for future facilities, with exceptions made for those funds associated with economic development purposes. Balances in excess of three months of operating expense may be utilized for capital purchases and replacements in lieu of debt financing if doing so allows for continued maintenance of appropriate balances and funding plans and debt financing is more expensive than the earnings rate on invested cash. Alternatively, surplus cash reserves may be used for early debt retirement at the discretion of the Finance Officer. Financing decisions shall consider the impact on user rates.
+
+5.3 Internal Service Funds
+ 
+
+The following balances shall be maintained to ensure adequate maintenance reserves, cash flow balancing requirements and legal restrictions:
+
+Workers' Compensation and General Liability Self-Insurance Fund shall maintain a cash balance equal to or greater than the current year projected total losses, as defined by the most recent annual independent actuarial study.
+Medical Self-Insurance Fund shall maintain a minimum cash balance of 35% of total annual claims. Funding of the reserve shall be included in the premium rates.
+Dental Self-Insurance Fund shall maintain a minimum cash balance of 20% of total annual claims. Funding of the reserve shall be included in the premium rates.
+Sick Leave Severance Self-Insurance Fund shall maintain a minimum cash balance equal to the combined short-term and long-term liability set at the end of the most recent audited period.
+Fleet Services, Intergovernmental Services, and Property Services Funds: If allocation model charges to customers are sufficient to cover debt service or depreciation expense, then the minimum cash balance should be 15% of the fund’s operating budget. If not, the reserve should be 15% of the fund’s total budget. Net position shall not fall below two times the fund’s annual depreciation amount.
+Stores and Engineering Materials & Testing Funds shall maintain cash and net position equal to 15% of the
+fund’s annual operating budget. For the purposes of the cash and net position target, the fund’s annual operating budget shall exclude purchases of construction materials for capital projects. 
+5.4 Downtown Assets Funds
+ 
+
+The City shall maintain minimum fund balances in the following Downtown Asset Funds to ensure adequate maintenance reserves, operating cash flow requirements, and debt service requirements:
+
+Convention Center Operation Fund shall maintain a minimum fund balance of 15% of operating expenses and debt service expenses.
+Target Center Operation Fund shall maintain a minimum fund balance of 10% of operating expenses and debt service expenses.
+5.5 Other Non-General Governmental Funds
+ 
+
+The appropriate balances shall be the amount needed to maintain positive cash balances throughout the year with exceptions made for those funds associated with economic development purposes which may be aggregated by fund type to maintain a positive balance.
+
+5.6 Use of fund balances
+ 
+
+Fund balance is the accumulation of prior years’ excess or deficit of all revenues and expense. In the case of proprietary funds, this is termed unrestricted net position. For the purposes of the budget, revenue and expense activity includes bond proceeds and debt service. Available fund balances shall not be used for ongoing operating expenditures, unless a determination has been made that available balances are in excess of required guidelines and plans have been established to address any future operating budget shortfalls. Emphasis shall be placed on one-time uses that achieve future operating cost reductions and/or service level efficiencies.
+
+Chapter 6: Accounting 
+
+The objective of the accounting policies is to ensure that all financial transactions of the City and its boards, commissions, and agencies conform to federal and state laws and regulations and generally accepted accounting principles (GAAP).
+
+6.1 Accounting standards
+ 
+
+The City shall establish and maintain a central accounting system according to GAAP, which are set by the Governmental Accounting Standards Board (GASB) and the Financial Accounting Standards Board (FASB). The central system shall be used for financial transactions of all City departments, boards, and independent agencies.
+
+6.2 Disclosure and monitoring
+ 
+
+Full disclosure is provided in all financial statements and bond representations. Financial systems are maintained to monitor all financial activity on a daily, monthly, and year-end basis. An Annual Comprehensive Financial Report is published by the City within six months of the fiscal year-end as required by the Office of the Minnesota State Auditor. The ACFR shall be published on the City’s website.
+
+Chapter 7: Investment 
+7.1 Investment policy and strategy
+ 
+
+It is the policy of the City that the administration of its money and the investment thereof shall be regarded as its highest public trust. The Investment Policy of the City defines the parameters within which money is invested. The policy establishes the framework for the City’s investment program to ensure effective and judicious investment of money in the City’s custody. The Policy is intended to be broad enough to allow designated investing officials to function properly within the parameters of responsibility and authority, flexible enough to address changing market conditions, and specific enough to safeguard investment assets. The receipt of a market rate of return is secondary to the requirements for safety and liquidity. The earnings from investments are used in a manner that best serves the interests of the City and its various funds. The complete current Investment Policy and Strategy, approved by the City Council is available at: http://lims.minneapolismn.gov/file/2016-01481
+
+7.2 Depositories
+ 
+
+The Finance Officer is authorized to designate current City depositories pursuant to Chapter 118A and the City’s investment policy. A list of eligible depositories shall be subject to a Council-approved request for proposals process no less than every five years.
+
+Chapter 8: Development Finance 
+
+The objective of the development finance policies is to provide guidance for public assistance to community development efforts in a manner that balances costs against benefits. City staff shall identify sufficient public and private resources at the time a project is approved to ensure feasible completion and operation of the project. All development financing proposals shall be reviewed to ensure that the proposed finance plan is reasonable, balanced, and the best means by which to achieve City objectives, while adequately protecting citywide financial interests.
+
+8.1 Tax Increment Policy
+ 
+
+The Tax Increment Policy guides the City’s use of the tax increment financing (TIF) tool. It identifies the purposes and conditions under which TIF may be used, and the factors to be considered when evaluating a developer’s application for TIF assistance. The policy states that TIF will only be used when the City has the financial capacity to provide the needed public assistance and the developer can clearly demonstrate that the development will be able to meet its financial and public purpose commitments. The City seeks to recapture this public investment to the maximum extent feasible after allowing the developer a reasonable rate of return on their equity. Pay-as-you- go TIF financing is preferable to tax increment bond financing since repayment risk is assumed by the developer instead of the City. The City will only issue general obligation (G.O.) tax increment bonds under certain strict situations that are specified in the policy. Only those public improvements and public redevelopment costs directly associated with a proposed development project can be financed using TIF. The City’s current Tax Increment Policy, as approved by the City Council, is available on the City's website.. 
+
+8.2 Tax abatement policy
+ 
+
+The Policy for the Use of Tax Abatement for Historic Properties identifies the circumstances under which the City will consider the use of tax abatement to support the substantial rehabilitation of designated historic preservation properties. Proposed uses of tax abatements must achieve one or more identified objectives, and the expected benefits to the City must at least equal the City’s costs.
+
+8.3 Tax increment special revenue funds and internal loans
+ 
+
+State statute requires that tax increment (TI) revenues must be segregated from all other revenues of the City and maintained in separate TI (special revenue) funds established for each TIF district. A new TI fund is established whenever a new TIF district is approved. Qualifying expenses are charged to these individual TI funds as they are incurred. If expenses are incurred before the TIF district has generated any TI revenue, then the TI fund will experience a negative fund balance.
+
+When a TI fund experiences a negative fund balance, this is considered an “interfund loan” by the Office of the State Auditor. State statutes require that specific actions must be taken by the City to authorize these types of loans. As part of the budget process, and for the purpose of covering any temporary negative fund balances in TI funds, the City authorizes interfund loans (also referred to as “capital advances”) from other TI funds in the amount needed to offset any negative fund balances.
+
+These loans do not result in the actual transfer of revenue between TI funds, but rather the collective positive fund balance of all the City’s TI funds offsets any negative fund balances that may exist in a small number of TI funds. As TI revenue is collected and deposited in a TI fund that has a negative balance, the interfund loan for that TI fund is reduced and eventually paid off.
+
+8.4 Housing Improvement Area policy
+ 
+
+The City’s Housing Improvement Area (HIA) Policy establishes the conditions under which HIAs may be approved by the City Council and provides a framework within which requests for the establishment of HIAs will be considered. This Policy briefly describes the statutory requirements of HIAs, and includes a list of the City’s goals and objectives, guidelines, and minimum criteria associated with the use of this financing tool. The City’s current Housing Improvement Area Policy, as approved by the City Council, is available at HIA Policy.
+
+8.5 Development program and project appropriation expiration
+ 
+
+Any appropriation for a CPED development program or project that hasn’t spent at least 75% of this appropriation on tangible project activities within a four-year period (including the appropriation year) may be subject to expiration. This test began with 2014 appropriations, which were subject to expiration at the end of 2017 unless the above test was met.
+
+The mechanism for tracking these appropriations shall be an annual “CPED Development Program and Project Status Report” that is presented to the relevant City Council committee at the request of the chair. This report shall contain the following information by individual program or project:
+
+Brief program or project description; 
+Year of original appropriation;
+Total appropriation for the most recently completed fiscal year (including any appropriation amounts rolled-over from prior years); 
+Annual expenditures for the most recently completed fiscal year;
+Total outstanding encumbrances and Council commitments as of the most recently completed fiscal year; and 
+The unexpended and unobligated appropriation balance
+Chapter 9: CDBG reprogramming 
+
+Sixty days prior to end of a program year, HUD requires the City to have a CDBG line of credit balance no more than 1.5 times its current program year CDBG budget allocation. Reprogramming of CDBG project funds may be necessary to meet this requirement. Reprogramming is required in cases of a project being found ineligible for CDBG.
+
+There are four sources for reprogramming funds:
+
+Unspent annual administrative appropriations,
+Unspent and not legally obligated public service funds over two years old,
+Canceled, ineligible or unspent capital funds over four years old,
+Program income.
+9.1 Administrative allocations
+ 
+
+The intent of the reprogramming policy is to limit administrative fund expenditures to the amount that was appropriated for that calendar year, regardless of the amount that is available from the grant balances. The limitation applies to the City Department’s non-contractual, internal costs. Funds that are allocated to grant recipients for administrative purposes are exempt from this provision (e.g.: Legal Aid, Public Housing Citizen Participation). These projects are legal obligations and do not become part of the administrative reprogramming calculation unless the projects were finalized without fully expending the funds.
+
+9.2 Public service allocations
+ 
+
+The amounts that are awarded from and appropriated for public service activities expire two years from the original award date for that CDBG program year that starts on June 1. The Department may roll over appropriations from the prior year, as needed to carry out these activities. After two years, any unspent amounts and those that are not legally obligated are available for reprogramming and will be referred to the reprogramming process.
+
+9.3 Program income
+ 
+
+Program income not obligated by existing contracts is available for reprogramming. Projects with a twelve-month period of inactivity shall be canceled if the project has been authorized for more than three years.
+
+Chapter 10: Public participation
+10.1 Financial reports
+ 
+
+Information regarding the City budget and financial statements shall be available to residents in various formats and upon request; translation assistance is available via the City’s Neighborhood and Community Relations department.
+
+10.2 Comprehensive settlement agreement implementation financial reporting
+ 
+
+In alignment with the Finance Department’s quarterly reports, the Finance Department must present information related to spending specifically dedicated to the implementation of the settlement agreement between the City of Minneapolis and the Minnesota Department of Human Rights including budgeted expenditures from all city funds and the use of the obligated general fund balance. The report must include a list of the departments that have received approval to incur unbudgeted expenses to be covered by the obligated general fund balance. This does not include reporting on personnel costs or other costs that are not specifically dedicated to compliance with the settlement agreement.
+
+10.3 Budget and service priorities
+ 
+
+Various methods shall be used to ensure public input into the budgeting process, such as informational hearings, surveys, resident-based review committees and community meetings. The Mayor’s recommended budget is available on the City’s website for review shortly after its release in mid-August each year. All City Council budget meetings in the fall are public and advertised as part of the normal Council Committee process. City stakeholders are encouraged to communicate any concerns related to the budget to the Mayor’s Office, and to their Council Member.
+
+Chapter 11: Capital Budget
+
+The objective of the capital budget policies is to ensure construction and maintenance of capital assets and infrastructure in the most cost-effective manner.
+
+11.1 Capital Improvement Program
+ 
+
+The City prepares and adopts a six-year Capital Improvement Program (CIP) that details each capital project, the estimated cost and funding sources. An adopted point rating system is used to rank and prioritize recommended projects. The CIP includes City infrastructure, but does not include capital planning for major City facilities, including the Minneapolis Convention Center or Target Center, nor does it include redevelopment activities.
+
+11.2 Planning direction provided
+ 
+
+The adoption of the CIP is to assist in planning and provide direction for City departments, but it does not establish permanent Council commitment to the out-year projects, either in scope or timeline of construction.
+
+11.3 Operating Budget impacts
+ 
+
+Operating expenditures/savings of each capital request are included in the cost of implementing the CIP and reflect estimates of all personnel expenses and other operating costs attributable to the capital outlays. Departments receiving capital funds must account for the increased operating costs resulting from capital projects.
+
+11.4 Repair and replacement
+ 
+
+The City strives to maintain its physical assets at a level that protects the City's capital investments and minimizes future maintenance and replacement costs. Where possible, the capital budget shall provide for the adequate maintenance, repair and replacement from current revenues.
+
+11.5 Capital requests outside the CIP
+ 
+
+In addition to physical assets narrowly defined as infrastructure, the City needs to maintain and replace capital equipment such as fleet and rolling stock, software, personal protective equipment and other depreciable assets that are generally not large enough or of the asset nature to fund through the City’s CIP process. These non-CIP assets are addressed via the annual operating budget-setting process, and shall at minimum include consideration of ongoing maintenance costs and future replacements prior to being requested. Fleet replacements shall be included as part of the City’s Current Service Level to the extent that they are included in a fleet replacement plan and the responsible department is charged in advance for planned replacements. IT- related requests shall be submitted in cooperation between the requesting department and the IT Department and will be reviewed by the IT Governance Committee to ensure consistency with the City’s longer-term technology plan.
+
+Future cost increases above those costs that are presented in individual budget requests or the Fleet Replacement Plan may be funded by submitting another request during the City’s budget setting process or by using discretionary budget.
+
+Whenever possible, the City shall utilize external resources, but recognize replacement costs associated with externally funded equipment. External resources received after funding has been appropriated shall replace funding for the department and not expand spending to the extent that the external revenue does not allow supplanting. Funding shortfalls in Internal Service Funds in the first year of the plan may be funded by General Fund fund balance with the expectation that recognized shortfalls in subsequent years will be funded through the approved rate models.
+
+11.6 Public art
+ 
+
+The requirements for investment in Public Art shall be the equivalent of 1.5 percent of the total amount of levy funded debt authorized by the City Council through the City’s annual budget process as described in Resolution No. 2015-Or-082.
+
+11.7 Neighborhood Park and Street Infrastructure Plans
+ 
+
+On April 29, 2016, the City Council approved ordinance amendment 2016-031 amending Chapter 16 of the Minneapolis Code of Ordinances by adding Article XIV. Neighborhood Park and Street Infrastructure Plans. The amendment establishes a 20-year funding plan to make significant additional capital improvements to neighborhood parks and street infrastructure utilizing racial and economic equity criteria while also avoiding the uncertainty and inflexibility of various potential ballot measures. The Capital Improvement Plan will be created in alignment with this Ordinance. The financial plan is fully described in Resolution 2016R-151 also approved on April 29, 2016. Details of the ordinance amendment and funding resolution are available on the City's website.. 
+
+Chapter 12: Capital project administration
+12.1 Reduction of appropriations if revenues are not realized
+ 
+
+The amounts appropriated for capital projects using various revenue sources are appropriated contingent upon the reasonable expectation of receipt of the identified revenue.
+
+12.2 Re-appropriation of capital projects
+ 
+
+Capital project appropriations automatically roll over from year to year for ongoing or incomplete projects. Appropriations associated with non-CIP capital requests shall only roll-over if meeting the roll-over criteria for operations. The balances of prior year appropriations supporting operating budgets and reimbursable projects in capital project funds, internal service funds and enterprise funds do not roll over from year to year.
+
+12.3 Expiration of revenue-funded capital projects in enterprise funds
+ 
+
+For certain enterprise fund capital projects, annual revenues are designated as the source of funding. These projects are typically for recurring major maintenance projects or ongoing long-term programs. For these projects, the expenditures are to be paid from funds of the appropriation year in which the work occurs. These projects will not have their appropriations carried forward since they receive a new annual appropriation each year based on work needs, existing financial capacity and utility rate considerations. Exceptions for large multi-year standalone enterprise projects will be made on a case-by-case basis with the approval of the Finance Officer. Bond appropriations authorized for these programs will be carried over upon request.
+
+12.4 Reallocation of bond resources
+ 
+
+Reallocation of excess bond proceeds must follow applicable charter, statutory and IRS regulations and provisions related to the issuance and use of those resources consistent with the City’s comprehensive plan. Bonds cannot be reallocated until a project is completed and closed or abandoned. At the time of project closing, any excess bond proceeds will be reallocated according to the following priorities:
+
+Completed projects with existing deficits;
+Approved capital projects or programs with projected deficits;
+Returned to the debt service fund to pay debt service;
+If bond proceeds are returned to the debt service fund, a corresponding increase in capital allocations will be made in the next capital year.
+12.5 Expiration of capital project funding
+ 
+
+For all capital appropriations, the City Council authorizations for bond issuance and project appropriation will expire after a maximum of four years following the original project appropriation. 
+
+The expiration of bond authorizations and project appropriations under this policy will automatically take place unless a request for extension is specifically made to the relevant City Council Committee and then is approved by the City Council.
+
+Chapter 13: Debt 
+
+The debt management policies provide a framework for managing the City’s debt-funded capital financing and economic development activities in a way that preserves the public trust and balances costs to current and future taxpayers without endangering essential City services.
+
+13.1 Authority and oversight
+ 
+
+Management responsibility for the City’s debt program is delegated to the Finance Officer. The Debt Management Committee advises on the use of debt financing and debt management activities. The Debt Management Committee meets and includes the following persons:
+
+Finance Officer
+City Attorney
+Deputy Finance Officer
+Director Banking, Investments, and Debt
+Executive Secretary, Board of Estimate & Taxation   
+Director, Development Finance or designee
+Independent Bond Counsel
+
+Independent Financial Advisor
+
+Guiding principles for City of Minneapolis debt issuance
+ 
+13.2 Method of sale
+ 
+
+The three primary methods of selling bonds include competitive sale, negotiated sale and private placement. The City uses the competitive sale method for its general obligation bond sales unless factors such as structure, size or market conditions compel the use of a negotiated sale. The City may use the negotiated sale method when the characteristics of the transaction require a more specific marketing plan and/or the issue lacks an investment grade rating due to complex security provisions or other factors.
+
+13.3 Selection of independent advisors
+ 
+
+The City shall use competitive processes to select all service providers involved in the bond issuance process, and designate Bond Counsel and a Municipal Advisor for each bond sale.
+
+13.4 Use of derivatives
+ 
+
+Derivative-based financing arrangements shall only be used after careful evaluation by knowledgeable staff regarding the benefits of the instruments as well as all of the associated risks including counterparty credit, market, settlement and operating risk.
+
+13.5 Variable rate debt
+ 
+
+The City uses variable rate debt to provide debt structuring flexibility and potential interest savings to the total debt portfolio. Generally, the City maintains no more than 25% of its total debt as variable rate debt.
+
+13.6 Conduit debt financings
+ 
+
+The City actively participates in conduit business financings. Applications for financing and development proposals are reviewed by City staff to determine if they meet program objectives as determined by City Council financing guidelines and whether the proposal is financially feasible. As part of the application process, City staff will complete a due diligence process and project vetting procedure per established guidelines.
+
+Items reviewed during due diligence reviews may include, but are not limited to, narrative on the company and owners, past three years of financial statements, personal financial statements, tenant and lease data, market feasibility studies, business plans, budget projections, project pro-formas, appraisals, plans and specifications, environmental reviews, insurance covenants, etc. Additionally, the project shall be evaluated for consistency with other City measures related to land use, job creation and compliance with affirmative action, civil rights, job linkage and other equal employment opportunity requirements.
+
+13.7 General obligation bonds, property tax supported
+
+
+General obligation, property tax supported bonds finance only those capital improvements and long-term assets that have been determined to be essential to the maintenance or development of the City.
+
+13.8 General obligation revenue bonds
+ 
+
+The City issues general obligation revenue bonds to finance assets associated with its primary enterprise businesses including stormwater and sanitary sewers, waterworks, solid waste and parking ramps, as well as select other projects, including those financed through the collection of special assessments. Financial feasibility of capital projects is reviewed each year, including a review of the cash basis pro forma for these funds. Five-year business plans detailing projected operating costs and prior debt obligations are reviewed as well as revenue performance and rate setting analysis to ensure that adequate conventional or specified bond coverage ratios are achieved.
+
+13.9 Tax increment bonds
+
+
+The City may use tax increment bonds only when such bonds can be shown to be self-supporting from tax increments, or where secured guarantees are provided for potential shortfalls, in order to avoid the use of citywide property tax revenues.
+
+The City will not issue general obligation tax increment bonds except when all net bond proceeds are used to directly pay public costs or refinance debt that was previously issued to pay for such costs, and the taxable development that will generate the tax increment is either fully constructed or is underway and subject to the terms and conditions of a development agreement with the City. Alternatives, such as “pay as you go” financing and reimbursing front-end public redevelopment costs with tax increment revenues, can be considered and used when appropriate.
+
+13.10 Special obligation revenue bonds
+ 
+
+Special obligation revenue bonds, those bonds for which the City incurs no financial or moral obligation, are issued only if the associated development projects can be shown to be financially feasible and contribute substantially to the welfare and/or economic development of the City and its inhabitants. 
+
+13.11 Bond term
+ 
+
+The City shall issue bonds with terms no longer than the economic useful life of the asset financed and frequently chooses terms shorter than the economic life to minimize interest expense. For self-supporting bonds, maturities and associated debt service shall not exceed projected revenue streams.
+
+13.12 Approvals for bond issuance
+ 
+
+The amounts appropriated in any City fund to be financed by bond proceeds are contingent upon the necessary approvals for issuance. The Finance Officer is authorized to establish or adjust any bond-financed appropriations when the necessary approvals for issuance of bonds are obtained.
+
+13.13 Alternative financing arrangements
+ 
+
+The Finance Officer is authorized to establish or adjust appropriations, make payments and transfers, and process transactions as necessary for the purpose of providing departments, boards and commissions an internal financing alternative to lease/purchase agreements with external vendors. The Finance Officer may provide capital advances from individual funds to the extent funds are available. The Finance Officer shall establish the term and interest rate applicable to the capital advance. The principal amount of the capital advance may be transferred to the fund of the department, board or commission after the purchase of the asset and execution of an Internal Lease/ Purchase Agreement, signed between the department, board or commission and the Finance Officer.
+
+Prior to issuing the capital advance, the Finance Officer shall determine that the department, board or commission has made a commitment in their annual budgets to provide the funds necessary to repay the advance, with interest, over the term of the agreement.
+
+13.14 Internal loans for bond defeasance
+ 
+
+The Finance Officer is authorized to establish internal loans as an alternative to issuing short-to-medium term (< 10 years) refunding bonds when bonds become callable. The interest rate to be used for the internal loans will be set using the Daily Treasury Yield Curve Rates at inception of the loan using the term applicable to the weighted average life of the refunding bonds, plus one percent. Internal loans made with tax increment are also subject to interest rate caps set forth in law. To use this approach, the Finance Officer will be required to designate the fund providing the loan proceeds from which the bonds will be paid and will be required to record the loan. The designated loan fund will receive the interest income and the appropriate debt service fund will be used to record the loan principal and interest payments. The loan balance between the designated loan fund and the debt service fund will be adjusted each year based on loan principal paid. Internal loans related to Housing Improvements Areas are not subject to the interest rate restrictions set forth above. A separate resolution will be required to be adopted by the City Council authorizing the loan in lieu of refunding bonds.
+
+13.15 Appropriations for debt service
+ 
+
+Sufficient funds shall be appropriated to pay debt service requirements and the Finance Officer shall be authorized to adjust appropriations to provide for prepayments, loans, transfers and other debt administration costs as necessary.
+
+13.16 Post issuance compliance policy
+ 
+
+The City of Minneapolis adopted a formal Post-Issuance Compliance Procedure and Policy for Tax Exempt Governmental Bonds on August 3, 2012. This policy establishes the documentation requirements and management actions the City will perform to ensure compliance with the Internal Revenue Code and Treasury Regulations. Compliance with Treasury Regulations is required to maintain the tax-exempt status of the City’s bonds. A copy of the full policy is available by contacting finance@minneapolismn.gov.
+
+13.17 Use of investment earnings
+ 
+
+The investment earnings from unspent bond proceeds shall be accounted for in separate arbitrage funds and will be allocated to debt service on levy funded debt issues and shall be transferred on the scheduled debt service payment dates. The exception to this is that investment earnings on unspent tax increment bonds are to be used only for tax increment-eligible purposes related to that specific tax increment bond issue.
+
+13.18 Tax-exempt bonds
+ 
+
+The annual capital budget resolution constitutes an official declaration pursuant to IRS Treasury Regulations Section 1.150-2 that the City intends to reimburse expenditures which may be made for those projects designated herein to be funded with bond proceeds by incurring tax-exempt debt of the City in the amount of up to 125% of the project costs noted (taking into account the potential increases in actual project costs that may occur due to the timing lag between the budget preparation and the dates of the actual expenditures for project costs and decreases in other sources of funding). The expenditures to be reimbursed include all preliminary expenses for planning, design, legal, consulting services and staff costs reasonably allocated to the project as well as costs incurred and paid for related to the design and construction of the projects after approval of the capital budget. In addition, the City hereby declares its official intent to reimburse itself for expenditures for projects described as bond funded in the annual adopted capital resolution as amended by subsequent related resolutions. The projects are more fully described on Capital Budget Request forms on file in the office of Finance and Property Services.
+
+13.19 Source of repayment
+
+The reasonably expected source of funds to pay debt service on the tax-exempt bonds to be issued by the City consists of the following according to the designated bond type:
+
+Bond Type	Source
+Levy Funded Debt	Property taxes
+Equipment, Property Services, or Information Technology	Internal User Fees
+Sanitary Sewer	Sanitary Sewer Fund revenues
+Stormwater Sewer	Stormwater Sewer Fund revenues
+Water	Water Fund revenues
+Parking	Parking Fund revenues
+Solid Waste & Recycling 	Solid Waste & Recycling Fund revenues
+Assessment	Special Assessments
+Tax Increment	Tax increment revenues
+
+13.20 Future declarations of official intent to reimburse
+ 
+
+The Finance Officer is authorized to make additional declarations of official reimbursement intent to reimburse expenditures in connection with the projects described herein and other projects for which the City plans to issue tax-exempt bonds to reimburse expenditures pursuant to IRS Treasury Regulations Section 1.150-2. Copies of any such further declarations shall be filed with the relevant City Council Committee and be incorporated in all bonding which needs approval by the Board of Estimate and Taxation.
+ 
+
+Back to top

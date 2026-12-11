@@ -1,0 +1,219 @@
+Demographics
+
+About the City
+Demographics
+Demographics
+
+City of Minneapolis demographic information is aggregated by ClearGov and summarized in the charts below. 
+
+
+ 
+
+TOTAL POPULATION
+427,246
+0.09%
+vs. 2023
+GROWTH RANK
+1327
+out of
+2636
+Municipalities in Minnesota
+Interactive chart
+Chart with 35 data points.
+The chart has 1 X axis displaying categories.
+The chart has 1 Y axis displaying values. Data ranges from 368383 to 429954.
+1990
+1991
+1992
+1993
+1994
+1995
+1996
+1997
+1998
+1999
+2000
+2001
+2002
+2003
+2004
+2005
+2006
+2007
+2008
+2009
+2010
+2011
+2012
+2013
+2014
+2015
+2016
+2017
+2018
+2019
+2020
+2021
+2022
+2023
+2024
+325k
+350k
+375k
+400k
+425k
+450k
+475k
+End of interactive chart.
+* Data Source: U.S. Census Bureau American Community Survey 5-year Data and the 2020, 2010, 2000, and 1990 Decennial Censuses
+DAYTIME POPULATION
+492,062
+Daytime population represents the effect of persons coming into or leaving a community for work, entertainment, shopping, etc. during the typical workday. An increased daytime population puts greater demand on host community services which directly impacts operational costs.
+* Data Source: American Community Survey 5-year estimates
+POPULATION BY AGE GROUP
+Interactive chart
+Bar chart with 13 bars.
+The chart has 1 X axis displaying categories.
+The chart has 1 Y axis displaying values. Data ranges from 4831 to 89399.
+23K​23K
+22K​22K
+22K​22K
+30K​30K
+41K​41K
+89K​89K
+64K​64K
+46K​46K
+20K​20K
+22K​22K
+31K​31K
+13K​13K
+5K​5K
+<5
+5-9
+10-14
+15-19
+20-24
+25-34
+35-44
+45-54
+55-59
+60-64
+65-74
+75-84
+>85
+0
+25K
+50K
+75K
+100K
+End of interactive chart.
+Aging affects the needs and lifestyle choices of residents. Municipalities must adjust and plan services accordingly.
+* Data Source: American Community Survey 5-year estimates
+Housing
+2024 MEDIAN HOME VALUE
+$362,200
+Interactive chart
+Line chart with 16 data points.
+The chart has 1 X axis displaying categories.
+The chart has 1 Y axis displaying values. Data ranges from 205200 to 362200.
+2009
+2010
+2011
+2012
+2013
+2014
+2015
+2016
+2017
+2018
+2019
+2020
+2021
+2022
+2023
+2024
+150K
+200K
+250K
+300K
+350K
+400K
+End of interactive chart.
+* Data Source: 2024 US Census Bureau, American Community Survey. Home value data includes all types of owner-occupied housing.
+HOME VALUE DISTRIBUTION
+Interactive chart
+Bar chart with 11 bars.
+The chart has 1 X axis displaying categories.
+The chart has 1 Y axis displaying values. Data ranges from 927 to 24605.
+3K​3K
+5K​5K
+13K​13K
+15K​15K
+25K​25K
+11K​11K
+9K​9K
+6K​6K
+2K​2K
+1K​1K
+2K​2K
+> $1,000,000
+$750,000 to $999,999
+$500,000 to $749,999
+$400,000 to $499,999
+$300,000 to $399,999
+$250,000 to $299,999
+$200,000 to $249,999
+$150,000 to $199,999
+$100,000 to $149,999
+$50,000 to $99,999
+< $49,999
+0
+5K
+10K
+15K
+20K
+25K
+End of interactive chart.
+* Data Source: 2024 US Census Bureau, American Community Survey. Home value data includes all types of owner-occupied housing.
+HOME OWNERS VS RENTERS
+Minneapolis
+State Avg.
+52%
+Rent
+48%
+Own
+28%
+Rent
+72%
+Own
+* Data Source: 2024 US Census Bureau, American Community Survey. Home value data includes all types of owner-occupied housing.
+Economic
+Household income is a key data point in evaluating a community’s wealth and spending power. Pay levels and earnings typically vary by geographic regions and should be looked at in context of the overall cost of living.
+Interactive chart
+Bar chart with 8 data series.
+The chart has 1 X axis displaying values. Data ranges from -0.5 to 0.5.
+The chart has 1 Y axis displaying values. Data ranges from 31331 to 192734.
+Over $200,000
+$150,000 to $200,000
+$125,000 to $150,000
+$100,000 to $125,000
+$75,000 to $100,000
+$50,000 to $75,000
+$25,000 to $50,000
+Below $25,000
+End of interactive chart.
+HOUSEHOLD INCOME
+Above $200,000
+14%
+2.92%
+higher than state average
+Median income
+$80,846
+-9.23%
+lower than state average
+Below $25,000
+16%
+38.91%
+higher than state average
+* Data Source: American Community Survey 5-year estimates
+Back to top

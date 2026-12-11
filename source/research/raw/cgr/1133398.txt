@@ -1,0 +1,52 @@
+Schedule 3: Expenses by fund and department
+
+Financial schedules
+Schedule 3: Expenses by fund and department
+Schedule 3: Expenditures by fund and department
+
+The 2027-28 Mayor’s Recommended Budget includes proposed organizational changes intended to improve service delivery, strengthen coordination across related functions, eliminate administrative duplication, and better align City resources with strategic priorities. This schedule does not reflect these proposed changes. For more information on those changes, review the proposed organizational changes section. 
+
+Expenditures by department, all funds
+Category	FY 2024 Actual	FY 2025 Actual	FY 2026 Adopted Budget	FY 2027 Recommended Budget	FY 2028 Planned Budget
+311 Service Center	$6,475,068	$6,785,507	$7,087,554	$7,754,571	$8,039,348
+911	$12,653,353	$15,369,866	$15,057,536	$16,540,219	$17,254,399
+Arts & Cultural Affairs	$2,297,907	$3,661,558	$6,443,409	$6,009,948	$5,909,025
+Assessing	$8,336,014	$7,350,492	$7,428,753	$6,931,877	$7,195,983
+Capital Improvements	$263,415,036	$238,550,166	$376,455,092	$368,099,433	$346,315,003
+City Council	$5,494,973	$5,546,447	$5,857,425	$5,751,545	$5,885,970
+Civil Rights	$6,964,727	$7,778,835	$8,133,920	$7,586,698	$7,954,632
+Communications	$2,614,238	$2,959,132	$4,002,920	$3,769,606	$3,930,109
+Community Planning & Economic Development	$156,415,483	$138,854,245	$124,756,024	$123,335,716	$119,834,943
+Convention Center/Downtown Assets	$61,877,969	$67,602,903	$72,219,742	$75,214,336	$77,612,277
+Debt Service	$88,028,455	$119,004,461	$130,599,480	$149,931,810	$132,466,689
+Emergency Management	$2,087,128	$2,188,103	$2,306,795	$2,433,083	$2,379,302
+Finance and Property Services	$64,964,110	$69,394,238	$65,114,236	$75,785,137	$77,638,257
+Fire	$89,797,877	$99,737,283	$95,745,724	$110,159,459	$114,158,173
+General Fund Contingency	-	-	$7,460,001	$7,459,638	$7,736,748
+General Liability Self-Insurance	$5,328,772	$3,112,011	$16,305,935	$20,550,000	$20,550,000
+General Revenues	$395	-	$7,231,060	$17,078,156	$17,044,748
+Health	$51,216,643	$49,331,230	$50,516,063	$45,381,047	$44,745,128
+HUD Projects - Non-Departmental	$91,977	$89,427	$89,427	$89,427	$89,427
+Human Resources	$14,567,644	$11,432,551	$11,447,222	$11,244,335	$11,699,530
+Information Technology	$56,081,784	$47,243,972	$48,211,994	$50,286,703	$50,717,291
+Intergovernmental Relations	$1,354,869	$1,466,422	$1,517,647	$1,473,323	$1,531,928
+Mayor's Office	$2,870,363	$2,590,050	$3,287,734	$3,359,264	$3,484,497
+Neighborhood & Community Relations	$12,127,584	$12,092,810	$12,682,389	$8,154,038	$8,129,969
+Neighborhood Safety	$18,477,640	$11,651,936	$10,514,590	$9,731,384	$10,042,662
+Office of City Attorney	$22,045,629	$23,543,181	$22,900,537	$24,512,480	$25,636,922
+Office of City Auditor	$2,549,492	$2,884,945	$2,270,035	$2,145,237	$2,240,429
+Office of City Clerk	$16,595,407	$15,002,177	$19,945,668	$14,807,641	$21,669,079
+Office of Community Safety Administration	$2,208,988	$3,635,709	$2,123,560	$2,038,992	$2,127,932
+Office of Public Service Administration	$3,558,939	$3,153,953	$3,048,120	$2,866,348	$2,976,191
+Pensions	$24,193,872	$24,193,872	$24,193,872	$24,193,872	$24,193,872
+Performance Management and Innovation	$1,652,236	$1,270,033	$1,398,594	$1,117,848	$1,194,083
+Police	$221,934,581	$252,938,000	$229,262,098	$249,564,621	$258,752,335
+Public Works	$438,952,505	$465,496,100	$487,304,126	$517,987,152	$530,796,825
+Racial Equity, Inclusion and Belonging	$1,742,020	$1,680,069	$1,127,651	$676,559	$701,259
+Regulatory Services	$29,965,997	$30,208,905	$31,682,856	$35,106,477	$36,561,513
+Self-Insurance	$79,867,917	$94,919,733	$104,829,318	$118,208,923	$123,870,423
+Transfers	$248,226,977	$273,653,392	$124,110,215	$132,346,025	$143,376,428
+Workers' Compensation Self-Insurance	$17,240,467	$13,341,017	$25,646,576	$25,871,529	$25,871,529
+
+Total Expenditures	$2,044,275,034	$2,129,714,729	$2,170,315,900	$2,285,554,460	$2,302,314,856
+Back to top

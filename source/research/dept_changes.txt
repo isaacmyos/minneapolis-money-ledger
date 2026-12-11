@@ -1,0 +1,670 @@
+
+
+########## 311 Service Center (1105930)
+DESC: 311 Service Center | 311 Service Center | The 311 Service Center is the primary source of contact for the City. We provide a single access point for all non-emergency information and service requests.
+TOTALS: []
+2027-28 budget changes
+General Fund adjustments
+The 2027-28 Mayor's Recommended Budget includes a reduction to the General Fund budget of $236,917 ongoing, in addition to the budgeted inflationary growth to maintain the Current Service Level within the 311 Service Center. 
+FY27-28 adjustments 	FTE	FY27 amount	FY28 amount	Type
+Budgeted position adjustment	-2	-$236,917	-$249,573	
+Ongoing
+Reduction to the 311 Service Center's personnel budget.
+
+Budgeted positions
+
+The total budgeted FTE count for the 311 Service Center reflects no net change from the 2027-28 Mayor's Recommended Budget.
+
+########## 911 (1108266)
+DESC: 911 | 911/Minneapolis Emergency Communications Center (MECC) | We connect the public to the City's emergency response teams. Emergency assistance is sent to more than 1,000 callers every day.
+TOTALS: ['$12,653,353\t$13,955,381\t$15,057,536\t$16,540,219\t$17,254,399']
+2027-28 budget changes
+General Fund adjustments
+The 2027-28 Mayor's Recommended Budget includes an increase to the General Fund budget of $160,000 ongoing, in addition to budgeted inflationary growth to maintain the current service level within the 911/MECC Department.
+FY27-28 adjustments	FTE	FY27 amount	FY28 amount	Type
+Embedded Social Worker	-	$160,000	$160,000	Ongoing
+Increase in contractual services to continue the Embedded Social Worker program with Hennepin County, following the program pilot phase.
+
+Budgeted positions
+
+The total budgeted FTE count for 911/MECC is unchanged in the 2027-28 Mayor's Recommended Budget. All details provided in this section are for informational purposes only and are subject to change. Temporary and capital funded positions are excluded. 
+
+Position summary
+Category	FY 2025 Budgeted	FY 2026 Budgeted	FY 2027 Budgeted	FY 2028 Budgeted
+911	93.0	92.0	92.0	92.0
+General	9
+
+########## Arts & Cultural Affairs (1108756)
+DESC: Arts & Cultural Affairs | Arts & Cultural Affairs | The Arts & Cultural Affairs Department advances and supports a diverse and active arts and cultural environment. To carry out this work, we:
+TOTALS: ['$1,825,583\t$2,700,681\t$4,753,409\t$4,284,948\t$4,334,025']
+2027-28 budget changes
+General Fund adjustments
+The 2027-28 Mayor's Recommended Budget includes a reduction to the General Fund budget of $250,000 ongoing, in addition to the budgeted inflationary growth to maintain the Current Service Level within the Arts & Cultural Affairs Department.
+FY27-28 adjustments 	FTE	FY27 amount	FY28 amount	Type
+Civic Arts Program
+	-	-$45,000	-$45,000	Ongoing
+Reduction in the Civic Arts Program. The program will continue operating in 2027 with an ongoing budget of $45,000.
+Cultural Districts	-	-$200,000	-$200,000	Ongoing
+Reduction in Cultural Districts Program. The program will continue operating in 2027 with an ongoing budget of $395,000.
+Arts Maintenance	-	-$5,000	-$5,000	Ongoing
+Reduction in Arts Maintence. The Arts Maintenance budget in 2027 will be $70,000 ongoing. 
+
+Budgeted positions
+
+The total budgeted FTE count for Arts & Cultural Affairs reflects an increase of 1 FTE in the 2027-28 Mayor's Recommended Budget.
+
+########## Assessing (1112504)
+DESC: Assessing | Assessing  | The Assessing Department is responsible for fairly and accurately assessing the market value and classification of all property within the City in accordance with Minnesota law and standards established by the State of Minnesota.
+TOTALS: []
+2027-28 budget changes
+General Fund adjustments
+The 2027–2028 Mayor's Recommended Budget includes a reduction to the General Fund budget of $691,868 ongoing, in addition to the budgeted inflationary growth to maintain the Current Service Level within the Assessing Department.
+FY27-28 adjustments 	FTE	FY27 amount	FY28 amount	Type
+Budgeted position adjustment	-4 	-$691,868	-$714,428	Ongoing
+Reduction to the Assessing Department's personnel budget. 
+
+Budgeted positions
+
+The total budgeted FTE count for Assessing reflects a decrease of 4 FTE from the 2027-28 Mayor's Recommended Budget.
+
+########## City Council (1109799)
+DESC: City Council | City Council | The Council makes the laws that govern the City. Each Council Member is elected from one of thirteen separate wards.
+TOTALS: ['$5,494,973\t$5,546,447\t$5,857,425\t$5,751,545\t$5,885,970']
+2027-28 budget changes
+General Fund adjustments
+The 2027-28 Mayor's Recommended Budget includes a reduction to the General Fund budget of $226,011 ongoing, in addition to the budgeted inflationary growth to maintain the Current Service Level within the City Council. 
+FY27-28 adjustments 	FTE	FY27 amount	FY28 amount	Type
+Budgeted position adjustment	-2	-$259,236 	-$269,822 	Ongoing
+Reduction to the City Council personnel budget.
+
+Budgeted positions
+
+The total budgeted FTE count for City Council reflects a decrease of 2 FTE in the 2027-28 Mayor’s Recommended Budget.
+
+########## Civil Rights (1110190)
+DESC: Civil Rights | Civil Rights | We work to advance equity by engaging with City partners and local communities.
+TOTALS: ['$6,964,727\t$7,778,835\t$8,133,920\t$7,586,698\t$7,954,632']
+2027-28 budget changes
+General Fund adjustments
+The 2027-28 Mayor's Recommended Budget includes a net reduction to the General Fund budget of $913,177 ongoing, in addition to budgeted inflationary growth to maintain the Current Service Level within the Civil Rights Department.
+FY27-28 adjustments	FTE	FY27 amount	FY28 amount	Type
+Budgeted position reduction	-3	-$510,315	-$538,600	Ongoing
+Reduction in the Civil Rights personnel budget.
+Co-enforcement contract reduction	-	-$427,862	-$427,862	Ongoing
+Reduction in Labor Standards Enforcement contract budget for the co-enforcement program.
+Membership in Central Certification Program
+	-	$25,000	$25,000	Ongoing
+Funding to support the City’s continued participation in the Central Certification Program(CERT). Funding helps maintain the Target Market Program and support access to contracting opportunities for qualified small businesses.
+
+Budgeted positions
+
+The total budgeted FTE count for Civil Rights reflects a decrease of 3 FTE in the 2027-28 Mayor's Recommended Budget.
+
+########## Communications (1109288)
+DESC: Communications | Communications | Communications gathers and shares information.
+TOTALS: []
+NO CHANGES SECTION FOUND, len=1158
+Communications
+
+Departments summary
+Communications
+Communications
+
+Communications gathers and shares information.
+
+We air City Council meetings on TV and stream them on the web. We also release news and help with publications.
+We use print to explain City services, programs and projects. We create print items such as posters and brochures.
+We help people understand what's happening in our City government and how it affects their lives.
+
+To do this, we plan and collaborate with:
+
+ City leaders
+Departments
+Outside organizations
+ 
+Proposed organizational changes
+
+The 2027-28 Mayor’s Recommended Budget includes proposed organizational changes intended to improve service delivery, strengthen coordination across related functions, eliminate administrative duplication, and better align City resou
+
+########## Communications and Neighborhood & Community Relations (1123962)
+DESC: Communications and Neighborhood & Community Relations | Communications and Neighborhood & Community Relations (CNCR) | Communications and Neighborhood & Community Relations is a proposed department made of a consolidation of Communications and Neighborhood & Community Relations. Inclusion within the Mayor's Recommended Budget does not amend City ordinance or authorize organizational restructuring. 
+TOTALS: ['$14,741,821\t$15,051,942\t$16,685,309\t$11,923,645\t$12,060,078']
+2027-28 budget changes
+General Fund adjustments
+The 2027-28 Mayor's Recommended Budget includes a reduction to the General Fund budget of $1,504,499, ongoing, in addition to the budgeted inflationary growth to maintain the Current Service Level within the Communications and Neighborhood & Community Relations Department. 
+FY27-28 adjustments 	FTE	FY27 amount	FY28 amount	Type
+Budgeted position adjustment	-9	-$1,231,245	-$1,291,281	Ongoing
+Reduction in the CNCR personnel budget
+Professional services	-	-$100,000	-$100,000	Ongoing
+Reduction in cultural media contract spending.
+Professional Services	-	-$500,000	-$500,000	Ongoing
+Reduction in the Partnership Engagement Fund contract spending.
+Contractual Services	-	$14,352	$14,352	Ongoing
+Investment in social media management platform to enhance communications to residents. 
+Budgeted position adjustment	1	$122,394	$131,683	Ongoing
+Increase in the CNCR personnel budget for a web-content accessibility specialist. 
+Professional services	-	$190,000	$20,000	Ongoing
+Increase in professional services for web-content accessibility support
+
+Budgeted positions
+
+The total budgeted FTE count for CNCR reflects a net decrease of 7.
+
+########## Community Planning & Economic Development (1109249)
+DESC: Community Planning & Economic Development | Community Planning & Economic Development | The Community Planning & Economic Development (CPED) Department manages the City's planning and development activity.
+TOTALS: ['$156,415,483\t$138,854,245\t$124,756,024\t$123,335,716\t$119,834,943']
+2027-28 budget changes
+General Fund adjustments
+The 2027-28 Mayor's Recommended Budget includes a reduction to the General Fund budget of $645,142 ongoing and an increase of $50,000 one-time, in addition to budgeted inflationary growth to maintain the Current Service Level within the CPED Department.
+FY27-28 adjustments	FTE	FY27 amount	FY28 amount	Type
+Budgeted position adjustment
+	-6.1	-$677,472	-$729,958	Ongoing
+Reduction to the CPED Department's personnel budget.
+Non-personnel reduction
+	-	-$80,670	-$80,670	Ongoing
+Reduction to non-personnel budget for travel, memberships & dues, and non-profit professional contractual services.
+Hawthorne Facility – Parking and Janitorial Services	-	$113,000	$113,000	Ongoing
+Increased ongoing funding for parking and custodial expenses at the Hawthorne Ramp for Development Services. 
+Peoples’ Way property management	-	$50,000	-	One-time
+Increased one-time funding for property management expenses at the City-owned People's Way property at 38th & Chicago.
+Special Revenue adjustments
+The 2027-28 Mayor's Recommended Budget includes a reduction to the Special Revenue budget of $107,274 ongoing and an increase of $10,454,279 one-time, in addition to budgeted inflationary growth to maintain the Current Service Level within the CPED Department. 
+FY27-28 adjustments	FTE	FY27 amount	FY28 amount	Type
+Budgeted position adjustment
+	-0.9	-$107,274	-$116,087	Ongoing
+Reduction to the CPED Department's personnel budget.
+Affordable Housing Trust Fund (AHTF)	-	$8,289,279	$7,597,903	One-time
+Increased one-time LAHA ($7,332,916), CDBG ($456,363), and CDBG PI ($500,000) funding for the AHTF in 2027. Increased one-time LAHA ($7,597,903) funding for the AHTF in 2028. 
+Minneapolis Homes	-	$1,600,000	
+$1,500,000
+	One-time
+Increased one-time LAHA ($1,500,000) and CDBG PI ($100,000) funding for Minneapolis Homes in 2027. Increased one-time LAHA ($1,500,000) funding for Minneapolis Homes in 2028. 
+Vacant & Boarded Building Program  	-	$325,000	-	One-time
+Increased one-time CDBG PI funding for the Vacant & Boarded Building Program.
+Cowles Center property management	-	$240,000	-	One-time
+Increased one-time Cowles Fund funding for property management expenses at the Cowles Center.
+
+Budgeted positions
+
+The total budgeted FTE count for CPED reflects a net decrease of 7 FTE in the 2027-2028 Mayor’s Recommended Budget.
+
+########## Convention Center & Downtown Assets (1109248)
+DESC: Convention Center & Downtown Assets | Minneapolis Convention Center & Downtown Assets | The Convention Center provides venues, services and support for:
+TOTALS: []
+2027-28 budget changes
+Special Revenue adjustments
+The 2027-28 Mayor's Recommended Budget includes an increase to the Special Revenue Fund budget of $300,000 one-time, in addition to the budgeted inflationary growth to maintain the Current Service Level within the Convention Center & Downtown Assets Department.
+FY27-28 adjustments	FTE	FY27 amount	FY28 amount	Type
+Big Ten Women’s Volleyball Tournament	-	$300,000	-	One-time
+Addition in one-time funding to secure Minneapolis as host of the 2027 and 2028 Big Ten Women's Volleyball Tournament. 
+
+Budgeted Positions
+
+The total budgeted FTE count for the Convention Center is unchanged in the 2027-28 Mayor's Recommended Budget. All details provided in this section are for informational purposes only and are subject to change. Temporary and capital funded positions are excluded. 
+
+Position summary
+Back to top
+
+########## Emergency Management (1111258)
+DESC: Emergency Management | Emergency Management | The Emergency Management Department assists communities to cope with hazards and disasters. We help protect the people who live, work and play in Minneapolis. We work with other government agencies as well as non-profit and private groups.  
+TOTALS: ['$2,087,128\t$2,188,103\t$2,306,795\t$2,433,083\t$2,379,302']
+2027-28 budget changes
+The 2027-28 Mayor's Recommended Budget includes budgeted inflationary growth to maintain the Current Service Level within the Emergency Management Department.
+
+Budgeted positions
+
+The total budgeted FTE count for Emergency Management reflects no net change from the 2027-28 Mayor's Recommended Budget.
+
+########## Finance and Property Services (1112492)
+DESC: Finance and Property Services | Finance and Property Services | We manage the City's finances, resources, and assets to support City operations and public services. This includes:
+TOTALS: ['$64,964,110\t$69,394,238\t$65,114,236\t$75,785,137\t$77,638,257']
+2027-28 budget changes
+General Fund adjustments
+The 2027-28 Mayor's Recommended Budget includes an increase to the General Fund budget of $3,937,362 ongoing and $100,000 one-time in 2027, in addition to budgeted inflationary growth to maintain the Current Service Level within the Finance and Property Services Department (FPS). 
+FY27-28 adjustments	FTE	FY27 amount	FY28 amount	Type
+Budgeted position adjustments	-1	
+-$142,247
+-$150,436
+	Ongoing
+Reduction in the Finance & Property Services personnel budget.
+Membership in Central Certification Program 	-	$25,000	$25,000	Ongoing
+This funding will support the City’s continued participation in the Central Certification Program(CERT). It will help maintain the Target Market Program and support access to contracting opportunities for qualified small businesses.
+Banking fees	-	$54,000	$54,000	Ongoing
+This funding will cover required banking fees incurred by the City as part of essential banking and payment services. The adequate funding will allow FPS to account for these previously unbudgeted costs.
+Audit services	-	$46,000	$46,000	Ongoing
+This funding will support the increasing costs of required financial audit services. Annual financial audits are a mandatory service required by Minnesota State Statute, and this funding will help ensure the City can continue to meet this requirement.
+Settlement Agreement Funding	-	$4,054,609	$3,954,609	One-time/Ongoing
+This funding to meet obligations in the implementation of the Settlement Agreement. This funding will be administered by FPS for use across all City departments that have Settlement Agreement implementation needs. $3,954,609 of funding is ongoing, and $100,000 is one-time in 2027.
+Internal Service Funds adjustments
+The 2027-2028 Mayor's recommended budget includes an addition to the FPS Internal Service Fund budget of $117,192 ongoing, in addition to budgeted inflationary growth to maintain the current service level within the FPS Department.
+FY27-28 adjustments	FTE	FY27 amount	FY28 amount	Type
+Budgeted position adjustments	-2	
+-$312,240
+	-$321,987	Ongoing
+Reduction in the Finance & Property Services personnel budget.
+Budgeted position adjustments
+	4	$429,432	$450,065	Ongoing
+Adding four new positions to the Property Services Division, 2 Custodians, 1 Plumber, and 1 Engineer to provide the additional operations and maintenance staffing needed to support new and renovated City spaces.
+
+Budgeted positions
+
+The total budgeted FTE count for Finance and Property Services reflects an increase of 1 FTE in the 2027-28 Mayor's Recommended Budget.
+
+########## Fire (1112133)
+DESC: Fire | Fire | The Fire Department protects lives, property, and the environment of our community and the region we serve.
+TOTALS: ['$90,419,359\t$100,403,947\t$95,745,724\t$110,159,459\t$114,158,173']
+2027-28 budget changes
+General Fund adjustments
+The 2027-28 Mayor's Recommended Budget includes an increase to the General Fund budget of $4,552,373 ongoing, in addition to budgeted inflationary growth to maintain the Current Service Level within the Fire Department.
+FY27-28 adjustments	FTE	FY27 amount	FY28 amount	Type
+Sworn Firefighters	3.75	
+$454,373
+$484,705
+	Ongoing
+Increase in Fire Department personnel budget.
+Overtime	-	$3,400,000	$3,400,000	Ongoing
+Increase in Fire Department overtime budget.
+Non-personnel budget adjustment	-	$698,000	$698,000	Ongoing
+Increase in various operating costs, including utilities, equipment, IT services, and training.
+Special Revenue adjustments
+The 2027-28 Mayor's Recommended Budget includes an increase to the Special Revenue Fund budget of $1,363,120 ongoing within the Fire Department.
+FY27-28 adjustments	FTE	FY27 amount	FY28 amount	Type
+Sworn Firefighters	11.25	
+$1,363,120
+$1,454,116
+	Ongoing
+Increase in Fire Department personnel budget using SAFER Grant funds.
+
+Budgeted positions
+
+The total budgeted FTE count for the Fire Department reflects an increase of 15 FTE in the 2027-28 Mayor's Recommended Budget.
+
+########## Health (1114103)
+DESC: Health | Health | We protect the environment, prevent disease and injury, and promote healthy behaviors. We seek to create a city that is a healthy place to live, work, and play.
+TOTALS: ['$51,231,289\t$49,345,876\t$50,516,063\t$45,381,047\t$44,745,128']
+2027-28 budget changes
+General Fund adjustments
+The 2027-28 Mayor's Recommended Budget includes a reduction to the General Fund budget of $4,743,209 ongoing, in addition to the budgeted inflationary growth to maintain the Current Service Level within the Health Department. 
+FY27-28 adjustments	FTE	FY27 amount	FY28 amount	Type
+Budgeted position adjustment	-7.25	-$1,086,070	-$1,154,347	Ongoing
+Reduction to the Health Department's personnel budget.
+Contractual Services
+	-	
+-$3,657,139
+-$3,657,139
+	Ongoing
+Reduction to the Health Department, Climate Legacy Initiatives/Sustainability Division contractual services and operational services budget. 
+Special Revenue adjustments
+The 2027-28 Mayor's Recommended Budget includes a reduction to the Special Revenue Fund budget of $309,585 ongoing and an increase of $1,370,000 one-time, in addition to the budgeted inflationary growth to maintain the current service level within the Health Department. 
+FY27-28 adjustments	FTE	FY27 amount	FY28 amount	Type
+Budgeted position adjustment	-1.75	-$223,479	-$241,277	Ongoing
+Reduction to the Health Department's personnel budget.
+Lead and Healthy Homes 	-	
+-$86,106
+-$86,106
+	Ongoing
+Reduction of the CDBG investment in the overall Lead and Healthy Homes program. 
+Opioid Response program
+	-	
+$1,370,000
+$1,370,000
+	One-time
+Increased funding from the Opioid Settlement Fund to continue opioid prevention and response programming.
+
+Budgeted positions
+
+The total budgeted FTE count for the Health Department reflects a net decrease of 4 FTE in the 2027-28 Mayor's Recommended Budget.
+
+########## Human Resources (1113371)
+DESC: Human Resources | Human Resources | We strive to attract, engage and retain the best workforce to serve our community. Our mission is to attract and engage the best workforce to serve our community.
+TOTALS: ['$16,309,663\t$13,112,621\t$12,574,873\t$11,920,895\t$12,400,789']
+2027-28 budget changes
+General Fund adjustments
+The 2027-28 Mayor's Recommended Budget includes a reduction to the General Fund budget of $898,679 ongoing, in addition to the budgeted inflationary growth to maintain the Current Service Level within Human Resources. The 2027-28 Mayor's Recommended Budget also includes a reduction to the General Fund budget of $480,000 ongoing, in addition to the budgeted inflationary growth to maintain the Current Service Level within REIB.
+FY27-28 adjustments	FTE	FY27 amount	FY28 amount	Type
+Budgeted position adjustment (HR)	-6	-$898,679 	-$1,072,783 	Ongoing
+Reduction to the Human Resources personnel budget.
+Budgeted position adjustment (REIB)	-3	-$480,336 	-$501,751	Ongoing
+Reduction to the REIB personnel budget. 
+Transfers
+The 2027-28 Mayor's Recommended Budget includes an increase to the General Fund budget of $672,242 for transfers.
+Transfers	Transferring department	Receiving department	FY27 amount	Type
+Personnel budget	REIB	Human Resources	$363,156	Ongoing
+Operational budget	REIB	Human Resources	$309,086	Ongoing
+
+Budgeted positions
+
+The total budgeted FTE count for Human Resources reflects a net decrease of 6 FTE and the total budgeted FTE count for REIB reflects a net decrease of 3 FTE in the 2027-2028 Mayor’s Recommended Budget.
+
+########## Information Technology (1112496)
+DESC: Information Technology | Information Technology | We support City departments and residents by providing technology services and solutions that help meet City needs, address challenges, create opportunities, and advance the City's goals. We deliver:
+TOTALS: ['$56,081,784\t$47,243,972\t$48,211,994\t$50,286,703\t$50,717,291']
+2027-28 budget changes
+The 2027-28 Mayor's Recommended Budget includes budgeted inflationary growth to maintain the Current Service Level within the Information Technology Department.
+
+Budgeted positions
+
+The total budgeted FTE count for Information Technology is unchanged in the 2027-28 Mayor's Recommended Budget. All details provided in this section are for informational purposes only and are subject to change. Temporary and capital funded positions are excluded.
+
+Position summary
+Category	FY 2025 Budgeted	FY 2026 Budgeted	FY 2027 Budgeted	FY 2028 Budgeted
+Information Technolo
+
+########## Intergovernmental Relations (1112489)
+DESC: Intergovernmental Relations | Intergovernmental Relations | Intergovernmental Relations acts as a liaison between the City and state and federal agencies.
+TOTALS: ['$1,354,869\t$1,466,422\t$1,517,647\t$1,473,323\t$1,531,928']
+2027-28 budget changes
+General Fund adjustments
+The 2027-28 Mayor's Recommended Budget includes a reduction to the General Fund budget of $101,596 ongoing, in addition to the budgeted inflationary growth to maintain the Current Service Level within the IGR Department. 
+FY27-28 adjustments 	FTE	FY27 amount	FY28 amount	Type
+Budgeted position adjustment	-1	-$113,855 	-$121,170	Ongoing
+Reduction to the IGR personnel budget. 
+Professional services	-	 $12,259	$27,259	Ongoing
+Increase to the professional services budget for organization membership dues. 
+
+Budgeted positions
+
+The total budgeted FTE count for Intergovernmental Relations reflects a decrease of 1 FTE in the 2027-28 Mayor's Recommended Budget.
+
+########## Mayor's Office (1112509)
+DESC: Mayor's Office | Mayor's Office | The Mayor’s Office works to improve the daily lives of residents and make Minneapolis a vibrant and safe city that creates opportunities for those who traditionally have not been included in decision-making. Its daily mission is centered around improving community safety and police relations, creating more affordable housing, bolstering climate action, and growing the economy through inclusion.
+TOTALS: []
+2027-28 budget changes
+General Fund adjustments
+The 2027-28 Mayor's Recommended Budget includes a reduction to the General Fund budget of $129,333 ongoing, in addition to the budgeted inflationary growth to maintain the Current Service Level within the Mayor's Office. 
+FY27-28 adjustments 	FTE	FY27 amount	FY28 amount	Type
+Budgeted position adjustment	-1	-$129,333	-$135,724	Ongoing
+Reduction to the Mayor's Office personnel budget.
+
+Budgeted positions
+
+The total budgeted FTE count for the Mayor's Office reflects a decrease of 1 FTE in the 2027-2028 Mayor’s Recommended Budget.
+
+########## Neighborhood & Community Relations (1112490)
+DESC: Neighborhood & Community Relations | Neighborhood & Community Relations | NCR connects the community to the City and the City to the community.
+TOTALS: []
+NO CHANGES SECTION FOUND, len=1258
+Neighborhood & Community Relations
+
+Departments summary
+Neighborhood & Community Relations
+Neighborhood & Community Relations
+
+NCR connects the community to the City and the City to the community.
+
+Residents should:
+
+Be informed and connected to their community
+Feel represented in City government
+
+When this happens, they have the power to influence decisions that impact their lives.
+
+To do this we:
+
+Engage underrepresented communities
+Support neighborhood groups
+Make sure City services are accessible for people with disabilities
+Make sure City services are available in many languages
+Lead the City's work on immigrant and refugee affairs
+Proposed organizational changes
+
+The 2027-28 Mayor’s Recommended Budget includes proposed organizational changes intended to improve service delivery, stre
+
+########## Neighborhood Safety (1105872)
+DESC: Neighborhood Safety | Neighborhood Safety | We use public health approaches to help reduce the impact of violence on our communities.
+TOTALS: []
+2027-28 budget changes
+General Fund adjustments
+The 2027-28 Mayor's Recommended Budget includes a reduction to the General Fund budget of $728,015 ongoing, in addition to budgeted inflationary growth to maintain the Current Service Level within the Neighborhood Safety Department.
+FY27-28 adjustments	FTE	FY27 amount	FY28 amount	Type
+Budgeted position adjustments 	-2	-$308,589	-$334,550	Ongoing
+Reduction to the Neighborhood Safety personnel budget.
+Contractual services 	-	-$2,696,120	-$2,696,120	Ongoing
+Reduction in contract spending for the Violence Interrupters and Violence Prevention Services programs.
+Community Safety Ambassadors	23	$2,276,694	$2,446,677	Ongoing
+Increase in the Neighborhood Safety personnel budget to bring the Community Safety Ambassadors program in-house and continue the program ongoing.
+Special Revenue adjustments
+The 2027-28 Mayor's Recommended Budget includes a decrease to the Special Revenue Fund budget of $100,000 ongoing within the Neighborhood Safety Department.
+FY27-28 adjustments	FTE	FY27 amount	FY28 amount	Type
+Curfew Truancy program	-	-$100,000	-$100,000	Ongoing
+Reduction in CDBG fund budget, due to completion of the Curfew Truancy program.
+
+Budgeted positions
+
+The total budgeted FTE Count for Neighborhood Safety reflects an increase of 21 FTE in the 2027-28 Mayor's Recommended Budget.
+
+########## Office of City Attorney (1112181)
+DESC: Office of City Attorney | Office of City Attorney | The City Attorney Office staff: 
+TOTALS: ['$22,045,629\t$23,543,181\t$22,900,537\t$24,512,480\t$25,636,922']
+2027-28 budget changes
+General Fund adjustments
+The 2027-28 Mayor's Recommended Budget includes a reduction to the General Fund budget of $149,704 ongoing, in addition to budgeted inflationary growth to maintain the Current Service Level within the Office of City Attorney.
+FY27-28 adjustments	FTE	FY27 amount	FY28 amount	Type
+Budgeted position adjustment 
+	-1	-$139,118	-$143,843	Ongoing
+Reduction to the Office of City Attorney personnel budget.
+Non-personnel reduction	-	-$10,586	-$10,586	Ongoing
+Reduction in contractual services for training expenses.
+Special Revenue adjustments
+The 2027-28 Mayor's Recommended Budget includes an increase to the Special Revenue Fund budget of $20,000 ongoing within the Office of City Attorney.
+FY27-28 adjustments	FTE	FY27 amount	FY28 amount	Type
+Traffic Safety Cameras Pilot	-	$20,000	$20,000	Ongoing
+Funding to support the Traffic Safety Pilot launched in 2025.
+Select expenses related to meeting compliance with the MDHR settlement agreement will be centrally funded beginning in 2027. Budget supporting select settlement agreement contracts can be found in the 2027-28 budget changes section on the Finance & Property Services page. This budget will support select contracts managed by the Office of City Attorney and Police Department, among others.
+
+Budgeted positions
+
+The total budgeted FTE count for the Office of City Attorney reflects a reduction of 2 FTE in the 2027-28 Mayor's Recommended Budget.
+
+########## Office of City Auditor (1111091)
+DESC: Office of City Auditor | Office of City Auditor | We strengthen public trust in City government by delivering independent, objective, and risk-informed oversight, assurance, and advisory services.
+TOTALS: []
+2027-28 budget changes
+General Fund adjustments
+The 2027-28 Mayor's Recommended Budget includes a reduction to the General Fund budget of $385,918 ongoing, in addition to the budgeted inflationary growth to maintain the Current Service Level within the Office of City Auditor. 
+FY27-28 adjustments 	FTE	FY27 amount	FY28 amount	Type
+Budgeted position adjustment	-2	-$285,918	-$300,791	Ongoing
+Reduction in the Office of City Auditor personnel budget. 
+Contractual services	-	-$100,000	-$100,000	Ongoing
+Reduction in the Office of City Auditor contractual services budget, including training. 
+
+Budgeted positions
+
+The total budgeted FTE count for Office of City Auditor reflects a net decrease of 2 FTE in the 2027-2028 Mayor’s Recommended Budget.
+
+########## Office of City Clerk (1111489)
+DESC: Office of City Clerk | Office of City Clerk | We serve as the official record-keeping agency of the City government.
+TOTALS: ['$16,505,856\t$15,014,499\t$19,945,668\t$14,807,641\t$21,669,079']
+2027-28 budget changes
+General Fund adjustments
+The 2027-28 Mayor's Recommended Budget includes a reduction to the General Fund budget of $1,128,710 ongoing, and an increase of $1,005,862 one-time in addition to the budgeted inflationary growth to maintain the Current Service Level within the Office of City Clerk. 
+FY27-28 adjustments	FTE	FY27 amount	FY28 amount	Type
+Budgeted position adjustment	-6	-$791,025	-$836,681	Ongoing
+Reduction to the Office of City Clerk's personnel budget. 
+Contractual services	-	-$337,685	-$337,685	Ongoing
+Reduction to the Office of City Clerk's contractual services budget. 
+Elections & Voter Services 	-	$1,005,862	$7,333,680	One-time
+Increase the Elections & Voter Services Division's contractual services and operating costs budget in preparation for the 2028 Presidential Election. 
+
+Budgeted positions
+
+The total budgeted FTE count for Office of City Clerk reflects a decrease of 7 FTE in the 2027-2028 Mayor’s Recommended Budget.
+
+########## Office of Community Safety Administration (1112439)
+DESC: Office of Community Safety Administration | Office of Community Safety (OCS) Administration | The Office of Community Safety is integrating the City departments responsible for safety to improve communication and align response activities.
+TOTALS: ['$2,208,988\t$3,635,709\t$2,123,560\t$2,038,992\t$2,127,932']
+2027-28 budget changes
+General Fund adjustments
+The 2027-28 Mayor's Recommended Budget includes a reduction to the General Fund budget of $203,109 ongoing, in addition to the budgeted inflationary growth to maintain the Current Service Level within the Office of Community Safety Administration.
+FY27-28 adjustments 	FTE	FY27 amount	FY28 amount	Type
+Budgeted position adjustment	-1	-$203,109	-$209,582	Ongoing
+Reduction in the Office of Community Safety Administration personnel budget.
+Select expenses related to meeting compliance with the MDHR settlement agreement will be centrally funded beginning in 2027. Budget supporting select settlement agreement contracts can be found in the 2027-28 budget changes section on the Finance & Property Services page. This budget will support select contracts managed by the Office of City Attorney and Police Department, among others.
+
+Budgeted positions
+
+The total budgeted FTE count for Office of Community Safety Administration reflects a decrease of 1 FTE in the 2027-28 Mayor's Recommended Budget.
+
+########## Office of Public Service Administration (1111488)
+DESC: Office of Public Service Administration | Office of Public Service (OPS) Administration | We ensure that people have access to the information they need and can connect with the City.
+TOTALS: ['$5,211,176\t$4,423,986\t$4,446,714\t$3,984,195\t$4,170,274']
+2027-28 budget changes
+General Fund adjustments
+The 2027-28 Mayor's Recommended Budget includes a reduction to the General Fund budget of $277,517 ongoing, in addition to the budgeted inflationary growth to maintain the Current Service Level within the Office of Public Service Administration. The 2027-28 Mayor's Recommended Budget also includes a reduction to the General Fund budget of $311,957 ongoing, in addition to the budgeted inflationary growth to maintain the Current Service Level within PMI. 
+FY27-28 adjustments 	FTE	FY27 amount	FY28 amount	Type
+Budgeted position adjustment 	-2	-$277,517	-$291,717	Ongoing
+Reduction to OPS Administration's personnel budget.
+Budgeted position adjustment 	-2	-$167,069	-$178,452	Ongoing
+Reduction to PMI's personnel budget.
+Contractual services	-	-$144,888	-$144,888	Ongoing
+Reduction to PMI's contractual services budget. 
+Transfers
+The 2027-28 Mayor's Recommended Budget includes an increase to the General Fund budget of $1,429,805 for transfers.
+Transfers	Transferring department	Receiving department	FY27 amount	Type
+Personnel budget	PMI	OPS Admin	$1,160,958	Ongoing
+Operational budget	PMI	OPS Admin	$268,847	Ongoing
+
+Budgeted positions
+
+The total budgeted FTE count for the Office of Public Service Administration reflects a decrease of 4 FTE in the 2027-28 Mayor's Recommended Budget.
+
+########## Performance Management and Innovation (1110357)
+DESC: Performance Management and Innovation | Performance Management & Innovation | Performance Management & Innovation (PMI) partners with City departments to make services more responsive and equitable. 
+TOTALS: []
+NO CHANGES SECTION FOUND, len=1341
+Performance Management and Innovation
+
+Departments summary
+Performance Management and Innovation
+Performance Management & Innovation
+
+Performance Management & Innovation (PMI) partners with City departments to make services more responsive and equitable. 
+
+Our approach is to:
+
+Engage with communities to learn what matters most
+Lead efforts that improve city programs and policies
+Use data to find opportunities and enhance city services
+
+We help create innovative and inclusive ideas that lead to better outcomes for you.
+
+Our approach is to: 
+
+Provide better and more equitable city services
+Make sure your input shapes decisions
+Keep you updated on progress through dashboards and reports
+Test new programs before expanding them
+Proposed organizational changes
+
+The 2027-28 Mayor’s Recommended Bu
+
+########## Police (1112483)
+DESC: Police | Police | We respond to calls for service and enforce the law. We in the Minneapolis Police Department gain our authority from the community. We recognize that public safety is not just the absence of crime but the presence of justice.
+TOTALS: ['$222,737,702\t$253,280,220\t$229,262,098\t$249,564,621\t$258,752,335']
+2027-28 budget changes
+General Fund adjustments
+The 2027-28 Mayor's Recommended Budget includes an increase to the General Fund budget of $18,432,470 ongoing, in addition to budgeted inflationary growth to maintain the Current Service Level within the Police Department.
+FY27-28 adjustments	FTE	FY27 amount	FY28 amount	Type
+Budgeted position adjustment
+	-17	-$2,102,708	-$2,230,664	Ongoing
+Reduction to the Police Department personnel budget.
+Cadet and Community Service Officers	40	$4,335,178	$4,495,720	Ongoing
+Increase in Police budget for hiring of Cadets and Community Service Officers and tuition and uniform expenses.
+Overtime	-	$13,100,000	$13,100,000	Ongoing
+Increase in Police overtime budget.
+Professional services
+	-	$3,100,000	$3,100,000	Ongoing
+Increases in Police contracts budget for various operational needs, including Hennepin County Jail, Minnesota Highway Patrol, training, technology, software, building maintenance, and other contracted obligations.
+Select expenses related to meeting compliance with the MDHR settlement agreement will be centrally funded beginning in 2027. Budget supporting select settlement agreement contracts can be found in the 2027-28 budget changes section on the Finance & Property Services page. This budget will support select contracts managed by the Office of City Attorney and Police Department, among others.
+
+Budgeted positions
+
+The total budgeted FTE count for the Police Department reflects an increase of 22 FTE in the 2027-28 Mayor's Recommended Budget.
+
+########## Public Works (1112485)
+DESC: Public Works | Public Works | We build, operate and maintain the public infrastructure and provide services to the public in Minneapolis. We delivers projects, programs, and services that make our communities better. Our services include planning, design, construction, and operations of City:
+TOTALS: ['$438,952,505\t$465,496,100\t$487,304,126\t$516,487,152\t$530,796,825']
+2027-28 budget changes
+General Fund adjustments
+The 2027-28 Mayor's Recommended Budget includes a reduction to the General Fund budget of $1,056,843 ongoing, in addition to the budgeted inflationary growth to maintain the Current Service Level within the Public Works Department. 
+FY27-28 adjustments	FTE	FY27 amount	FY28 amount	Type
+Budgeted position adjustment	-4.75	
+-$595,089
+	-$614,430	Ongoing
+Reduction to Public Works personnel budget.
+Convert FTEs to Capital	-0.60	-$116,310	-$120,081	Ongoing
+Convert staff funding allocation from General Fund to the capital program.
+Voluntary seasonal snow & ice layoff pilot	-1.69	-$195,444	-$201,967	Ongoing
+Seasonally place 13 Public Works Service Workers on reserve from Thanksgiving through March 31 to align staffing with operational needs.
+Downtown Improvement District (DID) partnership 	-	-$50,000	-$50,000	Ongoing
+Reduce the annual ongoing contribution to the DID public safety partnership.
+Urban Works Contract Reduction	-	-$100,000	-$100,000	Ongoing
+Reduce consultant support from Urban Works for City-managed Special Service Districts.
+Special Revenue Fund adjustments
+The 2027-28 Mayor's Recommended Budget includes an addition to the Special Revenue Fund of $601,865 ongoing.
+FY27-28 adjustments	FTE	FY27 amount	FY28 amount	Type
+Traffic Safety Cameras Pilot	-	$601,865	$601,865	One-time
+This funding is to support the Traffic Safety Pilot launched in 2025.
+
+Budgeted positions
+
+The total budgeted FTE count for Public Works reflects a decrease of 3.
+
+########## Racial Equity, Inclusion and Belonging (1107714)
+DESC: Racial Equity, Inclusion and Belonging | Racial Equity, Inclusion and Belonging  | We move racial equity from intention to everyday practice. We provide the tools systems, guidance, and accountability to change how government operates. Our city has a progressive reputation. Still, we are coping with the legacy of discrimination.
+TOTALS: []
+NO CHANGES SECTION FOUND, len=1548
+Racial Equity, Inclusion and Belonging
+
+Departments summary
+Racial Equity, Inclusion and Belonging
+Racial Equity, Inclusion and Belonging 
+
+We move racial equity from intention to everyday practice. We provide the tools systems, guidance, and accountability to change how government operates. Our city has a progressive reputation. Still, we are coping with the legacy of discrimination.
+
+That is why Racial Equity, Inclusion and Belonging (REIB) values:
+
+Equality
+
+Democracy
+
+Security
+
+Social mobility
+
+Shared responsibility
+
+The chance for redemption
+
+ 
+
+Proposed organizational changes
+
+The 2027-28 Mayor's Recommended Budget includes proposed organizational changes intended to improve service delivery, strengthen coordination across related functions, eliminate administrative duplication, and 
+
+########## Regulatory Services (1109020)
+DESC: Regulatory Services | Regulatory Services | How we help:
+TOTALS: ['$29,965,997\t$30,208,905\t$31,682,856\t$35,106,477\t$36,561,513']
+2027-28 budget changes
+General Fund adjustments
+The 2027-28 Mayor's Recommended Budget includes a reduction to the General Fund budget of $639,083 ongoing, in addition to budgeted inflationary growth to maintain the Current Service Level within the Regulatory Services Department.
+FY27-28 adjustments	FTE	FY27 amount	FY28 amount	Type
+Budgeted position adjustment
+	-8	-$1,047,083	-$1,084,942	Ongoing
+Reduction in the Regulatory Services personnel budget.
+Overtime and On-call	-	$278,000	$278,00	Ongoing
+Increased ongoing funding for parking and on-call expenses across Regulatory Services' divisions. 
+Hawthorne Parking and custodial expenses	-	$130,000	$130,000	Ongoing
+Increased ongoing funding for parking and custodial expenses at the Hawthorne Ramp for Inspection Services. 
+Special Revenue adjustments
+The 2027-28 Mayor's Recommended Budget includes a reduction to the Special Revenue budget of $130,116 ongoing and an increase of $458,135 one-time within the Regulatory Services Department.
+FY27-28 adjustments	FTE	FY27 amount	FY28 amount	Type
+Budgeted position adjustment
+	-1	-$130,116	-$134,377	Ongoing
+Reduction in the Regulatory Services personnel budget for one CDBG funded FTE. 
+Traffic Safety Cameras Pilot	-	$458,135	$458,135	One-time
+This funding is to support the Traffic Safety Pilot launched in 2025. 
+
+Budgeted positions
+
+The total budgeted FTE count for Regulatory Services reflects a net decrease of 9 FTE in the 2027-28 Mayor's Recommended Budget.

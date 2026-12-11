@@ -1,0 +1,834 @@
+CIP - 2027 to 2032 recommended plan by funding source
+
+Capital Improvement Plan (CIP)
+CIP - 2027 to 2032 recommended plan by funding source
+2027-2032 Mayor Recommended Capital Improvement Plan
+FY27 - FY32 Total Funding Recommended by Source
+Interactive chart
+Bar chart with 24 data series.
+The chart has 1 X axis displaying categories.
+The chart has 1 Y axis displaying values. Data ranges from 8000000 to 359474500.
+$359M​$359M
+$337M​$337M
+$294M​$294M
+$253M​$253M
+$270M​$270M
+$246M​$246M
+2027
+2028
+2029
+2030
+2031
+2032
+0
+$100M
+$200M
+$300M
+$400M
+End of interactive chart.
+Funding by Source Totals (all years)
+County Grants
+$14,566,500
+0.83%
+Enterprise Bonds Issued
+$535,750,000
+30.43%
+Federal Grantor Agencies
+$79,944,000
+4.54%
+General Property Taxes
+$13,080,000
+0.74%
+Levy Funded Debt
+$530,500,032
+30.13%
+Metro Sales Tax Funds - Active Transportation
+$0
+0.00%
+MN Depart of Transportation
+$203,000
+0.01%
+MN Department of Natural Resources Grant
+$210,000
+0.01%
+MN Department of Transportation
+$3,657,000
+0.21%
+Municipal State Aid
+$67,658,000
+3.84%
+Other Local Governments
+$8,600,000
+0.49%
+Other Services Provided
+$48,600,000
+2.76%
+Parking Revenue
+$36,000,000
+2.04%
+Sanitary Revenue
+$30,000,000
+1.70%
+Special Assessments
+$92,366,000
+5.25%
+Stormwater Revenue
+$53,750,000
+3.05%
+Transfer from City General
+$122,244,000
+6.94%
+Transfer From Other Debt Service Funds
+$4,843,000
+0.28%
+Transfer From Storm Sewer
+$10,193,000
+0.58%
+Transportation Advancement Account
+$5,000,000
+0.28%
+Us Dept of Transportation
+$29,000,000
+1.65%
+Use of Fund Balance
+$0
+0.00%
+Value Capture
+$24,538,000
+1.39%
+Water Revenue
+$50,000,000
+2.84%
+FY27 - FY32 Total Funding Recommended by Department
+Interactive chart
+Bar chart with 11 data series.
+The chart has 1 X axis displaying categories.
+The chart has 1 Y axis displaying values. Data ranges from 12760000 to 359474500.
+$359M​$359M
+$337M​$337M
+$294M​$294M
+$253M​$253M
+$270M​$270M
+$246M​$246M
+2027
+2028
+2029
+2030
+2031
+2032
+0
+$100M
+$200M
+$300M
+$400M
+End of interactive chart.
+Funding by Department Totals (all years)
+Arts & Cultural Affairs
+$7,989,194
+0.45%
+Bridges
+$44,980,000
+2.55%
+Drinking Water Infrastructure
+$236,600,000
+13.44%
+Fleet Services
+$4,843,000
+0.28%
+Municipal Building Commission
+$9,025,000
+0.51%
+Park Board
+$105,910,000
+6.02%
+Property Services Capital
+$67,464,000
+3.83%
+Public Works
+$693,928,338
+39.41%
+Surface Water and Sewer
+$465,500,000
+26.44%
+Traffic & Parking Services
+$36,000,000
+2.04%
+Traffic Control & Street Lighting
+$88,463,000
+5.02%
+Arts & Cultural Affairs
+Project No. / Category
+	
+FY2027
+	
+FY2028
+	
+FY2029
+	
+FY2030
+	
+FY2031
+	
+FY2032
+	Total
+
+ART01
+ART01 - Art in Public Places
+	$1,225,000	$1,075,000	$1,125,000	$1,153,125	$1,187,719	$1,223,350	$6,989,194
+
+ART02
+ART02 - Upper Harbor Art
+	$500,000	$500,000	$0	$0	$0	$0	$1,000,000
+Total Arts & Cultural Affairs	$1,725,000	$1,575,000	$1,125,000	$1,153,125	$1,187,719	$1,223,350	$7,989,194
+Bridges
+Project No. / Category
+	
+FY2027
+	
+FY2028
+	
+FY2029
+	
+FY2030
+	
+FY2031
+	
+FY2032
+	Total
+
+BR101
+BR101 - Major Bridges Repair and Rehabilitation
+	$600,000	$700,000	$800,000	$840,000	$890,000	$940,000	$4,770,000
+
+BR134
+BR134 - Bridge 9 Program
+	$5,620,000	$0	$0	$0	$0	$0	$5,620,000
+
+BR138
+BR138 - 18th Ave S Bridge Over the Midtown Greenway
+	$14,075,000	$0	$0	$0	$0	$0	$14,075,000
+
+BR139
+BR139 - Grand Ave S Bridge Over the Midtown Greenway
+	$13,715,000	$0	$0	$0	$0	$0	$13,715,000
+
+BR140
+BR140 - Stevens Ave over Minnehaha Creek
+	$0	$0	$0	$1,500,000	$0	$0	$1,500,000
+
+BR141
+BR141 - Plymouth Ave over the Mississippi River
+	$0	$0	$0	$0	$5,300,000	$0	$5,300,000
+Total Bridges	$34,010,000	$700,000	$800,000	$2,340,000	$6,190,000	$940,000	$44,980,000
+Drinking Water Infrastructure
+Project No. / Category
+	
+FY2027
+	
+FY2028
+	
+FY2029
+	
+FY2030
+	
+FY2031
+	
+FY2032
+	Total
+
+WTR12
+WTR12 - Water Distribution Improvements
+	$16,000,000	$16,000,000	$16,000,000	$16,000,000	$16,000,000	$16,000,000	$96,000,000
+
+WTR23
+WTR23 - Treatment Infrastructure Improvements
+	$3,000,000	$3,000,000	$3,000,000	$3,000,000	$3,000,000	$3,000,000	$18,000,000
+
+WTR27
+WTR27 - Automated Meter Reading Technology
+	$1,900,000	$0	$0	$0	$0	$0	$1,900,000
+
+WTR29
+WTR29 -Columbia Heights Campus Upgrades
+	$0	$1,100,000	$2,800,000	$8,000,000	$6,000,000	$0	$17,900,000
+
+WTR31
+WTR31 - Electrical Service Rehabilitation
+	$1,000,000	$0	$0	$0	$0	$0	$1,000,000
+
+WTR32
+WTR32 - Softening Plant Chemical System Improvements
+	$13,500,000	$1,500,000	$500,000	$0	$0	$0	$15,500,000
+
+WTR34
+WTR34 - Fridley Facilities and Campus Improvements
+	$4,300,000	$3,500,000	$0	$0	$0	$0	$7,800,000
+
+WTR35
+WTR35 - Renewable Energy at Water Treatment Campuses
+	$2,000,000	$0	$0	$0	$0	$0	$2,000,000
+
+WTR37
+WTR37 - Northeast High Service Pump Station
+	$5,500,000	$500,000	$0	$0	$0	$0	$6,000,000
+
+WTR40
+WTR40 - Transmission Mains
+	$1,000,000	$5,600,000	$5,000,000	$4,400,000	$4,200,000	$1,000,000	$21,200,000
+
+WTR41
+WTR41 - Bridge Mains
+	$700,000	$1,000,000	$1,000,000	$1,000,000	$1,000,000	$1,000,000	$5,700,000
+
+WTR42
+WTR42 - Advanced Treatment
+	$0	$0	$1,000,000	$0	$10,000,000	$10,000,000	$21,000,000
+
+WTR43
+WTR43 - Water Distribution Facility
+	$0	$5,000,000	$5,000,000	$0	$0	$0	$10,000,000
+
+WTR44
+WTR44 Prospect Park Booster Pump Station
+	$100,000	$500,000	$0	$0	$0	$0	$600,000
+
+WTR9R
+WTR9R - Reimbursable Watermain Projects
+	$2,000,000	$2,000,000	$2,000,000	$2,000,000	$2,000,000	$2,000,000	$12,000,000
+Total Drinking Water Infrastructure	$51,000,000	$39,700,000	$36,300,000	$34,400,000	$42,200,000	$33,000,000	$236,600,000
+Fleet Services
+Project No. / Category
+	
+FY2027
+	
+FY2028
+	
+FY2029
+	
+FY2030
+	
+FY2031
+	
+FY2032
+	Total
+
+FLT01
+FLT01 - Fuel and Charging Stations
+	$800,000	$735,000	$700,000	$700,000	$700,000	$250,000	$3,885,000
+
+FLT02
+FLT02 - Shop Equipment
+	$333,000	$207,000	$188,000	$170,000	$0	$60,000	$958,000
+Total Fleet Services	$1,133,000	$942,000	$888,000	$870,000	$700,000	$310,000	$4,843,000
+Municipal Building Commission
+Project No. / Category
+	
+FY2027
+	
+FY2028
+	
+FY2029
+	
+FY2030
+	
+FY2031
+	
+FY2032
+	Total
+
+MBC18
+MBC18 - Heat Exchangers and Pump Replacement
+	$75,000	$0	$0	$0	$0	$0	$75,000
+
+MBC19
+MBC19 - Electrical bus-ducts Replacement
+	$500,000	$1,000,000	$2,000,000	$0	$0	$0	$3,500,000
+
+MBC20
+MBC20 - 5th Street Sidewalk Reconstruction
+	$1,500,000	$1,500,000	$0	$0	$0	$0	$3,000,000
+
+MBC22
+MBC22 - Building Service Elevator
+	$0	$0	$0	$75,000	$0	$0	$75,000
+
+MBC23
+MBC23 - Steam System Equipment Replacement
+	$0	$75,000	$1,000,000	$500,000	$0	$0	$1,575,000
+
+MBC24
+MBC24 - Flooring Repairs
+	$0	$50,000	$750,000	$0	$0	$0	$800,000
+Total Municipal Building Commission	$2,075,000	$2,625,000	$3,750,000	$575,000	$0	$0	$9,025,000
+Park Board
+Project No. / Category
+	
+FY2027
+	
+FY2028
+	
+FY2029
+	
+FY2030
+	
+FY2031
+	
+FY2032
+	Total
+
+PRK02
+PRK02 - Playground and Site Improvements Program
+	$2,293,000	$1,305,000	$665,000	$1,930,000	$1,150,000	$0	$7,343,000
+
+PRK04
+PRK04 - Athletic Fields -Site Improvements Program
+	$520,000	$948,000	$0	$0	$0	$0	$1,468,000
+
+PRK38
+PRK38 - 40th Street Park Implementation
+	$0	$0	$1,091,000	$0	$0	$0	$1,091,000
+
+PRK45
+PRK45 - Logan Park Implementation
+	$1,389,000	$0	$0	$0	$0	$0	$1,389,000
+
+PRK46
+PRK46 - Lynnhurst Park Implementation
+	$736,000	$1,689,000	$0	$0	$0	$0	$2,425,000
+
+PRK52
+PRK52 - Stewart Field Park Implementation
+	$630,000	$0	$0	$0	$0	$0	$630,000
+
+PRK53
+PRK53 - Loring Park Implementation
+	$0	$1,866,000	$129,000	$0	$0	$0	$1,995,000
+
+PRK54
+PRK54 - Luxton Park Implementation
+	$0	$1,550,000	$0	$0	$0	$0	$1,550,000
+
+PRK55
+PRK55 - Hiawatha School Park Implementation
+	$0	$0	$0	$1,750,000	$0	$0	$1,750,000
+
+PRK56
+PRK56 - Kenny Park Implementation
+	$0	$0	$1,112,000	$998,000	$0	$0	$2,110,000
+
+PRK57
+PRK57 - Kenwood Park Implementation
+	$0	$0	$0	$2,256,000	$0	$0	$2,256,000
+
+PRK58
+PRK58 - Pershing Field Park Implementation
+	$0	$0	$2,075,000	$0	$0	$0	$2,075,000
+
+PRK59
+PRK59 - Webber Park Implementation
+	$0	$0	$2,065,000	$0	$0	$0	$2,065,000
+
+PRK60
+PRK60 - Armatage Park Implementation
+	$0	$0	$0	$2,388,000	$490,000	$0	$2,878,000
+
+PRK61
+PRK61 - Creekview Park Implementation
+	$0	$0	$0	$1,763,000	$0	$0	$1,763,000
+
+PRK62
+PRK62 - McRae Park Implementation
+	$0	$0	$2,068,000	$0	$0	$0	$2,068,000
+
+PRK63
+PRK63 - Brackett Park Implementation
+	$0	$0	$0	$0	$2,470,000	$0	$2,470,000
+
+PRK64
+PRK64 - Bryant Square Park Implementation
+	$0	$0	$0	$0	$1,925,000	$0	$1,925,000
+
+PRK65
+PRK65 - Windom Northeast Park Implementation
+	$0	$0	$0	$0	$2,450,000	$0	$2,450,000
+
+PRKCP
+PRKCP - Neighborhood Parks Capital Infrastructure
+	$5,758,000	$4,492,000	$3,012,000	$1,495,000	$4,289,000	$12,774,000	$31,820,000
+
+PRKDT
+PRKDT - Diseased Tree Removal
+	$500,000	$500,000	$500,000	$500,000	$500,000	$500,000	$3,000,000
+
+PRKRP
+PRKRP - Neighborhood Parks Rehabilitation Program
+	$4,493,000	$4,515,000	$4,715,000	$4,942,000	$5,362,000	$5,362,000	$29,389,000
+Total Park Board	$16,319,000	$16,865,000	$17,432,000	$18,022,000	$18,636,000	$18,636,000	$105,910,000
+Property Services Capital
+Project No. / Category
+	
+FY2027
+	
+FY2028
+	
+FY2029
+	
+FY2030
+	
+FY2031
+	
+FY2032
+	Total
+
+FIR15
+FIR15 - Fire Station Alerting Systems
+	$2,000,000	$1,000,000	$0	$0	$0	$0	$3,000,000
+
+MPD05
+MPD05 - North Minneapolis Community Safety Center
+	$416,000	$4,160,000	$0	$0	$0	$0	$4,576,000
+
+MPD07
+MPD07 - Police Facilities Improvements
+	$2,000,000	$2,000,000	$0	$0	$0	$0	$4,000,000
+
+PSD11
+PSD11 - Energy Conservation and Emissions Reduction Program
+	$1,000,000	$1,500,000	$2,000,000	$2,000,000	$2,000,000	$0	$8,500,000
+
+PSD15
+PSD15 - Traffic Maintenance Facility Improvement
+	$3,000,000	$0	$0	$0	$0	$0	$3,000,000
+
+PSD23
+PSD23 - Community Safety Training and Wellness
+	$387,500	$387,500	$8,725,000	$9,500,000	$0	$0	$19,000,000
+
+PSD26
+PSD26 - Security Improvements
+	$1,000,000	$1,000,000	$1,000,000	$1,000,000	$0	$0	$4,000,000
+
+PSD31
+PSD31 - South Minneapolis Community Safety Center
+	$3,000,000	$0	$0	$0	$0	$0	$3,000,000
+
+PSD32
+PSD32 - Minneapolis Democracy Center Project
+	$15,000,000	$3,388,000	$0	$0	$0	$0	$18,388,000
+Total Property Services Capital	$27,803,500	$13,435,500	$11,725,000	$12,500,000	$2,000,000	$0	$67,464,000
+Public Works
+Project No. / Category
+	
+FY2027
+	
+FY2028
+	
+FY2029
+	
+FY2030
+	
+FY2031
+	
+FY2032
+	Total
+
+BIK24
+BIK24 - Major Trail Maintenance
+	$240,000	$260,000	$280,000	$300,000	$320,000	$340,000	$1,740,000
+
+BIK28
+BIK28 - All Ages & Abilities Bikeway Implementation Program
+	$16,400,000	$250,000	$6,524,000	$7,600,000	$7,600,000	$7,600,000	$45,974,000
+
+BP001
+BP001 - Safe Routes to School Program
+	$2,100,000	$2,000,000	$2,000,000	$1,000,000	$1,000,000	$1,000,000	$9,100,000
+
+BP004
+BP004 - Pedestrian Safety Program
+	$3,148,000	$250,000	$4,007,000	$1,800,000	$1,800,000	$1,800,000	$12,805,000
+
+BP006
+BP006 - 18th Ave NE Trail Gap
+	$0	$0	$0	$870,000	$0	$0	$870,000
+
+BP007
+BP007 - Northside Greenway
+	$8,216,000	$5,523,000	$0	$0	$0	$0	$13,739,000
+
+BP008
+BP008 - Public Space Program
+	$0	$0	$0	$0	$250,000	$250,000	$500,000
+
+PV001
+PV001 - Parkway Paving Program
+	$2,950,000	$3,030,000	$3,120,000	$3,220,000	$3,310,000	$3,410,000	$19,040,000
+
+PV003
+PV003 - Street Renovation Program
+	$0	$8,500,000	$8,700,000	$9,000,000	$9,200,000	$9,500,000	$44,900,000
+
+PV056
+PV056 - Asphalt Pavement Resurfacing Program
+	$25,900,000	$20,000,000	$20,600,000	$20,736,375	$22,363,625	$22,500,000	$132,100,000
+
+PV059
+PV059 - Major Pavement Maintenance Program
+	$300,000	$400,000	$500,000	$530,000	$560,000	$590,000	$2,880,000
+
+PV063
+PV063 - Unpaved Alley Construction and Alley Renovation and Construction Program
+	$500,000	$750,000	$1,000,000	$1,050,000	$1,110,000	$1,170,000	$5,580,000
+
+PV074
+PV074 - CSAH and MnDOT Cooperative Projects
+	$12,653,000	$19,430,000	$17,660,000	$8,139,000	$1,000,000	$1,000,000	$59,882,000
+
+PV075
+PV075 - Development Infrastructure Program
+	$0	$500,000	$500,000	$500,000	$500,000	$500,000	$2,500,000
+
+PV104
+PV104 - ADA Ramp Replacement Program
+	$500,000	$530,000	$560,000	$590,000	$620,000	$660,000	$3,460,000
+
+PV108
+PV108 - Concrete Street Rehabilitation Program
+	$0	$2,870,000	$2,960,000	$4,060,000	$4,180,000	$4,310,000	$18,380,000
+
+PV123
+PV123 - Logan Park Industrial
+	$0	$4,860,000	$0	$0	$0	$0	$4,860,000
+
+PV131
+PV131 - Residential Neighborhood Reconstruction Program
+	$0	$5,250,000	$5,250,000	$5,250,000	$5,250,000	$3,210,338	$24,210,338
+
+PV140
+PV140 - 13th Ave NE
+	$0	$0	$0	$8,459,000	$0	$0	$8,459,000
+
+PV161
+PV161 - 3rd St S from 4th Ave South to Norm McGrew Pl
+	$0	$0	$0	$0	$18,324,000	$0	$18,324,000
+
+PV166
+PV166 - 2nd Street NE
+	$0	$0	$0	$0	$20,812,000	$0	$20,812,000
+
+PV167
+PV167 - Dowling Ave N (Humboldt Ave to Lyndale Ave)
+	$0	$0	$0	$0	$13,667,000	$0	$13,667,000
+
+PV174
+PV174 – 35th/36th Street E/W
+	$22,423,000	$18,771,000	$0	$0	$0	$0	$41,194,000
+
+PV177
+PV177 - 38th St E and Chicago Ave
+	$8,936,000	$0	$0	$0	$0	$0	$8,936,000
+
+PV179
+PV179 - 7th Street North
+	$0	$14,900,000	$0	$0	$0	$0	$14,900,000
+
+PV180
+PV180 - Loring Greenway
+	$0	$0	$0	$0	$500,000	$0	$500,000
+
+PV181
+PV181 - 18th Ave S and Little Earth
+	$0	$0	$0	$5,771,000	$0	$0	$5,771,000
+
+PV183
+PV183 - 1st Ave N
+	$0	$19,459,000	$8,900,000	$0	$0	$0	$28,359,000
+
+PV184
+PV184 – 7th Street S (Park Ave to 13th Ave S)
+	$0	$0	$16,177,000	$0	$0	$0	$16,177,000
+
+PV188
+PV188 - Dowling Ave (Thomas Ave N to Humboldt Ave N)
+	$0	$0	$0	$0	$0	$15,557,000	$15,557,000
+
+PV189
+PV189 - Downtown Transit Improvements
+	$0	$10,000,000	$10,000,000	$0	$0	$0	$20,000,000
+
+PV190
+PV190 - 3rd St S from Hennepin Ave to 4th Ave S
+	$0	$0	$0	$0	$0	$16,842,000	$16,842,000
+
+PV99G
+PV99G - Greening Program
+	$425,000	$0	$0	$0	$0	$0	$425,000
+
+PV99R
+PV99R - Reimbursable Paving Projects
+	$3,500,000	$3,500,000	$3,500,000	$3,500,000	$3,500,000	$3,500,000	$21,000,000
+
+SWK01
+SWK01 - Defective Hazardous Sidewalks Program
+	$2,580,000	$2,580,000	$2,580,000	$2,580,000	$2,580,000	$2,580,000	$15,480,000
+
+SWK02
+SWK02 - Sidewalk Gaps Program
+	$320,000	$340,000	$360,000	$380,000	$400,000	$420,000	$2,220,000
+
+VZ001
+VZ001 - Vision Zero Program
+	$500,000	$500,000	$500,000	$1,000,000	$1,000,000	$1,000,000	$4,500,000
+
+VZ002
+VZ002 - Vision Zero Projects - Safe Streets for All Grant Implementation
+	$6,095,000	$6,095,000	$6,095,000	$0	$0	$0	$18,285,000
+Total Public Works	$117,686,000	$150,548,000	$121,773,000	$86,335,375	$119,846,625	$97,739,338	$693,928,338
+Surface Water and Sewer
+Project No. / Category
+	
+FY2027
+	
+FY2028
+	
+FY2029
+	
+FY2030
+	
+FY2031
+	
+FY2032
+	Total
+
+SA001
+SA001 - Sanitary Tunnel & Sewer Rehab Program
+	$25,000,000	$20,000,000	$16,000,000	$36,000,000	$19,000,000	$30,000,000	$146,000,000
+
+SA036
+SA036 - Infiltration & Inflow Removal Program
+	$2,750,000	$3,000,000	$3,250,000	$3,500,000	$3,750,000	$4,000,000	$20,250,000
+
+SA99R
+SA99R - Reimbursable Sanitary Sewer Projects
+	$2,000,000	$2,000,000	$2,000,000	$2,000,000	$2,000,000	$2,000,000	$12,000,000
+
+SAPVR
+SAPVR - Sanitary Sewer Paving Project Program
+	$24,000,000	$28,000,000	$28,000,000	$5,000,000	$5,000,000	$5,000,000	$95,000,000
+
+SW004
+SW004 - Implementation of US EPA Storm Water Regs
+	$1,600,000	$1,600,000	$1,600,000	$2,150,000	$2,150,000	$2,150,000	$11,250,000
+
+SW005
+SW005 - Combined Sewer Overflow Improvements
+	$750,000	$750,000	$750,000	$750,000	$750,000	$750,000	$4,500,000
+
+SW011
+SW011 - Storm Drains and Tunnels Rehab Program
+	$13,500,000	$14,000,000	$11,500,000	$10,000,000	$5,500,000	$8,000,000	$62,500,000
+
+SW039
+SW039 - Flood Mitigation - Stormwater Alternatives
+	$8,000,000	$10,000,000	$8,000,000	$8,000,000	$8,000,000	$10,000,000	$52,000,000
+
+SW99R
+SW99R - Reimbursable Sewer & Storm Drain Projects
+	$2,000,000	$2,000,000	$2,000,000	$2,000,000	$2,000,000	$2,000,000	$12,000,000
+
+SWALY
+SWALY - Alley Storm Drain Rehabilitation Program
+	$3,000,000	$3,000,000	$3,500,000	$3,500,000	$3,500,000	$3,500,000	$20,000,000
+
+SWPVR
+SWPVR - Storm Sewer Paving Project Program
+	$5,000,000	$5,000,000	$5,000,000	$5,000,000	$5,000,000	$5,000,000	$30,000,000
+Total Surface Water and Sewer	$87,600,000	$89,350,000	$81,600,000	$77,900,000	$56,650,000	$72,400,000	$465,500,000
+Traffic & Parking Services
+Project No. / Category
+	
+FY2027
+	
+FY2028
+	
+FY2029
+	
+FY2030
+	
+FY2031
+	
+FY2032
+	Total
+
+PK004
+PK004 -Off-Street Systems
+	$6,000,000	$6,000,000	$6,000,000	$6,000,000	$6,000,000	$6,000,000	$36,000,000
+Total Traffic & Parking Services	$6,000,000	$6,000,000	$6,000,000	$6,000,000	$6,000,000	$6,000,000	$36,000,000
+Traffic Control & Street Lighting
+Project No. / Category
+	
+FY2027
+	
+FY2028
+	
+FY2029
+	
+FY2030
+	
+FY2031
+	
+FY2032
+	Total
+
+TR008
+TR008 - Parkway Street Light Replacement
+	$400,000	$400,000	$450,000	$450,000	$500,000	$500,000	$2,700,000
+
+TR010
+TR010 - Traffic Management Systems
+	$1,450,000	$1,850,000	$1,850,000	$1,850,000	$1,850,000	$1,850,000	$10,700,000
+
+TR011
+TR011 - City Street Light Renovation
+	$1,500,000	$1,500,000	$1,500,000	$1,600,000	$1,600,000	$1,600,000	$9,300,000
+
+TR021
+TR021 - Traffic Signals
+	$1,750,000	$1,750,000	$2,500,000	$2,500,000	$2,750,000	$2,750,000	$14,000,000
+
+TR022
+TR022 - Traffic Safety Improvements
+	$5,520,000	$6,520,000	$3,000,000	$4,260,000	$5,500,000	$5,500,000	$30,300,000
+
+TR024
+TR024 - Pedestrian Street Lighting Corridors
+	$1,200,000	$1,200,000	$1,300,000	$1,000,000	$2,000,000	$1,500,000	$8,200,000
+
+TR025
+TR025 - Sign Replacement Program
+	$1,000,000	$1,000,000	$1,000,000	$500,000	$1,500,000	$1,000,000	$6,000,000
+
+TR028
+TR028 - Traffic Calming Program
+	$703,000	$530,000	$560,000	$590,000	$620,000	$660,000	$3,663,000
+
+TR99R
+TR99R - Reimbursable Transportation Projects
+	$600,000	$600,000	$600,000	$600,000	$600,000	$600,000	$3,600,000
+Total Traffic Control & Street Lighting	$14,123,000	$15,350,000	$12,760,000	$13,350,000	$16,920,000	$15,960,000	$88,463,000
+Grand Total
+	
+FY2027
+	
+FY2028
+	
+FY2029
+	
+FY2030
+	
+FY2031
+	
+FY2032
+	Total
+Grand Total	$359,474,500	$337,090,500	$294,153,000	$253,445,500	$270,330,344	$246,208,688	$1,760,702,532
+Back to top

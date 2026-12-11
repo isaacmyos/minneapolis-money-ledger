@@ -1,0 +1,37 @@
+Schedule 14
+City of Minneapolis
+Demographic and Economic Statistics
+Last 10 Fiscal Years
+
+                                                                                                       Annual Average    Median
+                            Per Capita         Personal        Median                                  Unemployment     Household       School
+Year       Population (1)   Income (2)        Income (4)       Age (3)    Households (2)    Jobs (5)      Rate (6)      Income (2)   Enrollment (7)
+2016           413,645      $ 34,527       $ 14,281,920,915     32.0        179,807         324,620        3.4%         $ 56,255        35,597
+
+2017           422,326         38,131         16,103,712,706    32.4         176,416        327,355        3.2%            60,789       35,402
+
+2018           425,403         37,071         15,770,114,613    32.1         173,916        332,175        2.5%            58,993       34,572
+
+2019           435,885         38,808         16,915,825,080    32.2         176,974        339,242        2.6%            62,583       33,593
+
+2020           429,954         38,881         16,717,041,474    32.3         178,886        309,636        4.8%            66,068       32,023
+
+2021           435,105         43,925         19,111,987,125    33.5         182,419        314,809        2.5%            70,099       29,580
+
+2022           429,292         48,373         20,766,141,916    33.3         185,674        316,728        2.8%            76,332       28,437
+
+2023           432,388         50,605         21,880,994,740    33.3         188,944        322,933        2.3%            80,269       28,580
+
+2024           435,483         52,692         22,946,470,236    33.8         192,734        321,220        2.4%            80,846       29,115
+
+2025           432,603         NA                  NA            NA              NA         320,594        3.8%            NA           28,882
+
+Sources:
+
+(1) Population - 2020 US Census. 2012 - 2019 Metropolitan Council.
+(2) Per Capita Income - U.S. Census Bureau - American Community Survey Table DP03 - 1 Year Estimate
+(3) Median Age - U.S. Census Bureau - American Community Survey Table DP05 - 1 Year Estimate
+(4) Personal Income = Population x Per Capita Income
+(5) Jobs data from MN DEED/QCEW tables; 2024, latest available data
+(6) Annual Average Unemployment Rate - from MN DEED/LAUS tables
+(7) School Enrollment - Minneapolis Public Schools/Student Accounting Office

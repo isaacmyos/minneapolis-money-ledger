@@ -1,0 +1,22 @@
+Schedule 2: Revenues by fund and type
+
+Financial schedules
+Schedule 2: Revenues by fund and type
+Schedule 2: Revenues by fund and type 
+Revenues by type, all funds
+Category	FY 2024 Actual	FY 2025 Actual	FY 2026 Adopted Budget	FY 2027 Recommended Budget	FY 2028 Planned Budget
+Taxes	$526,474,119	$552,552,735	$617,570,107	$673,814,142	$719,985,922
+Licenses and Permits	$51,683,642	$41,834,944	$44,846,214	$44,674,850	$45,118,268
+Intergovernmental Revenues	$219,253,951	$259,015,521	$266,825,307	$224,531,835	$199,517,139
+Charges for Services and Sales	$672,590,363	$708,100,602	$729,413,398	$777,147,115	$814,375,116
+Fines and Forfeits	$5,975,340	$6,552,409	$7,894,019	$6,104,617	$6,750,614
+Bond Activity	$93,889,831	$84,326,266	$196,165,460	$226,972,000	$205,481,000
+Special Assessments	$39,108,473	$37,985,800	$39,825,076	$52,413,149	$43,035,276
+Non-Operating	$39,669,252	$39,361,441	$29,200,209	$30,513,849	$31,001,367
+Rents	$53,695,819	$59,069,950	$61,811,297	$68,744,254	$68,953,756
+Miscellaneous	$22,751,167	$32,883,539	$24,428,555	$55,152,635	$52,623,773
+Revenues	$13,293	$2,499	-	-	-
+Transfers	$264,215,363	$280,505,552	$132,202,262	$138,412,179	$150,120,582
+
+Total Revenues	$1,989,320,613	$2,102,191,258	$2,150,181,903	$2,298,480,624	$2,336,962,813
+Back to top

@@ -1,0 +1,48 @@
+Technology Improvement Plan (TIP)
+
+Technology Improvement Plan (TIP)
+Technology Improvement Plan (TIP)
+
+The Technology Improvement Plan (TIP) is the City’s six-year planning framework for major technology investments, including enterprise software, software upgrades, and significant hardware replacements. Similar to the Capital Improvement Plan (CIP), the TIP is updated annually to reflect changing technology needs and to prioritize investments that support City operations and long-term strategic goals.
+
+The TIP provides a transparent and collaborative process for evaluating technology investments that have enterprise-wide impacts. Developed by the Information Technology and Finance & Property Services departments, the plan ensures major technology purchases are reviewed by multiple levels of City leadership and are aligned with organizational priorities, available funding, and long-term needs in order to achieve the following goals: 
+
+Improve long-range planning for enterprise technology investments.
+Evaluate technology proposals separately from departmental operating budget requests.
+Prioritize technology investments across departments using consistent criteria.
+Support modernization of the City's technology infrastructure.
+Enhance cybersecurity, operational resilience, and digital service delivery.
+Advance digital inclusion and equity while aligning investments with City priorities and applicable legal or regulatory requirements.
+Governance
+
+The need for a formal technology governance process was identified in the Minneapolis Safe and Thriving Communities Report, which recommended establishing an Executive Information Technology and Data Steering Committee to oversee technology modernization, strengthen governance, and support informed, collaborative decision-making regarding which Technology Budget Requests are recommended for funding to the Mayor. 
+
+The Executive Information Technology and Data Steering Committee includes:
+
+Community Safety Commissioner or designee
+Deputy City Operations Officers or designee
+Information Technology Director or designee
+Chief Finance Officer or designee
+Funding
+
+The primary funding source for the Technology Improvement Program (TIP) is the City's Permanent Improvement Levy (PIL). Authorized under Minnesota law, the Permanent Improvement Levy is a property tax levy that enables municipalities to finance eligible capital improvements on a pay-as-you-go basis rather than through debt issuance. Unlike general obligation bonds, which spread the cost of major infrastructure investments over many years, the Permanent Improvement Levy uses annual property tax revenues to fund qualifying capital expenditures.
+
+The City of Minneapolis uses the Permanent Improvement Levy to finance smaller-scale capital projects, capitalizable technology investments that qualify under Governmental Accounting Standards Board (GASB) guidance, and other eligible capital investments. This pay-as-you-go approach reduces the need for borrowing, lowers future debt service costs, and provides greater financial flexibility to address ongoing capital needs while supporting the City's long-term fiscal sustainability.
+
+2027-2032 Mayor's Recommended Technology Improvement Plan
+
+For the 2027-2032 Mayor's Recommended Technology Improvement Plan, departments, through the Information Technology department, submitted TIP funding requests for project. These requests were vetted by both the Information Technology Department and the Finance and Property Services department to ensure the costs were aligned with the Technology Improvement Plan and were capitalizable from an accounting context. 
+
+The Executive Information Technology and Data Steering Committee received presentations from all requesting departments and evaluated proposals using a consistent set of criteria to ensure investments support the City's long-term strategic objectives and enterprise technology needs. Priority was given to projects that enhance cybersecurity and institutional resilience, improve operational efficiency, modernize aging technology systems, strengthen service delivery, and advance digital inclusion and equity. Investments were also evaluated and prioritized for their alignment with City priorities and applicable legal, regulatory, or settlement agreement requirements. This evaluation process helps ensure permanent improvement levy funds were directed toward projects that provide the greatest enterprise-wide value and long-term benefit.
+
+The Mayor's 2027-2032 plan allocates $11.85 million to key projects in the 2027 fiscal year and $43.4 million over the full six-year plan. For the Technology Improvement Plan, the year 2027 will be adopted for funding by City Council while 2028-2032 would remain planned but not adopted. The Mayor's recommended plan includes a wide range of investments that strengthen the City's infrastructure, modernize technology, and improve service delivery. Examples include: 
+
+Loring Greenway: addresses critical failures within the below-grade utility vault that supports electrical distribution, lighting, and fountain systems within the Loring Greenway. 
+Enterprise Resource Platform: replaces the City's outdated enterprise resource platform to modernize Human Resources, Payroll, and Finance operations. 
+311 LAGAN Replacement: replaces the City's existing platform to improve resident engagement, streamline service delivery, and provide staff with real-time insights and comprehensive analytics.
+Data Modernization: creates an enterprise-wide data and analytics platform that will help city staff identify trends, coordinate services, and proactively respond to community needs. 
+Police Records Management system: will replace the Minneapolis Police Department's outdated records platform which will support accountability and transparency, strengthen compliance with the MDHR Settlement Agreement and DOJ Consent Decree while enabling data-driven decision-making for greater service delivery and community safety strategies. 
+
+These projects represent a sample of the many investments included in the Mayor's Recommended Technology Improvement Plan.
+
+Back to top

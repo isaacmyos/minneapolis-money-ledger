@@ -1,0 +1,16 @@
+Schedule 6:  All interfund transfer expenses by fund
+
+Financial schedules
+Schedule 6: All interfund transfer expenses by fund
+Schedule 6: Interfund transfer expenses
+All interfund transfer expenses by fund
+Category	FY 2024 Actual	FY 2025 Actual	FY 2026 Adopted Budget	FY 2027 Recommended Budget	FY 2028 Planned Budget
+General	$20,596,146	$31,355,220	$18,615,246	$14,934,192	$16,817,000
+Special Revenue	$151,378,330	$112,873,703	$101,878,097	$106,593,112	$109,611,397
+Capital Projects	$80,064,178	$125,405,981	$700,000	-	$10,000,000
+Debt Service	$1,330,193	$2,724,913	$1,937,571	$2,888,802	$2,697,802
+Internal Service	-	-	$250,000	-	-
+Enterprise	$5,385,462	$5,917,390	$6,514,118	$13,996,073	$10,316,383
+
+Total Expenditures	$258,754,309	$278,277,206	$129,895,032	$138,412,179	$149,442,582
+Back to top

@@ -1,0 +1,29 @@
+Financial schedules
+
+Financial schedules
+Financial schedules
+Schedule Number	Schedule name
+Schedule 1	Changes to cash balance
+Schedule 2	Revenues by fund and type
+Schedule 3	Expenses by fund and department
+Schedule 4	HUD grants
+Schedule 5	Staffing information
+Schedule 6	Interfund transfer expenses
+Schedule 7	Utility fees
+
+The financial schedules provide detailed, citywide information that supports the summaries and department pages presented earlier in the budget book.
+
+These schedules are intended to improve transparency and provide readers with a consistent source for detailed financial analysis. 
+
+This section includes:
+
+Changes in cash or fund balance
+Revenues by fund and type
+Expenses by fund and department
+Housing and Urban Development formula grants
+Staffing by department and fund
+Interfund transfers
+Utility rates and fees
+Other special funding schedules
+Financial policy compliance or scorecard information
+Back to top

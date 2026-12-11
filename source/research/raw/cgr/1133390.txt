@@ -1,0 +1,20 @@
+Schedule 6 - General Fund
+
+Financial schedules
+Schedule 6: All interfund transfer expenses by fund
+Schedule 6 - General Fund
+General Fund transfer expenses
+Category	FY 2024 Actual	FY 2025 Actual	FY 2026 Adopted Budget	FY 2027 Recommended Budget	FY 2028 Planned Budget
+Transfer To State Grants 01600	$4,000	$4,000	$4,000	$4,000	$4,000
+Transfer To Tax Incr Funds	-	$12,248	-	-	-
+Transfer To Other Spec Rev Fds	$15,983,398	$18,746,000	$8,486,000	$6,290,000	$8,290,000
+Transfer To City Capital 04100	$3,747,599	$7,583,844	$7,614,040	$8,198,000	$8,198,000
+Transfer to Prop Serv Capital	-	$500,000	-	-	-
+Transfer To Prop Svcs 06200	-	$3,637,886	$101,484	$117,192	-
+Transfer To Bus Info Svc 06400	$495,393	$546,242	-	-	-
+Trnsfr to City Self Ins 06900	-	-	$2,084,722	-	-
+Transfer To Water 07400	$40,756	-	-	-	-
+Trnsfr To Solid Waste 07700	$325,000	$325,000	$325,000	$325,000	$325,000
+
+Total Expenditures	$20,596,146	$31,355,220	$18,615,246	$14,934,192	$16,817,000
+Back to top

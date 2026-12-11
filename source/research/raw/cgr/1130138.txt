@@ -1,0 +1,101 @@
+Budget by fund type
+
+Budget summary and highlights
+Budget by fund type
+City budget by fund type
+
+A “fund” is a grouping of related accounts that is used to maintain control over resources that have been segregated for specific activities or objectives. The operations of each fund are monitored with a separate set of self-balancing accounts that comprise its assets, liabilities, fund equities, revenues, and expenditures/expenses. 
+
+Governmental funds 
+The General Fund is the general operating fund of the City. It is used to account for all financial resources except those that are required to be accounted for in another fund. 
+Special revenue funds are used to account for the proceeds of revenue sources that are restricted by legal and regulatory provisions to finance specific activities. 
+Capital projects funds are used to account for financial resources and expenditures applied to capital facilities construction and major capital asset purchases. 
+Debt service funds are used to account for the accumulation of resources for the payment of principal, interest, and related costs on long-term debt obligations. 
+Component units funds are used to account for the activities of the City's blended component unit, the Board of Estimate & Taxation, and discrete component units, the Minneapolis Park & Recreation Board and the Municipal Building Commission. Because the operating budgets of these entities are prepared independently from the City, the only component units funds that appear in the City's budget are those used in the City's Capital Improvement Plan. 
+Proprietary funds
+ Internal service funds are used to account for those City goods and services which are provided by one department or agency to other departments or agencies of the City, or to other governments, on a cost reimbursement basis. 
+Enterprise funds , like internal service funds, are used to account for those activities of the City which are financed and operated in a manner similar to private business enterprises where expenses, including depreciation, are recovered principally through user charges. However, the customer is typically the general public or other customers external to the City
+Expenditures by fund type
+Historical expenditures by fund type
+Interactive chart
+Bar chart with 2 data series.
+The chart has 1 X axis displaying categories.
+The chart has 1 Y axis displaying values. Data ranges from 1352297419.39 to 2282824855.7797.
+$2.00B​$2.00B
+$2.12B​$2.12B
+$2.14B​$2.14B
+$2.27B​$2.27B
+$2.28B​$2.28B
+Proprietary
+Governmental
+FY2024
+FY2025
+FY2026
+FY2027
+FY2028
+0
+$0.50B
+$1.00B
+$1.50B
+$2.00B
+$2.50B
+End of interactive chart.
+Expenditures by fund type
+Category	FY 2024 Actual	FY 2025 Actual	FY 2026 Adopted Budget	FY 2027 Recommended Budget	FY 2028 Planned Budget
+Governmental					
+General	$657,689,366	$722,070,212	$708,057,064	$753,093,703	$786,502,792
+Component Units	$45,009	$132,698	$213,185	-	-
+Special Revenue	$395,756,116	$354,140,973	$308,950,470	$307,409,126	$306,465,453
+Capital Projects	$241,804,658	$286,240,710	$249,299,596	$232,832,485	$228,806,588
+Debt Service	$86,369,449	$114,102,073	$85,777,104	$98,456,690	$87,601,305
+Total Governmental	$1,381,664,599	$1,476,686,667	$1,352,297,419	$1,391,792,005	$1,409,376,138
+Proprietary					
+Internal Service	$252,212,655	$247,611,335	$286,099,731	$318,317,336	$325,823,238
+Enterprise	$369,671,813	$392,676,620	$503,218,704	$557,051,119	$547,625,480
+Total Proprietary	$621,884,468	$640,287,955	$789,318,435	$875,368,455	$873,448,718
+
+Total Expenditures	$2,003,549,067	$2,116,974,622	$2,141,615,855	$2,267,160,460	$2,282,824,856
+Revenues by fund type
+Historical revenues by fund type
+Interactive chart
+Bar chart with 2 data series.
+The chart has 1 X axis displaying categories.
+The chart has 1 Y axis displaying values. Data ranges from 1311188100.69 to 2317472813.2315.
+$1.96B​$1.96B
+$2.06B​$2.06B
+$2.12B​$2.12B
+$2.28B​$2.28B
+$2.32B​$2.32B
+Proprietary
+Governmental
+FY2024
+FY2025
+FY2026
+FY2027
+FY2028
+0
+$0.50B
+$1.00B
+$1.50B
+$2.00B
+$2.50B
+End of interactive chart.
+Revenues by fund type
+Category	FY 2024 Actual	FY 2025 Actual	FY 2026 Adopted Budget	FY 2027 Recommended Budget	FY 2028 Planned Budget
+Governmental					
+General	$658,874,902	$647,482,870	$708,057,064	$753,093,703	$786,502,792
+Component Units	$97,762	$97,200	$102,136	-	-
+Special Revenue	$305,929,510	$351,305,622	$305,774,697	$311,399,644	$310,509,596
+Capital Projects	$250,560,222	$281,166,615	$251,078,033	$235,930,489	$232,002,336
+Debt Service	$95,725,705	$96,227,000	$88,365,669	$100,110,506	$89,536,682
+Total Governmental	$1,311,188,101	$1,376,279,308	$1,353,377,600	$1,400,534,342	$1,418,551,406
+Proprietary					
+Internal Service	$273,807,728	$281,246,834	$286,099,731	$318,434,528	$325,823,238
+Enterprise	$371,129,768	$398,805,089	$481,791,343	$561,117,754	$573,098,169
+Total Proprietary	$644,937,496	$680,051,923	$767,891,074	$879,552,282	$898,921,407
+
+Total Revenues	$1,956,125,597	$2,056,331,230	$2,121,268,673	$2,280,086,624	$2,317,472,813
+
+The Component Units fund type has been excluded from these tables because it is used exclusively by the City's component units — the Board of Estimate & Taxation, the Minneapolis Park & Recreation Board, and the Municipal Building Commission, which are not City departments.
+
+Back to top

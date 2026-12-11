@@ -1,0 +1,843 @@
+City funds
+
+About the budget
+City funds
+City funds
+
+The accounts of the City are organized by fund type in a hierarchical fund structure, as shown below. A fund is defined as a fiscal and accounting entity with a self-balancing set of accounts recording cash and other financial resources, together with all related liabilities and residual equities or balances, and changes therein, which are segregated for the purpose of carrying on specific activities or attaining certain objectives in accordance with special regulations, restrictions, or limitations. 
+
+City's main funds
+
+The following are descriptions of the various funds represented within each of the above fund types. Cash balance projections for each fund type, with the exception of Component Units, can be found in Schedule 1 of this publication. The City has historically published quarterly updates on select funds, which can be found via the City’s Legislative Information Management System (LIMS) and are archived on the Quarterly Financial Status Reports page. The most recent year-end report is the 2025 Fourth Quarter Financial Status Report. Finally, audited Annual Comprehensive Financial Reports are prepared by the Finance and Property Services department in accordance with applicable accounting and financial standards and contain detailed budget and actual information for the City’s diverse funds.
+
+General Fund is the general operating fund of the City of Minneapolis. It is used to account for all financial resources except those that are required to be accounted for in another fund. 
+Special Revenue Funds are used to account for the proceeds of revenue sources that are restricted by legal and regulatory provisions to finance specific activities.
+Arena Reserve: is the fund used to account for the ownership, capital maintenance, and operations of the city-owned arena Target Center. 
+Community Planning & Economic Development: are funds used to account for revenues that are legally restricted for specific purposes in a series of housing and economic development programs.  These programs increase economic competitiveness, ensure an array of attractive housing choices, support strong and diverse neighborhoods, and preserve the City’s historic structures. 
+Convention Center Operations: This fund is used to account for the ownership, capital maintenance, operations, and debt service of the city-owned Minneapolis Convention Center. 
+Downtown Assets: is used to clearly delineate the uses of local sales, liquor, restaurant, entertainment, and lodging taxes; to provide stable, predictable ongoing support from these taxes to the General Fund; and to support the comprehensive management of the four primary downtown capital assets, the Minneapolis Convention Center, Target Center, Peavey Plaza, and the Cowles Center.  
+Employee Retirement: these funds are used to account for the activities of the three closed retirement funds of the city, including the Minneapolis Employees Retirement Fund, the Minneapolis Firefighter’s Relief Association, and the Minneapolis Police Relief Association. 
+Grants – Federal: are used to account for all federal grants except for HUD Consolidated Plan grants, which are accounted for in separate funds. 
+Grants – Other: is used to account for grants received from the State of Minnesota, Hennepin County, local government units, and private sources. 
+HUD Consolidated Funds: are used to account for federal formula‐based grants received from the U.S. Department of Housing and Urban Development’s Community Planning and Development Office. They include grants from the Community Development Block Grant (CDBG) Program for urban economic development and Home Investment Partnership Program (HOME) to create affordable housing for low-income households. 
+Local Affordable Housing Aid: is used to account for Local Affordable Housing Aid revenue from the State of Minnesota, which is designated to develop and preserve affordable housing. 
+Opioid Settlement: is used to account for opioid settlement funds received from national settlements reached with opioid distributors and manufacturers.  
+Police Special Revenue: is used to account for the revenues and expenditures related to federal and state administrative forfeitures, lawful gambling, and the automated pawn system. 
+Special Service Districts : funds account for the special assessments that are collected to fund the special service districts. 
+Traffic Camera Citations: is used to account for the citation revenues that are derived from a traffic camera/traffic calming pilot within Public Works and Regulatory Services.
+Capital, Debt, and Component Units Funds
+Capital Projects Funds: are used to account for financial resources and expenditures applied to capital facilities construction and major capital asset purchases for governmental fund types. Sub-funds may be used to account for specific projects and aggregated for reporting purposes.  
+Permanent Improvement Capital Projects: this fund is used to account for capital infrastructure acquisition, construction, and improvement projects including bridges, streets, traffic signals, streetlights, buildings, and technology. 
+ 
+Debt Service Funds: are used to account for the accumulation of resources for the payment of principal, interest, and related costs on long-term debt obligations. 
+Community Development Agency: is used to account for the debt service activity for the department of Community Planning & Economic Development, including debt service on various non-general obligation tax increment revenue bonds. 
+Development Debt Service: is used to account for debt of projects supported by property tax increments and transfers of sales tax revenues from the Downtown Assets Special Revenue Fund for related debt.
+ 
+Component Units Funds: are used to account for the activities of the city's blended component unit, the Board of Estimate & Taxation, and discrete component units, the Minneapolis Park & Recreation Board and the Municipal Building Commission. Because the operating budgets of these entities are prepared independently from the city, the only component units funds that appear in the city's budget are those used in the city's Capital Improvement Plan. 
+Minneapolis Park & Recreation Board Capital: is used to account for the capital project activities of the Minneapolis Park & Recreation Board. 
+Municipal Building Commission Capital: is used to account for the capital project activities of the Municipal Building Commission
+Internal Service Funds
+
+Internal service funds are used to account for those city goods and services which are provided by one department or agency to other departments or agencies of the city, or to other governments, on a cost reimbursement basis. 
+
+Central and Traffic Stores: is used to account for the centralized procurement, receiving, warehousing, and distribution of stocked inventory items, as well as the purchase of special goods and services. This includes an inventory of traffic signal components for Public Works. 
+Engineering Materials and Testing: is used to account for hot‐mix asphalt and ready‐mix concrete purchasing, construction inspection and testing services, geotechnical evaluations, and coordination of related environmental field services. 
+Equipment Services Funds: are used to account for the acquisition, maintenance, and disposal of the city’s fleet of vehicles as well as the coordination of city‐owned and contractual equipment and operators and the procurement and sale of fuel. 
+Inter-governmental Services Funds: are used to account for information technology services, and central mailing and printing services. 
+Property Services funds: are used to account for the management, security, and maintenance of city-owned buildings, including police precincts, fire stations, and public works buildings. 
+Self-Insurance - Dental: is used to account for employee dental claims. The city is self-insured and uses its own fund to pay for employees’ dental expenses and administrative services. The city uses an internal billing process to collect premiums from employees to pay those expenses. 
+Self-Insurance - Liability: is used to account for litigated liability claims over $25,000 managed by the Office of the City Attorney. 
+Self-Insurance - Medical: is used to account for employee medical claims. The city is self-insured and uses its own fund to pay for employees’ medical expenses and contracts with Medica for administrative services. 
+Self-Insurance - Risk Management: is used to account for risk management administrative services. The Risk Management and Claims Division of the Finance and Property Services Department manages non-litigated liability claims under $25,000 and the workers’ compensation program, including claims administration.
+Self-Insurance - Sick Leave Severance: is used to account for accrued sick leave benefits and for payment of sick severance upon separation for employees meeting the sick leave severance criteria. Departments are charged a percentage of each employee's hourly rate to cover the costs of the severance program. 
+Self-Insurance - Workers' Compensation: is used to account for excess coverage purchased by the city for its workers’ compensation program through the Workers’ Compensation Reinsurance Association (WCRA). 
+Self-Insurance - Paid Family and Medical Leave: is used to account for employer/employee premiums and benefit expenses related to the Minnesota paid leave program. 
+Enterprise Funds
+
+Enterprise funds are used to account for those activities of the city which are financed and operated in a manner similar to private business enterprises where expenses, including depreciation, are recovered principally through user charges. However, the customer is typically the general public or other customers external to the city. 
+
+Community Planning & Economic Development: these funds operate a river terminal facility and a series of business‐type activities designed to enhance housing options and economic development within the city. 
+Municipal Parking: is used to account for the operation and maintenance of parking ramps, lots, on street parking meters, the municipal impound lot, and the traffic/parking control system. 
+Sanitary Sewer: this fund pays 95% of the contractual payments to Metropolitan Council Environmental Services (MCES) for wastewater collection and treatment services. This fund also accounts for sanitary sewer maintenance and design work and the related capital programs and debt service payments. 
+Solid Waste and Recycling: is used to account for the city's solid waste and recycling collection and disposal and a solid waste transfer station. 
+Stormwater: this fund pays 5% of the contractual payments to Metropolitan Council Environmental Services (MCES) for wastewater collection and treatment services. This fund also accounts for the combined sewer overflow program, street cleaning, storm design, storm water maintenance, and the related capital programs and debt service payments. 
+Water Treatment and Distribution Services: is used to account for the operation, administration, maintenance, and capital investments of a water treatment and delivery system for the city and several wholesale customers.
+Department-fund relationships
+Department	
+
+Governmental Funds
+
+	
+
+Proprietary Funds
+
+
+
+
+General Fund
+
+	
+
+Special Revenue
+
+	
+
+Capital Projects
+
+	
+
+Debt Service
+
+	
+
+Internal Service
+
+	
+
+Enterprise
+
+
+311 Service Center	
+
+X
+
+	
+
+ 
+
+	
+
+ 
+
+	
+
+ 
+
+	
+
+ 
+
+	
+
+ 
+
+
+911	
+
+X
+
+	
+
+X
+
+	
+
+ 
+
+	
+
+ 
+
+	
+
+ 
+
+	
+
+ 
+
+
+Arts & Cultural Affairs	
+
+X
+
+	
+
+X
+
+	
+
+X
+
+	
+
+ 
+
+	
+
+ 
+
+	
+
+ 
+
+
+Assessing	
+
+X
+
+	
+
+ 
+
+	
+
+ 
+
+	
+
+ 
+
+	
+
+ 
+
+	
+
+ 
+
+
+City Council	
+
+X
+
+	
+
+ 
+
+	
+
+ 
+
+	
+
+ 
+
+	
+
+ 
+
+	
+
+ 
+
+
+Civil Rights	
+
+X
+
+	
+
+X
+
+	
+
+ 
+
+	
+
+ 
+
+	
+
+ 
+
+	
+
+ 
+
+
+Communications	
+
+X
+
+	
+
+ 
+
+	
+
+ 
+
+	
+
+ 
+
+	
+
+ 
+
+	
+
+ 
+
+
+Communications and Neighborhood & Community Relations 	
+
+X
+
+	
+
+X
+
+	
+
+ 
+
+	
+
+ 
+
+	
+
+ 
+
+	
+
+ 
+
+
+Community Planning & Economic Development	
+
+X
+
+	
+
+X
+
+	
+
+ 
+
+	
+
+X
+
+	
+
+ 
+
+	
+
+X
+
+
+Convention Center and Downtown Assets	
+
+ 
+
+	
+
+X
+
+	
+
+ 
+
+	 	 	 
+Emergency Management	
+
+X
+
+	
+
+X
+
+	
+
+ 
+
+	
+
+ 
+
+	
+
+ 
+
+	
+
+ 
+
+
+Finance & Property Services	
+
+X
+
+	
+
+X
+
+	
+
+X
+
+	
+
+ 
+
+	
+
+X
+
+	
+
+ 
+
+
+Fire	
+
+X
+
+	
+
+X
+
+	
+
+ 
+
+	
+
+ 
+
+	
+
+ 
+
+	
+
+ 
+
+
+Health	
+
+X
+
+	
+
+X
+
+	
+
+ 
+
+	
+
+ 
+
+	
+
+ 
+
+	
+
+ 
+
+
+Human Resources	
+
+X
+
+	
+
+X
+
+	
+
+ 
+
+	
+
+ 
+
+	
+
+ 
+
+	
+
+ 
+
+
+Information Technology	
+
+ 
+
+	
+
+ 
+
+	
+
+X
+
+	
+
+ 
+
+	
+
+X
+
+	
+
+ 
+
+
+Intergovernmental Relations	
+
+X
+
+	
+
+ 
+
+	
+
+ 
+
+	
+
+ 
+
+	
+
+ 
+
+	
+
+ 
+
+
+Mayor's Office	
+
+X
+
+	
+
+ 
+
+	
+
+ 
+
+	
+
+ 
+
+	
+
+ 
+
+	
+
+ 
+
+
+Neighborhood & Community Relations	
+
+X
+
+	
+
+X
+
+	
+
+ 
+
+	
+
+ 
+
+	
+
+ 
+
+	
+
+ 
+
+
+Neighborhood Safety	
+
+X
+
+	
+
+X
+
+	
+
+ 
+
+	
+
+ 
+
+	
+
+ 
+
+	
+
+ 
+
+
+Office of City Attorney	
+
+X
+
+	
+
+X
+
+	
+
+ 
+
+	
+
+ 
+
+	
+
+ 
+
+	
+
+ 
+
+
+Office of City Auditor	
+
+X
+
+	
+
+ 
+
+	
+
+ 
+
+	
+
+ 
+
+	
+
+ 
+
+	
+
+ 
+
+
+Office of City Clerk	
+
+X
+
+	
+
+ 
+
+	
+
+ 
+
+	
+
+ 
+
+	
+
+X
+
+	
+
+ 
+
+
+Office of Community Safety Administration	
+
+X
+
+	
+
+ 
+
+	
+
+ 
+
+	
+
+ 
+
+	
+
+ 
+
+	
+
+ 
+
+
+Office of Public Service Administration	
+
+X
+
+	
+
+ 
+
+	
+
+ 
+
+	
+
+ 
+
+	
+
+ 
+
+	
+
+ 
+
+
+Performance Management and Innovation	
+
+X
+
+	
+
+ 
+
+	
+
+ 
+
+	
+
+ 
+
+	
+
+ 
+
+	
+
+ 
+
+
+Police	
+
+X
+
+	
+
+X
+
+	
+
+ 
+
+	
+
+ 
+
+	
+
+ 
+
+	
+
+ 
+
+
+Public Works	
+
+X
+
+	
+
+X
+
+	
+
+X
+
+	
+
+ 
+
+	
+
+X
+
+	
+
+X
+
+
+Racial Equity, Inclusion and Belonging	
+
+X
+
+	
+
+ 
+
+	
+
+ 
+
+	
+
+ 
+
+	
+
+ 
+
+	
+
+ 
+
+
+Regulatory Services	
+
+X
+
+	
+
+X
+
+	
+
+ 
+
+	
+
+ 
+
+	
+
+ 
+
+	
+
+ 
+
+ 
+
+The Component Units fund type has been excluded from this matrix because it is used exclusively by the City's component units - the Board of Estimate & Taxation, the Minneapolis Park & Recreation Board, and the Municipal Building Commission, which are not City departments and thus do not appear in this list.
+
+Note: Performance Management and Innovation is included under the Office of Public Service Administration, Communications and Neighborhood & Community Relations are consolidated into one department (Communications and Neighborhood & Community Relations), and Racial Equity, Inclusion and Belonging is included under Human Resources in the Departments Summary section.
+
+Back to top

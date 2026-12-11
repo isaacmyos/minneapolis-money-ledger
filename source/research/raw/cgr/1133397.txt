@@ -1,0 +1,21 @@
+Schedule 6 - Special Revenue Funds
+
+Financial schedules
+Schedule 6: All interfund transfer expenses by fund
+Schedule 6 - Special Revenue Funds
+Special Revenue Funds transfer expenses
+Category	FY 2024 Actual	FY 2025 Actual	FY 2026 Adopted Budget	FY 2027 Recommended Budget	FY 2028 Planned Budget
+Transfer To City Gen 00100	$88,746,919	$44,204,684	$49,829,941	$47,452,042	$47,385,377
+Transfer To Cowles 01730	-	$1,390,000	$1,390,000	$1,390,000	$1,150,000
+Transfer to Arena 01260	$3,202,413	$3,440,793	$1,797,842	$3,646,138	$5,621,945
+Transfer To Conv Ctr 01760	$35,987,520	$46,833,728	$38,090,227	$42,508,395	$43,844,042
+Transfer To Tax Incr Funds	-	$861,890	$415,000	$760,000	$760,000
+Transfer To Other Spec Rev Fds	$3,163,677	$504,254	$510,731	$863,774	$878,488
+Trnsfr To Cnv Ctr Dbt Svc05300	$6,656,000	$6,656,000	-	-	-
+Trnsfr To CPED Debt Svc	$5,661,283	$2,552,732	$3,428,246	$3,546,352	$3,546,352
+Transfer To Other Debt Svc Fds	$6,356,769	$5,680,248	$5,649,835	$5,649,548	$5,648,793
+Trnsfr To Tax Inc Dbt Svc05900	$741,250	$749,375	$766,275	$776,863	$776,400
+Trnsfr To Other Entr Funds	$862,498	-	-	-	-
+
+Total Expenditures	$151,378,330	$112,873,703	$101,878,097	$106,593,112	$109,611,397
+Back to top

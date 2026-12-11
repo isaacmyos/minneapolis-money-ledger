@@ -1,0 +1,16 @@
+Schedule 6 - Capital Projects Funds
+
+Financial schedules
+Schedule 6: All interfund transfer expenses by fund
+Schedule 6 - Capital Projects Funds
+Capital projects transfer expenses
+Category	FY 2024 Actual	FY 2025 Actual	FY 2026 Adopted Budget	FY 2027 Recommended Budget	FY 2028 Planned Budget
+Transfer To City Gen 00100	-	-	$700,000	-	-
+Transfer To City Capital 04100	$60,093,411	$98,309,703	-	-	$10,000,000
+Transfer To Mbc Capital 34200	$6,520,588	$5,857,914	-	-	-
+Transfer To Park Capital 14300	$11,028,511	$16,891,535	-	-	-
+Trnsfr To Gen Debt Svc 05250	$2,421,668	$4,035,070	-	-	-
+Transfer To Prop Svcs 06200	-	$311,758	-	-	-
+
+Total Expenditures	$80,064,178	$125,405,981	$700,000	-	$10,000,000
+Back to top

@@ -1,0 +1,497 @@
+CIP - recommended capital project details
+
+CIP - recommended capital project details
+Recommended capital project details
+Capital Projects
+Request Type
+All Types
+Department
+All Departments
+Year
+All Years
+Project No. / Project Name	Years	Departments	Type	Total
+
+ART01
+ART01 - Art in Public Places
+	2027 - 2032	Arts & Cultural Affairs	2027-2032 Capital Budget Request Template	$6,989,194
+
+ART02
+ART02 - Upper Harbor Art
+	2027 - 2032	Arts & Cultural Affairs	2027-2032 Capital Budget Request Template	$1,000,000
+
+BIK24
+BIK24 - Major Trail Maintenance
+	2027 - 2032	Public Works	2027-2032 Capital Budget Request Template	$1,740,000
+
+BIK28
+BIK28 - All Ages & Abilities Bikeway Implementation Program
+	2027 - 2032	Public Works	2027-2032 Capital Budget Request Template	$45,974,000
+
+BP001
+BP001 - Safe Routes to School Program
+	2027 - 2032	Public Works	2027-2032 Capital Budget Request Template	$9,100,000
+
+BP004
+BP004 - Pedestrian Safety Program
+	2027 - 2032	Public Works	2027-2032 Capital Budget Request Template	$12,805,000
+
+BP006
+BP006 - 18th Ave NE Trail Gap
+	2027 - 2032	Public Works	2027-2032 Capital Budget Request Template	$870,000
+
+BP007
+BP007 - Northside Greenway
+	2027 - 2032	Public Works	2027-2032 Capital Budget Request Template	$13,739,000
+
+BP008
+BP008 - Public Space Program
+	2027 - 2032	Public Works	2027-2032 Capital Budget Request Template	$500,000
+
+BR101
+BR101 - Major Bridges Repair and Rehabilitation
+	2027 - 2032	Bridges	2027-2032 Capital Budget Request Template	$4,770,000
+
+BR134
+BR134 - Bridge 9 Program
+	2027 - 2032	Bridges	2027-2032 Capital Budget Request Template	$5,620,000
+
+BR138
+BR138 - 18th Ave S Bridge Over the Midtown Greenway
+	2027 - 2032	Bridges	2027-2032 Capital Budget Request Template	$14,075,000
+
+BR139
+BR139 - Grand Ave S Bridge Over the Midtown Greenway
+	2027 - 2032	Bridges	2027-2032 Capital Budget Request Template	$13,715,000
+
+BR140
+BR140 - Stevens Ave over Minnehaha Creek
+	2027 - 2032	Bridges	2027-2032 Capital Budget Request Template	$1,500,000
+
+BR141
+BR141 - Plymouth Ave over the Mississippi River
+	2027 - 2032	Bridges	2027-2032 Capital Budget Request Template	$5,300,000
+
+FIR15
+FIR15 - Fire Station Alerting Systems
+	2027 - 2032	Property Services Capital	2027-2032 Capital Budget Request Template	$3,000,000
+
+FLT01
+FLT01 - Fuel and Charging Stations
+	2027 - 2032	Fleet Services	2027-2032 Capital Budget Request Template	$3,885,000
+
+FLT02
+FLT02 - Shop Equipment
+	2027 - 2032	Fleet Services	2027-2032 Capital Budget Request Template	$958,000
+
+MBC18
+MBC18 - Heat Exchangers and Pump Replacement
+	2027 - 2032	Municipal Building Commission	2027-2032 Capital Budget Request Template	$75,000
+
+MBC19
+MBC19 - Electrical bus-ducts Replacement
+	2027 - 2032	Municipal Building Commission	2027-2032 Capital Budget Request Template	$3,500,000
+
+MBC20
+MBC20 - 5th Street Sidewalk Reconstruction
+	2027 - 2032	Municipal Building Commission	2027-2032 Capital Budget Request Template	$3,000,000
+
+MBC22
+MBC22 - Building Service Elevator
+	2030	Municipal Building Commission	2027-2032 Capital Budget Request Template	$75,000
+
+MBC23
+MBC23 - Steam System Equipment Replacement
+	2027 - 2032	Municipal Building Commission	2027-2032 Capital Budget Request Template	$1,575,000
+
+MBC24
+MBC24 - Flooring Repairs
+	2027 - 2032	Municipal Building Commission	2027-2032 Capital Budget Request Template	$800,000
+
+MPD05
+MPD05 - North Minneapolis Community Safety Center
+	2027 - 2032	Property Services Capital	2027-2032 Capital Budget Request Template	$4,576,000
+
+MPD07
+MPD07 - Police Facilities Improvements
+	2027 - 2032	Property Services Capital	2027-2032 Capital Budget Request Template	$4,000,000
+
+PK004
+PK004 -Off-Street Systems
+	2027 - 2032	Traffic & Parking Services	2027-2032 Capital Budget Request Template	$36,000,000
+
+PRK02
+PRK02 - Playground and Site Improvements Program
+	2027 - 2032	Park Board	2027-2032 Capital Budget Request Template	$7,343,000
+
+PRK04
+PRK04 - Athletic Fields -Site Improvements Program
+	2027 - 2032	Park Board	2027-2032 Capital Budget Request Template	$1,468,000
+
+PRK38
+PRK38 - 40th Street Park Implementation
+	2027 - 2032	Park Board	2027-2032 Capital Budget Request Template	$1,091,000
+
+PRK45
+PRK45 - Logan Park Implementation
+	2027 - 2032	Park Board	2027-2032 Capital Budget Request Template	$1,389,000
+
+PRK46
+PRK46 - Lynnhurst Park Implementation
+	2027 - 2032	Park Board	2027-2032 Capital Budget Request Template	$2,425,000
+
+PRK52
+PRK52 - Stewart Field Park Implementation
+	2027 - 2032	Park Board	2027-2032 Capital Budget Request Template	$630,000
+
+PRK53
+PRK53 - Loring Park Implementation
+	2027 - 2032	Park Board	2027-2032 Capital Budget Request Template	$1,995,000
+
+PRK54
+PRK54 - Luxton Park Implementation
+	2027 - 2032	Park Board	2027-2032 Capital Budget Request Template	$1,550,000
+
+PRK55
+PRK55 - Hiawatha School Park Implementation
+	2027 - 2032	Park Board	2027-2032 Capital Budget Request Template	$1,750,000
+
+PRK56
+PRK56 - Kenny Park Implementation
+	2027 - 2032	Park Board	2027-2032 Capital Budget Request Template	$2,110,000
+
+PRK57
+PRK57 - Kenwood Park Implementation
+	2027 - 2032	Park Board	2027-2032 Capital Budget Request Template	$2,256,000
+
+PRK58
+PRK58 - Pershing Field Park Implementation
+	2027 - 2032	Park Board	2027-2032 Capital Budget Request Template	$2,075,000
+
+PRK59
+PRK59 - Webber Park Implementation
+	2027 - 2032	Park Board	2027-2032 Capital Budget Request Template	$2,065,000
+
+PRK60
+PRK60 - Armatage Park Implementation
+	2027 - 2032	Park Board	2027-2032 Capital Budget Request Template	$2,878,000
+
+PRK61
+PRK61 - Creekview Park Implementation
+	2027 - 2032	Park Board	2027-2032 Capital Budget Request Template	$1,763,000
+
+PRK62
+PRK62 - McRae Park Implementation
+	2027 - 2032	Park Board	2027-2032 Capital Budget Request Template	$2,068,000
+
+PRK63
+PRK63 - Brackett Park Implementation
+	2027 - 2032	Park Board	2027-2032 Capital Budget Request Template	$2,470,000
+
+PRK64
+PRK64 - Bryant Square Park Implementation
+	2027 - 2032	Park Board	2027-2032 Capital Budget Request Template	$1,925,000
+
+PRK65
+PRK65 - Windom Northeast Park Implementation
+	2027 - 2032	Park Board	2027-2032 Capital Budget Request Template	$2,450,000
+
+PRKCP
+PRKCP - Neighborhood Parks Capital Infrastructure
+	2027 - 2032	Park Board	2027-2032 Capital Budget Request Template	$31,820,000
+
+PRKDT
+PRKDT - Diseased Tree Removal
+	2027 - 2032	Park Board	2027-2032 Capital Budget Request Template	$3,000,000
+
+PRKRP
+PRKRP - Neighborhood Parks Rehabilitation Program
+	2027 - 2032	Park Board	2027-2032 Capital Budget Request Template	$29,389,000
+
+PSD11
+PSD11 - Energy Conservation and Emissions Reduction Program
+	2027 - 2032	Property Services Capital	2027-2032 Capital Budget Request Template	$8,500,000
+
+PSD15
+PSD15 - Traffic Maintenance Facility Improvement
+	2027 - 2032	Property Services Capital	2027-2032 Capital Budget Request Template	$3,000,000
+
+PSD23
+PSD23 - Community Safety Training and Wellness
+	2027 - 2032	Property Services Capital	2027-2032 Capital Budget Request Template	$19,000,000
+
+PSD26
+PSD26 - Security Improvements
+	2027 - 2032	Property Services Capital	2027-2032 Capital Budget Request Template	$4,000,000
+
+PSD31
+PSD31 - South Minneapolis Community Safety Center
+	2027 - 2032	Property Services Capital	2027-2032 Capital Budget Request Template	$3,000,000
+
+PSD32
+PSD32 - Minneapolis Democracy Center Project
+	2027 - 2032	Property Services Capital	2027-2032 Capital Budget Request Template	$18,388,000
+
+PV001
+PV001 - Parkway Paving Program
+	2027 - 2032	Public Works	2027-2032 Capital Budget Request Template	$19,040,000
+
+PV003
+PV003 - Street Renovation Program
+	2027 - 2032	Public Works	2027-2032 Capital Budget Request Template	$44,900,000
+
+PV056
+PV056 - Asphalt Pavement Resurfacing Program
+	2027 - 2032	Public Works	2027-2032 Capital Budget Request Template	$132,100,000
+
+PV059
+PV059 - Major Pavement Maintenance Program
+	2027 - 2032	Public Works	2027-2032 Capital Budget Request Template	$2,880,000
+
+PV063
+PV063 - Unpaved Alley Construction and Alley Renovation and Construction Program
+	2027 - 2032	Public Works	2027-2032 Capital Budget Request Template	$5,580,000
+
+PV074
+PV074 - CSAH and MnDOT Cooperative Projects
+	2027 - 2032	Public Works	2027-2032 Capital Budget Request Template	$59,882,000
+
+PV075
+PV075 - Development Infrastructure Program
+	2027 - 2032	Public Works	2027-2032 Capital Budget Request Template	$2,500,000
+
+PV104
+PV104 - ADA Ramp Replacement Program
+	2027 - 2032	Public Works	2027-2032 Capital Budget Request Template	$3,460,000
+
+PV108
+PV108 - Concrete Street Rehabilitation Program
+	2027 - 2032	Public Works	2027-2032 Capital Budget Request Template	$18,380,000
+
+PV123
+PV123 - Logan Park Industrial
+	2027 - 2032	Public Works	2027-2032 Capital Budget Request Template	$4,860,000
+
+PV131
+PV131 - Residential Neighborhood Reconstruction Program
+	2027 - 2032	Public Works	2027-2032 Capital Budget Request Template	$24,210,338
+
+PV140
+PV140 - 13th Ave NE
+	2027 - 2032	Public Works	2027-2032 Capital Budget Request Template	$8,459,000
+
+PV161
+PV161 - 3rd St S from 4th Ave South to Norm McGrew Pl
+	2027 - 2032	Public Works	2027-2032 Capital Budget Request Template	$18,324,000
+
+PV166
+PV166 - 2nd Street NE
+	2027 - 2032	Public Works	2027-2032 Capital Budget Request Template	$20,812,000
+
+PV167
+PV167 - Dowling Ave N (Humboldt Ave to Lyndale Ave)
+	2027 - 2032	Public Works	2027-2032 Capital Budget Request Template	$13,667,000
+
+PV174
+PV174 – 35th/36th Street E/W
+	2027 - 2032	Public Works	2027-2032 Capital Budget Request Template	$41,194,000
+
+PV177
+PV177 - 38th St E and Chicago Ave
+	2027 - 2032	Public Works	2027-2032 Capital Budget Request Template	$8,936,000
+
+PV179
+PV179 - 7th Street North
+	2027 - 2032	Public Works	2027-2032 Capital Budget Request Template	$14,900,000
+
+PV180
+PV180 - Loring Greenway
+	2027 - 2032	Public Works	2027-2032 Capital Budget Request Template	$500,000
+
+PV181
+PV181 - 18th Ave S and Little Earth
+	2027 - 2032	Public Works	2027-2032 Capital Budget Request Template	$5,771,000
+
+PV183
+PV183 - 1st Ave N
+	2027 - 2032	Public Works	2027-2032 Capital Budget Request Template	$28,359,000
+
+PV184
+PV184 – 7th Street S (Park Ave to 13th Ave S)
+	2027 - 2032	Public Works	2027-2032 Capital Budget Request Template	$16,177,000
+
+PV188
+PV188 - Dowling Ave (Thomas Ave N to Humboldt Ave N)
+	2027 - 2032	Public Works	2027-2032 Capital Budget Request Template	$15,557,000
+
+PV189
+PV189 - Downtown Transit Improvements
+	2027 - 2032	Public Works	2027-2032 Capital Budget Request Template	$20,000,000
+
+PV190
+PV190 - 3rd St S from Hennepin Ave to 4th Ave S
+	2027 - 2032	Public Works	2027-2032 Capital Budget Request Template	$16,842,000
+
+PV99G
+PV99G - Greening Program
+	2027 - 2032	Public Works	2027-2032 Capital Budget Request Template	$425,000
+
+PV99R
+PV99R - Reimbursable Paving Projects
+	2027 - 2032	Public Works	2027-2032 Capital Budget Request Template	$21,000,000
+
+SA001
+SA001 - Sanitary Tunnel & Sewer Rehab Program
+	2027 - 2032	Surface Water and Sewer	2027-2032 Capital Budget Request Template	$146,000,000
+
+SA036
+SA036 - Infiltration & Inflow Removal Program
+	2027 - 2032	Surface Water and Sewer	2027-2032 Capital Budget Request Template	$20,250,000
+
+SA99R
+SA99R - Reimbursable Sanitary Sewer Projects
+	2027 - 2032	Surface Water and Sewer	2027-2032 Capital Budget Request Template	$12,000,000
+
+SAPVR
+SAPVR - Sanitary Sewer Paving Project Program
+	2027 - 2032	Surface Water and Sewer	2027-2032 Capital Budget Request Template	$95,000,000
+
+SW004
+SW004 - Implementation of US EPA Storm Water Regs
+	2027 - 2032	Surface Water and Sewer	2027-2032 Capital Budget Request Template	$11,250,000
+
+SW005
+SW005 - Combined Sewer Overflow Improvements
+	2027 - 2032	Surface Water and Sewer	2027-2032 Capital Budget Request Template	$4,500,000
+
+SW011
+SW011 - Storm Drains and Tunnels Rehab Program
+	2027 - 2032	Surface Water and Sewer	2027-2032 Capital Budget Request Template	$62,500,000
+
+SW039
+SW039 - Flood Mitigation - Stormwater Alternatives
+	2027 - 2032	Surface Water and Sewer	2027-2032 Capital Budget Request Template	$52,000,000
+
+SW99R
+SW99R - Reimbursable Sewer & Storm Drain Projects
+	2027 - 2032	Surface Water and Sewer	2027-2032 Capital Budget Request Template	$12,000,000
+
+SWALY
+SWALY - Alley Storm Drain Rehabilitation Program
+	2027 - 2032	Surface Water and Sewer	2027-2032 Capital Budget Request Template	$20,000,000
+
+SWK01
+SWK01 - Defective Hazardous Sidewalks Program
+	2027 - 2032	Public Works	2027-2032 Capital Budget Request Template	$15,480,000
+
+SWK02
+SWK02 - Sidewalk Gaps Program
+	2027 - 2032	Public Works	2027-2032 Capital Budget Request Template	$2,220,000
+
+SWPVR
+SWPVR - Storm Sewer Paving Project Program
+	2027 - 2032	Surface Water and Sewer	2027-2032 Capital Budget Request Template	$30,000,000
+
+TR008
+TR008 - Parkway Street Light Replacement
+	2027 - 2032	Traffic Control & Street Lighting	2027-2032 Capital Budget Request Template	$2,700,000
+
+TR010
+TR010 - Traffic Management Systems
+	2027 - 2032	Traffic Control & Street Lighting	2027-2032 Capital Budget Request Template	$10,700,000
+
+TR011
+TR011 - City Street Light Renovation
+	2027 - 2032	Traffic Control & Street Lighting	2027-2032 Capital Budget Request Template	$9,300,000
+
+TR021
+TR021 - Traffic Signals
+	2027 - 2032	Traffic Control & Street Lighting	2027-2032 Capital Budget Request Template	$14,000,000
+
+TR022
+TR022 - Traffic Safety Improvements
+	2027 - 2032	Traffic Control & Street Lighting	2027-2032 Capital Budget Request Template	$30,300,000
+
+TR024
+TR024 - Pedestrian Street Lighting Corridors
+	2027 - 2032	Traffic Control & Street Lighting	2027-2032 Capital Budget Request Template	$8,200,000
+
+TR025
+TR025 - Sign Replacement Program
+	2027 - 2032	Traffic Control & Street Lighting	2027-2032 Capital Budget Request Template	$6,000,000
+
+TR028
+TR028 - Traffic Calming Program
+	2027 - 2032	Traffic Control & Street Lighting	2027-2032 Capital Budget Request Template	$3,663,000
+
+TR99R
+TR99R - Reimbursable Transportation Projects
+	2027 - 2032	Traffic Control & Street Lighting	2027-2032 Capital Budget Request Template	$3,600,000
+
+VZ001
+VZ001 - Vision Zero Program
+	2027 - 2032	Public Works	2027-2032 Capital Budget Request Template	$4,500,000
+
+VZ002
+VZ002 - Vision Zero Projects - Safe Streets for All Grant Implementation
+	2027 - 2032	Public Works	2027-2032 Capital Budget Request Template	$18,285,000
+
+WTR12
+WTR12 - Water Distribution Improvements
+	2027 - 2032	Drinking Water Infrastructure	2027-2032 Capital Budget Request Template	$96,000,000
+
+WTR23
+WTR23 - Treatment Infrastructure Improvements
+	2027 - 2032	Drinking Water Infrastructure	2027-2032 Capital Budget Request Template	$18,000,000
+
+WTR27
+WTR27 - Automated Meter Reading Technology
+	2027 - 2032	Drinking Water Infrastructure	2027-2032 Capital Budget Request Template	$1,900,000
+
+WTR29
+WTR29 -Columbia Heights Campus Upgrades
+	2027 - 2032	Drinking Water Infrastructure	2027-2032 Capital Budget Request Template	$17,900,000
+
+WTR31
+WTR31 - Electrical Service Rehabilitation
+	2027 - 2032	Drinking Water Infrastructure	2027-2032 Capital Budget Request Template	$1,000,000
+
+WTR32
+WTR32 - Softening Plant Chemical System Improvements
+	2027 - 2032	Drinking Water Infrastructure	2027-2032 Capital Budget Request Template	$15,500,000
+
+WTR34
+WTR34 - Fridley Facilities and Campus Improvements
+	2027 - 2032	Drinking Water Infrastructure	2027-2032 Capital Budget Request Template	$7,800,000
+
+WTR35
+WTR35 - Renewable Energy at Water Treatment Campuses
+	2027 - 2032	Drinking Water Infrastructure	2027-2032 Capital Budget Request Template	$2,000,000
+
+WTR37
+WTR37 - Northeast High Service Pump Station
+	2027 - 2032	Drinking Water Infrastructure	2027-2032 Capital Budget Request Template	$6,000,000
+
+WTR40
+WTR40 - Transmission Mains
+	2027 - 2032	Drinking Water Infrastructure	2027-2032 Capital Budget Request Template	$21,200,000
+
+WTR41
+WTR41 - Bridge Mains
+	2027 - 2032	Drinking Water Infrastructure	2027-2032 Capital Budget Request Template	$5,700,000
+
+WTR42
+WTR42 - Advanced Treatment
+	2027 - 2032	Drinking Water Infrastructure	2027-2032 Capital Budget Request Template	$21,000,000
+
+WTR43
+WTR43 - Water Distribution Facility
+	2027 - 2032	Drinking Water Infrastructure	2027-2032 Capital Budget Request Template	$10,000,000
+
+WTR44
+WTR44 Prospect Park Booster Pump Station
+	2027 - 2032	Drinking Water Infrastructure	2027-2032 Capital Budget Request Template	$600,000
+
+WTR9R
+WTR9R - Reimbursable Watermain Projects
+	2027 - 2032	Drinking Water Infrastructure	2027-2032 Capital Budget Request Template	$12,000,000
+Back to top

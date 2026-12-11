@@ -1,0 +1,32 @@
+TIP - 2027 recommended budget by funding source
+
+Technology Improvement Plan (TIP)
+TIP - 2027 recommended budget by funding source
+2027 Mayor Recommended Technology Improvement Budget by funding source
+FY27 total funding recommended by source
+Pie chart with 1 slice.
+Pie Chart
+FY27 total funding recommended by source
+Permanent Improvement Levy $11,850,000 (100.00%)
+End of interactive chart.
+FY27 total funding recommended by project
+Pie chart with 15 slices.
+Pie Chart
+FY27 total funding recommended by project
+Enterprise Resource Platform $7,600,000 (64.14%)
+311 LAGAN Replacement $2,500,000 (21.10%)
+Loring Greenway Rehabilitation $1,500,000 (12.66%)
+Data Modernization $250,000 (2.11%)
+Conference Room Modernization $0 (0.00%)
+Phone System Replacement $0 (0.00%)
+Enterprise Firewall Refresh $0 (0.00%)
+Customer Queuing System Refresh $0 (0.00%)
+IT Security Monitoring Hardware Refresh $0 (0.00%)
+EOTF Hardware Refresh $0 (0.00%)
+Police Records Management System $0 (0.00%)
+Elections Management System $0 (0.00%)
+CAD911 Hardware Refresh $0 (0.00%)
+Community Engagement System $0 (0.00%)
+Network Hardware Refresh $0 (0.00%)
+End of interactive chart.
+Back to top
